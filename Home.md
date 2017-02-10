@@ -9,3 +9,8 @@
 * Se pueden usar con software libre: sigrok: https://sigrok.org/
 * Canal OpenTechLab: Usado con software libre: https://opentechlab.org.uk/start
 
+## 2017-02-10: Probando GHDL con yosys para sintetizar VHDL
+
+* Repositorio de GHDL para síntesis: https://github.com/tgingold/ghdlsynth-beta
+
+
