@@ -9,6 +9,8 @@
 * Se pueden usar con software libre: sigrok: https://sigrok.org/
 * Canal OpenTechLab: Usado con software libre: https://opentechlab.org.uk/start
 
+* Para instalar pulseview (y todas las dependencias) he seguido este enlace: https://sigrok.org/wiki/Linux
+
 Al compilar pulseview se obtenía este mensaje de error:
 
 ```
@@ -35,6 +37,10 @@ Lo he solucionado instalando estas dependencias:
 ```bash
 $ sudo apt install qt5-qmake qttools5-dev-tools qt5-default libqt5svg5-dev qt5-image-formats-plugins
 ```
+
+Listo! Tengo operativa la versión **0.4.0-git-8b9056d**
+
+
 ## 2017-02-10: Probando GHDL con yosys para sintetizar VHDL
 
 * Repositorio de GHDL para síntesis: https://github.com/tgingold/ghdlsynth-beta
