@@ -13,4 +13,7 @@
 
 * Repositorio de GHDL para síntesis: https://github.com/tgingold/ghdlsynth-beta
 
+## 2017-04-09: Pruebas del i2c en FPGA con la Icezum Alhambra
+
+* Info sobre i2c: https://learn.sparkfun.com/tutorials/i2c
 
