@@ -18,5 +18,6 @@
 * Info sobre i2c: https://learn.sparkfun.com/tutorials/i2c
 * El conversor A/D de la icezum es el ADS7924
 * Su dirección es: 0x48: 7'b1001000
+* [Datasheet ADS7924](http://www.ti.com/lit/ds/symlink/ads7924.pdf)
 
 
