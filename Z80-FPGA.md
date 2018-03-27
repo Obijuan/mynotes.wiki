@@ -40,7 +40,7 @@ Curso de programación de videojuegos con Z80, en un amstrad cpc
 
 ```
 3E 88 32 00 C0 18 FE
- ``
+```
 
 * Un pixel amarillo
 ```
