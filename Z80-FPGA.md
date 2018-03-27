@@ -30,3 +30,14 @@ Curso de programación de videojuegos con Z80, en un amstrad cpc
 
 * Un pixel rojo
 
+```
+3E 88 32 00 C0 18 FE
+```
+
+## DEZ80 1.P06. Reto: Utiliza los colores
+
+* Un pixel rojo
+
+```
+3E 88 32 00 C0 18 FE
+ ``
