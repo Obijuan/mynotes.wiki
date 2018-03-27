@@ -6,8 +6,15 @@
 
 Curso de programación de videojuegos con Z80, en un amstrad cpc
 
-* [DEZ80 Nivel 1](https://www.youtube.com/playlist?list=PLmxqg54iaXrhybiaiiRlh2s6IqFp6s3vY): Teoría. Nivel 1
-  * Procesador: Z80
-  * Memoria en el CPC: 64Kb en total
-  * Bus de datos: 8 bits
-  * Bus de direcciones de 16 bits
+## DEZ80 Nivel 1
+* [Video](https://www.youtube.com/playlist?list=PLmxqg54iaXrhybiaiiRlh2s6IqFp6s3vY): Teoría. Nivel 1
+* Procesador: Z80
+* Memoria en el CPC: 64Kb en total
+* Bus de datos: 8 bits
+* Bus de direcciones de 16 bits
+* Registro: PC (16 bits)
+* Registro: AF (A y flags)(16 bits)
+* IR: 8 bits
+* Parece que tiene 48K ram y 16 ROM. El primer bloque (0 - 3fff) es ROM. La ram comienza en 4000
+* Instrucción LD A, ## --> 3E ##  (Carga inmediato)
+
