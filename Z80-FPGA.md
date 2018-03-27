@@ -17,6 +17,8 @@ Curso de programación de videojuegos con Z80, en un amstrad cpc
 * IR: 8 bits
 * Registro BR: Buffer register
 * Parece que tiene 48K ram y 16 ROM. El primer bloque (0 - 3fff) es ROM. La ram comienza en 4000. La memoria de video comienza a partir de la direccion (C000). Ultimo bloque de 16K
-* Instrucción LD A, ## --> 3E ##  (Carga inmediato)
-* Instrucción LD (%%##), A --> Almacenar A en la direccion de memoria indicada
+* Instrucción LD A, ## --> 3E ##  (Carga inmediato) (3Eh)
+* Instrucción LD (%%##), A --> Almacenar A en la direccion de memoria indicada (32h)
+* Instrucción JR ## --> Salto relativo (18h)
+* Ejemplo de programa: 3E 88 ---- 32 00 C0 --- 18 FE
 
