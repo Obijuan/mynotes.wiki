@@ -7,3 +7,5 @@
 Curso de programación de videojuegos con Z80, en un amstrad cpc
 
 * [DEZ80 Nivel 1](https://www.youtube.com/playlist?list=PLmxqg54iaXrhybiaiiRlh2s6IqFp6s3vY): Teoría. Nivel 1
+  * Procesador: Z80
+  * Memoria en el CPC: 64Kb en total
