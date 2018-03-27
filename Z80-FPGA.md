@@ -47,3 +47,8 @@ Curso de programación de videojuegos con Z80, en un amstrad cpc
 3E 80 32 00 C0 18 FE
 ```
 
+* Un pixel cyan
+
+```
+3E 08 32 00 C0 18 FE
+```
