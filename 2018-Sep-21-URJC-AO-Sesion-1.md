@@ -53,3 +53,4 @@
 
 ## Otros
 * Libro de referencia: "Computer Organization and Design". Hennessy y Patterson
+* Apéndice: http://www.cs.wisc.edu/~larus/HP_AppA.pdf
