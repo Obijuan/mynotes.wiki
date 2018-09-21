@@ -27,7 +27,10 @@
 * **BUSCAR** todas las directivas
 * EXAMEN LABORATORIO: No podéis usar vuestras prácticas... pero sí podéis usar el manual del MARS. Problema: está en inglés... la vida es dura...
 * **Dibujo** mapa de memoria: con Datos y Código. 
-
+  * Direccion inicial: 0x00000000 (ooooooooo), Dirección final: 0xFFFFFFFF  (pffffffffff)
+  * ¿Quién controla la memoria? El SO. En esta asignatura programaremos por encima del sistema operativo
+  * Dibujar segmento de datos y código
+* Descomentar siguiente instrucción:  **srt:**. **ETIQUETA**
 
 
 ## Otros
