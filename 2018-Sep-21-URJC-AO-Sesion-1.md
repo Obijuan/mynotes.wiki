@@ -48,13 +48,12 @@
 * Descomentar **.asciiz** y ensamblar. ¡¡ES OTRA DIRECTIVA!!
 * La cadena se escribe al estilo C:  \n, etc...
 * Ensamblar y buscar la cadena en memoria
+* ....
 
+## Ejemplo 2: Fibonacci
 
-
-
- 
-
-
+* Ejecución completa
+* Ejecución paso a paso
 
 ## Otros
 * Libro de referencia: "Computer Organization and Design". Hennessy y Patterson
