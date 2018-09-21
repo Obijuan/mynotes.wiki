@@ -7,12 +7,7 @@
 ## Simulador MARS
 
 * Arrancar simulador en laboratorio:
-
-** Abrir terminal y ejecutar: "xxxx"
-
-```
-```
-
+  * Abrir terminal y ejecutar: "mars"
 
 
 ## Otros
