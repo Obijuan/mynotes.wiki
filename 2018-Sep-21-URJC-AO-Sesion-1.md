@@ -35,7 +35,18 @@
 * Las etiquetas representan direcciones. Pero nosotros no nos preocupamos de qué direcciones usar. Eso lo hace el SO.
 * Activar la vista de las etiquetas: Settings/Show label windows
 * En Dibujo: Assignar valor a la etiqueta str: 10010000. Este es un número confuso!!!!!
-* 
+* En esta asignatura, por defecto, trabajaremos en **hexadecimal**. Y tiene su gracia, porque podemos usar números que se pronuncian como letras:
+  * 0xCAFE (Media palabra)
+  * 0xBACA (Media palabra)
+  * Ejemplo de palabras: Diccionario lengua castellano-hexadecimal. ¿Cómo podríamos decir este café es malísimo?.        0xCAFECACA
+  * Ejemplo palabra: ¿Cómo díriamos café con leche?: 0xCAFEBACA
+  * Ejemplo "frase" de dos palabras: Este café con leche está malísimo:  0xCAFEBACA, 0xCAFECACA
+  * ¿Cómo se dice café solo?: 0xCAFECAFE
+  * Probar en el **intérprete de python**
+* Descomentar **.asciiz** y ensambladr. ¡¡ES OTRA DIRECTIVA!!
+
+
+
  
 
 
