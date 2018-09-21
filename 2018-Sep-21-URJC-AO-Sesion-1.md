@@ -18,6 +18,12 @@
 * Ejecutar la **versión 4.5**:  Bajar jar, cambiar permisos y arrancar
 * Cargar el "Hola mundo" y simularlo. Explicar lo básico del mars
 
+## Ensamblador. Hola Mundo
+
+* Comentarios con el carácter '#'. COMO EN PYTHON!
+* Abrir python en una terminal y probar!!!!
+* 
+
 
 
 ## Otros
