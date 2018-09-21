@@ -4,10 +4,19 @@
 * Bajar Transparencias
 * [Github: Wiki sobre Simulador MARS](https://github.com/Obijuan/URJC-Gsyc-2018-2019-Arquitectura-Computadores/wiki/Simulador-MARS)
 
+## Introducción
+
+* Quién soy.
+* Mundo friki: piezas impresas
+
 ## Simulador MARS
 
 * Arrancar simulador en laboratorio:
   * Abrir terminal y ejecutar: "mars"
+  * "Ojo!" La versión del laboratorio es la 4.2 (Decir a Antonio que actualice a la Mars 4.5)
+
+* Ejecutar la **versión 4.5**:  Bajar jar, cambiar permisos y arrancar
+
 
 
 ## Otros
