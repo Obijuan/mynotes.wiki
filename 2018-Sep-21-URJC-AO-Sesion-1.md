@@ -23,6 +23,9 @@
 * Abrir python en una terminal y probar!!!!
 * Comentar programa entero y ensamblar: NO HAY CÓDIGO MÁQUINA
 * Descomentar .data. ENSAMBLAR: NO HAY CODIGO MAQUINA! .data es una **directiva del ensamblador**
+* ¿Me tengo que saber todas las instrucciones, directivas, etc... para programar el MIPS?? NOOOOO ---> Hay que saber usarlas y entenderlas... pero tenemos el MANUAL:  F1
+* **BUSCAR** todas las directivas
+* EXAMEN LABORATORIO: No podéis usar vuestras prácticas... pero sí podéis usar el manual del MARS. Problema: está en inglés... la vida es dura...
 
 
 
