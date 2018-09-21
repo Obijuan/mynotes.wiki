@@ -14,7 +14,6 @@
 * Arrancar simulador en laboratorio:
   * Abrir terminal y ejecutar: "mars"
   * "Ojo!" La versión del laboratorio es la 4.2 (Decir a Antonio que actualice a la Mars 4.5)
-
 * Ejecutar la **versión 4.5**:  Bajar jar, cambiar permisos y arrancar
 * Cargar el "Hola mundo" y simularlo. Explicar lo básico del mars
 
@@ -22,7 +21,9 @@
 
 * Comentarios con el carácter '#'. COMO EN PYTHON!
 * Abrir python en una terminal y probar!!!!
-* 
+* Comentar programa entero y ensamblar: NO HAY CÓDIGO MÁQUINA
+* Descomentar .data. ENSAMBLAR: NO HAY CODIGO MAQUINA! .data es una **directiva del ensamblador**
+
 
 
 
