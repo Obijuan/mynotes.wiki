@@ -6,7 +6,14 @@
 
 ## Simulador MARS
 
-* Arrancar simulador en laboratorio
+* Arrancar simulador en laboratorio:
+
+** Abrir terminal y ejecutar: "xxxx"
+
+```
+```
+
+
 
 ## Otros
 * Libro de referencia: "Computer Organization and Design". Hennessy y Patterson
