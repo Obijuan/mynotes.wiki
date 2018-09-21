@@ -2,4 +2,11 @@
 
 * Ir [Aula virtual](https://www.aulavirtual.urjc.es/moodle/)
 * Bajar Transparencias
+* [Github: Wiki sobre Simulador MARS](https://github.com/Obijuan/URJC-Gsyc-2018-2019-Arquitectura-Computadores/wiki/Simulador-MARS)
+
+## Simulador MARS
+
+* Arrancar simulador en laboratorio
+
+## Otros
 * Libro de referencia: "Computer Organization and Design". Hennessy y Patterson
