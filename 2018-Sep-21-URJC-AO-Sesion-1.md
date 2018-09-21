@@ -31,6 +31,12 @@
   * ¿Quién controla la memoria? El SO. En esta asignatura programaremos por encima del sistema operativo
   * Dibujar segmento de datos y código
 * Descomentar siguiente instrucción:  **srt:**. **ETIQUETA**
+* Las etiquetas representan direcciones. Pero nosotros no nos preocupamos de qué direcciones usar. Eso lo hace el SO.
+* Activar la vista de las etiquetas: Settings/Show label windows
+* En Dibujo: Assignar valor a la etiqueta str: 10010000. Este es un número confuso!!!!!
+
+ 
+
 
 
 ## Otros
