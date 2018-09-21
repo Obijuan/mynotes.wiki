@@ -26,7 +26,7 @@
 * ¿Me tengo que saber todas las instrucciones, directivas, etc... para programar el MIPS?? NOOOOO ---> Hay que saber usarlas y entenderlas... pero tenemos el MANUAL:  F1
 * **BUSCAR** todas las directivas
 * EXAMEN LABORATORIO: No podéis usar vuestras prácticas... pero sí podéis usar el manual del MARS. Problema: está en inglés... la vida es dura...
-
+* **Dibujo** mapa de memoria: con Datos y Código. 
 
 
 
