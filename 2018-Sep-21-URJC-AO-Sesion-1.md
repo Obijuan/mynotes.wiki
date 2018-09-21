@@ -45,7 +45,10 @@
   * Ejemplo "frase" de dos palabras: Este café con leche está malísimo:  0xCAFEBACA, 0xCAFECACA
   * ¿Cómo se dice café solo?: 0xCAFECAFE
   * Probar en el **intérprete de python**
-* Descomentar **.asciiz** y ensambladr. ¡¡ES OTRA DIRECTIVA!!
+* Descomentar **.asciiz** y ensamblar. ¡¡ES OTRA DIRECTIVA!!
+* La cadena se escribe al estilo C:  \n, etc...
+* Ensamblar y buscar la cadena en memoria
+
 
 
 
