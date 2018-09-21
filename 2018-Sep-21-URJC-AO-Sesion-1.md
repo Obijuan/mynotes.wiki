@@ -16,6 +16,7 @@
   * "Ojo!" La versión del laboratorio es la 4.2 (Decir a Antonio que actualice a la Mars 4.5)
 * Ejecutar la **versión 4.5**:  Bajar jar, cambiar permisos y arrancar
 * Cargar el "Hola mundo" y simularlo. Explicar lo básico del mars
+* **Reto**: Que cambien la cadena para que aparezca otro mensaje
 
 ## Ensamblador. Hola Mundo
 
@@ -34,7 +35,7 @@
 * Las etiquetas representan direcciones. Pero nosotros no nos preocupamos de qué direcciones usar. Eso lo hace el SO.
 * Activar la vista de las etiquetas: Settings/Show label windows
 * En Dibujo: Assignar valor a la etiqueta str: 10010000. Este es un número confuso!!!!!
-
+* 
  
 
 
