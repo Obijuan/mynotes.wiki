@@ -9,13 +9,14 @@
 * Quién soy.
 * Mundo friki: piezas impresas
 
-## Simulador MARS
+## Simulador MARS. Hola Mundo
 
 * Arrancar simulador en laboratorio:
   * Abrir terminal y ejecutar: "mars"
   * "Ojo!" La versión del laboratorio es la 4.2 (Decir a Antonio que actualice a la Mars 4.5)
 
 * Ejecutar la **versión 4.5**:  Bajar jar, cambiar permisos y arrancar
+* Cargar el "Hola mundo" y simularlo. Explicar lo básico del mars
 
 
 
