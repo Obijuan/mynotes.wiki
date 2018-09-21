@@ -32,7 +32,7 @@
   * ¿Quién controla la memoria? El SO. En esta asignatura programaremos por encima del sistema operativo
   * Dibujar segmento de datos y código
 * MAYÚSCULAS/MINÚSCULAS: Cambiar .data por .DATA o por .Data
-* ERROR DE SINTAXIS: Cambiar por .dat
+* ERROR DE SINTAXIS: Cambiar por .dat. Aparece un warning... CUIDADO!
 * Descomentar siguiente instrucción:  **srt:**. **ETIQUETA**
 * Las etiquetas representan direcciones. Pero nosotros no nos preocupamos de qué direcciones usar. Eso lo hace el SO.
 * Activar la vista de las etiquetas: Settings/Show label windows
