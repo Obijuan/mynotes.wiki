@@ -52,7 +52,7 @@ TODO
 2402000a
 0000000c
 ```
-El mapa de memoria del ***segmento de código** (text) queda así:
+El mapa de memoria del **segmento de código** (text) queda así:
 
 | Dirección  | Byte 3 | Byte 2 | Byte 1 | Byte 0 |
 |------------|--------|--------|--------|--------|
