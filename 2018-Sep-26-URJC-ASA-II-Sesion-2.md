@@ -81,6 +81,16 @@ ori, addiu, syscall
 
 ## Segmento de datos
 
+* Almacenamiento en memoria de los datos
+
+| Dirección  |  Byte 3  | Byte 2  |  Byte 1  | Byte 0 |
+|------------|----------|---------|----------|--------|
+| 0x10010014 |          |         |   '\0'   |  '\n'  |
+| 0x10010010 |    '2'   |    '3'  |   'S'    |  'P'   |
+| 0x1001000C |    'I'   |    'M'  |   ' '    |  'n'   |
+| 0x10010008 |   'e'    |  ' '    |   'o'    |  'd'   |
+| 0x10010004 |   'n'    |   'u'   |   'M'    |  ' '   |
+| 0x10010000 |   'a'    |    'l'  |   'o'    |  'H'   |
 
 
 
