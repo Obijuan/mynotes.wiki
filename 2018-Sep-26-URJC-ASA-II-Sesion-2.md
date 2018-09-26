@@ -75,9 +75,7 @@ Ej. lui $1, 0x00001001  ---> Obtener su código máquina!!!!
 * **Paso 5**: Agrupamos en grupos de 4 bits:   0011 1100 0000 0001 0x1001
 * **Paso 6**: Pasamos a hexadecimal:  0x3C011001
 
-
-
-* Practicar con el resto de instrucciones
+### Practicar con el resto de instrucciones
 
 ## Segmento de datos
 
