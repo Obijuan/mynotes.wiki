@@ -1,7 +1,7 @@
-TODO
 
 * Ir Aula virtual
 * Bajar guión práctica
+* Bajar dispositivas del MARS
 
 ## Hola mundo
 
