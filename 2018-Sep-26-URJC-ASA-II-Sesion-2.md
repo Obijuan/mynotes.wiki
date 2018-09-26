@@ -77,6 +77,8 @@ Ej. lui $1, 0x00001001  ---> Obtener su código máquina!!!!
 
 ### Practicar con el resto de instrucciones
 
+ori, addiu, syscall
+
 ## Segmento de datos
 
 
