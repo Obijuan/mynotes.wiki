@@ -42,5 +42,14 @@ TODO
   * Ya por fin hay código máquina!!!!!!!!
   * LONGITUD INSTRUCCIONES: 32 bits (1 palabra) Obvio
 * Descomentamos el código completo. ¿Cuantas instrucciones en código máquina hay?
-* 
+* El programa en **código máquina** en hexadecimal es:
+
+```
+3c011001
+34240000
+24020004
+0000000c
+2402000a
+0000000c
+```
 
