@@ -63,6 +63,22 @@ El mapa de memoria del **segmento de código** (text) queda así:
 | 0x00400004 | 34     | 24     |  00    |   00   |
 | 0x00400000 | 3c     | 01     |  10    |   01   |
 
+## Codificación de instrucciones
+
+Ej. lui $1, 0x00001001  ---> Obtener su código máquina!!!!
+
+* **Paso 1**: Bajamos el [apéndice del Hennesy y patterson](http://pages.cs.wisc.edu/~larus/HP_AppA.pdf)
+* **Paso 2**: Buscamos la instrucción, a partir de la página A-50
+* **Paso 3**: Vemos su formato y sacamos el valor de los campos:
+  * Campos:  0xf  00000  rt=1, imm = 0x1001
+* **Paso 4**: Lo escribimos en binario todo:    001111 00000 00001 0x1001
+* **Paso 5**: Agrupamos en grupos de 4 bits:   0011 1100 0000 0001 0x1001
+* **Paso 6**: Pasamos a hexadecimal:  0x3C011001
+
+
+
+
+
 
 
 
