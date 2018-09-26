@@ -92,8 +92,17 @@ ori, addiu, syscall
 | 0x10010004 |   'n'    |   'u'   |   'M'    |  ' '   |
 | 0x10010000 |   'a'    |    'l'  |   'o'    |  'H'   |
 
+## Más tipos de datos
 
+Que lo hagan como ejercicio para practicar
 
+## Almacenamiento de bytes
+
+Idem. Se deja como ejercicio
+
+## Arrays y carga de memoria de registro
+
+Se deja como ejercicio. Ejecutar y probar. ¿Qué hace el programa?
 
 
 
