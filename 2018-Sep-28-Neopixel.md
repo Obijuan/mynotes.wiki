@@ -13,12 +13,14 @@ Los LEDs se controlan mediante **tranmisión serie**. El **periodo** de los bits
 
 Por tanto, el esquema básico de envío de bits es enviar tics periódicos con T=1.25us, y usar dos temporizadores de 400 y 800ns.
 
-Los temporizadores de mayor resolución que tenemos son los que miden el **tiempo en tics**. Para conseguir 400 y 800ns necesitamos:
+Los temporizadores de mayor resolución que tenemos son los que miden el **tiempo en tics**. Para conseguir **400ns** y **800ns** necesitamos:
 
 |Bit  | Tiempo nominal  |  tics  | Tiempo real | Error | Descripción |
 |-----|-----------------|--------|-------------|-------|-------------|
 |Bit 0|  400ns          |   5    |   417ns     | 17ns  | Tolerancia: +-150ns |
 |Bit 1|  800ns          |   10   |   833ns     | 33ns  | Tolerancia: +-150ns |
+
+El error es de 17ns y 33ns, que está dentro de lo permitido (tiene que ser menor de 150ns)
 
 
 
