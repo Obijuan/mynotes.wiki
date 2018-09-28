@@ -9,4 +9,13 @@
 
 # Nivel de bit
 
-TODO
+Los LEDs se controlan mediante **tranmisión serie**. El **periodo** de los bits es de **1.25 us** (nominal).  Si el pulso está a 1 durante 400ns, codifica un 0. Si lo está durante 800ns, un 1.
+
+Por tanto, el esquema básico de envío de bits es enviar tics periódicos con T=1.25us, y usar dos temporizadores de 400 y 800ns.
+
+Los temporizadores de mayor resolución que tenemos son los que miden el tiempo en tics. Para conseguir 400 y 800ns necesitamos:
+
+| Tiempo  |  tics  | Descripción |
+|---------|--------|-------------|
+|  400ns  |   x    |             |
+
