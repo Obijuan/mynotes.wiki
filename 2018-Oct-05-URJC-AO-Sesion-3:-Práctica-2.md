@@ -12,7 +12,7 @@
 
 * Comenzamos haciendo el ProgramaA: Creamos un documento nuevo: ProgA.asm
 * ¡¡Leer qué nos piden!! Lo escribimos en los comentarios
-```
+```mips
 # -- Leer dos números del usuario
 # -- Hacer la suma
 # -- Imprimir el resultado
