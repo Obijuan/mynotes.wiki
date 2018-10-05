@@ -19,6 +19,8 @@
 # -- Salir del programa
 ```
 
+* **¡¡Incidir en los mensajes de error!!**
+
 * Vamos rellenando poco a poco las diferentes partes, accediendo al manual
 
 ```assembly
@@ -49,3 +51,22 @@
 	syscall
 ```
 
+## Sumando desdde variables
+
+### Directiva .space. Suma de palabra y media palabra ¡¡Error!!
+
+```asm
+num1:	.space 2
+num2:   .space 4
+
+
+	.text
+	
+	# -- Leer dos números del usuario
+	
+	 la $t0, num1
+	 lh $s1, 0($t0)
+	 
+	 la $t0, num2
+	 lw $s2, 0($t0)
+```
