@@ -21,7 +21,7 @@
 
 * Vamos rellenando poco a poco las diferentes partes, accediendo al manual
 
-```asm
+```assembly
 	.text
 	
 	## -- Leer primer numero
