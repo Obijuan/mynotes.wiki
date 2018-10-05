@@ -21,7 +21,7 @@
 
 * Vamos rellenando poco a poco las diferentes partes, accediendo al manual
 
-```
+```mips
 	.text
 	
 	## -- Leer primer numero
