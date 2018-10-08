@@ -1,4 +1,4 @@
-# Ejemplo 1: Comparaciones. Programa para detectar si dos caracteres son iguales
+# Ejemplo 1: Comparaciones. Programa para detectar si dos números son iguales
 
 * Instrucciones de salto: Mirar apéndice del libro, o manual
 * Hacerlo paso a paso
