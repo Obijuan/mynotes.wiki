@@ -2,7 +2,7 @@
 
 * Hacerlo paso a paso
 
-```
+```asm
 	.data
 msg1:	.asciiz "Iguales\n"
 	
