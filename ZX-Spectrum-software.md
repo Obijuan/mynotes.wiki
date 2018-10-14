@@ -6,3 +6,6 @@ https://en.wikipedia.org/wiki/ZX_Spectrum_software
 
 ## Codificación de los bits
 
+* Modulación por anchura de pulso. La información va en la anchura del pulso
+
+
