@@ -74,7 +74,6 @@ fin:	#-- Guardar en la variable num
 cad:	.space 1024
 num:	.word 0
 signo:  .word 1  #-- Por defecto positivo
-pcad:	.word 0
 
 	.text
 	
