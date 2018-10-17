@@ -4,6 +4,8 @@ A raiz de [esta issue](https://github.com/cliffordwolf/picorv32/issues/92) en el
 
 * **Punto de partida**: Readme del repo de clifford del picorv32: https://github.com/cliffordwolf/picorv32/blob/master/README.md
 
+### Toolchain de Riscv
+
 Lo primero es tener la toolchain (software) compilada y lista. Las instrucciones están aquí: https://github.com/cliffordwolf/picorv32/blob/master/README.md#building-a-pure-rv32i-toolchain
 
 He hecho un clon del repositorio del picorv32 y desde su directorio raiz estoy probando el primer comando (que está tardando muchísimo!!!!)
@@ -66,5 +68,19 @@ Todo **ok**...
 git submodule update --init --recursive
 ```
 ...Esto está tardando media vida...
+
+**OK** ¡Madre mía....! ¡Media vida!
+
+```
+mkdir build; cd build
+../configure --with-arch=rv32i --prefix=/opt/riscv32i
+make -j$(nproc)
+```
+
+**FIN!**. Madre mía... pero parece que todo ha ido ok. Ahora voy a intentar compilar el firmware de ejemplo
+
+### Compilación del firmaware
+
+
 
 
