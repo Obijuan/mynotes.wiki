@@ -179,7 +179,17 @@ Falla al final porque.... **Aquí no tengo la placa!!!!!****
 
 ### Probando picosoc en la TinyFPGA
 
+Las indicaciones de Luke están aquí:
 
+https://discourse.tinyfpga.com/t/riscv-example-project-on-tinyfpga-bx/451
+
+Voy al directorio: TinyFPGA-BX/examples/picosoc, conecto la TinyFPGA y ejecuto:
+
+```
+$ make upload
+yosys -ql hardware.log -p 'synth_ice40 -top hardware -blif hardware.blif' hardware.v spimemio.v simpleuart.v picosoc.v picorv32.v
+arachne-pnr -d 8k -P cm81 -o hardware.asc -p hardware.pcf hardware.blif
+```
 
 
 
