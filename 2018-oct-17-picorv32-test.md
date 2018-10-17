@@ -125,7 +125,23 @@ sudo make install
 
 Vamos a por la compilación del firmaware. Hay instrucciones en el readme de aqui: https://github.com/cliffordwolf/picorv32/tree/master/picosoc
 
+Desde el directorio: picorv32/picosoc ejecuto:
 
+```
+make hx8kdemo_fw.elf
+riscv32-unknown-elf-gcc -DHX8KDEMO -march=rv32imc -Wl,-Bstatic,-T,sections.lds,--strip-debug -ffreestanding -nostdlib -o hx8kdemo_fw.elf start.s firmware.c
+make: riscv32-unknown-elf-gcc: Command not found
+Makefile:37: recipe for target 'hx8kdemo_fw.elf' failed
+make: *** [hx8kdemo_fw.elf] Error 127
+```
+El error es debido a que la toolchain NO está en el path...
+
+Si ejecuto la salida del make directamente desde consola, añadiendo el path, parece que sí va...
+
+```
+/opt/riscv32i/bin/riscv32-unknown-elf-gcc -DHX8KDEMO -march=rv32imc -Wl,-Bstatic,-T,sections.lds,--strip-debug -ffreestanding -nostdlib -o hx8kdemo_fw.elf start.s firmware.c
+```
+**OK**! Se me ha generado el hx8kdemo_fw.elf!!!!
 
 
 
