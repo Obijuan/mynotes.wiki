@@ -164,7 +164,22 @@ $ make hx8kprog
 yosys -ql hx8kdemo.log -p 'synth_ice40 -top hx8kdemo -blif hx8kdemo.blif' hx8kdemo.v spimemio.v simpleuart.v picosoc.v ../picorv32.v
 arachne-pnr -d 8k -o hx8kdemo.asc -p hx8kdemo.pcf hx8kdemo.blif
 ...
+...
+...
+iceprog hx8kdemo.bin
+init..
+Can't find iCE FTDI USB device (vendor_id 0x0403, device_id 0x6010 or 0x6014).
+ABORT.
+Makefile:30: recipe for target 'hx8kprog' failed
+make: *** [hx8kprog] Error 2
 ```
+Falla al final porque.... **Aquí no tengo la placa!!!!!****
+
+**PENDIENTE**
+
+### Probando picosoc en la TinyFPGA
+
+
 
 
 
