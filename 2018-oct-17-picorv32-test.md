@@ -16,5 +16,37 @@ $ make download-tools
 ```
 $ make -j$(nproc) build-tools
 ```
+Ha dado un mensaje de error, pero no está claro qué ha fallado...
+
+```
+make[5]: Leaving directory '/home/obijuan/develop/picorv32/riscv-gnu-toolchain-riscv32i/build/build-binutils-newlib/readline'
+config.status: executing libtool commands
+config.status: executing default-1 commands
+config.status: creating po/POTFILES
+config.status: creating po/Makefile
+make[4]: Leaving directory '/home/obijuan/develop/picorv32/riscv-gnu-toolchain-riscv32i/build/build-binutils-newlib'
+Makefile:848: recipe for target 'all' failed
+make[3]: *** [all] Error 2
+make[3]: Leaving directory '/home/obijuan/develop/picorv32/riscv-gnu-toolchain-riscv32i/build/build-binutils-newlib'
+Makefile:375: recipe for target 'stamps/build-binutils-newlib' failed
+make[2]: *** [stamps/build-binutils-newlib] Error 2
+make[2]: Leaving directory '/home/obijuan/develop/picorv32/riscv-gnu-toolchain-riscv32i/build'
+Makefile:154: recipe for target 'build-riscv32i-tools-bh' failed
+make[1]: *** [build-riscv32i-tools-bh] Error 2
+make[1]: Leaving directory '/home/obijuan/develop/picorv32'
+Makefile:160: recipe for target 'build-tools' failed
+make: *** [build-tools] Error 2
+```
+
+Ha compilado y creado cosas... pero ha dado ese fallo... yo sigo adelante a ver qué pasa...
+
+```
+sudo apt-get install autoconf automake autotools-dev curl libmpc-dev \
+        libmpfr-dev libgmp-dev gawk build-essential bison flex texinfo \
+        gperf libtool patchutils bc zlib1g-dev git libexpat1-dev
+```
+**OK**
+
+
 
 
