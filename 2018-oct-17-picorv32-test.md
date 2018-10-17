@@ -143,5 +143,28 @@ Si ejecuto la salida del make directamente desde consola, añadiendo el path, pa
 ```
 **OK**! Se me ha generado el hx8kdemo_fw.elf!!!!
 
+* Lo añadimos al path con esto:
+
+```
+export PATH=$PATH:/opt/riscv32i/bin/
+```
+
+Y si ahora se hace el make ya funciona bien:
+
+```
+make hx8kdemo_fw.elf
+```
+
+**OK**!!
+
+Ahora ya puedo hacer el proceso completo, que según indican en el readme es el objetivo **hx8kprog**
+
+```
+$ make hx8kprog
+yosys -ql hx8kdemo.log -p 'synth_ice40 -top hx8kdemo -blif hx8kdemo.blif' hx8kdemo.v spimemio.v simpleuart.v picosoc.v ../picorv32.v
+arachne-pnr -d 8k -o hx8kdemo.asc -p hx8kdemo.pcf hx8kdemo.blif
+...
+```
+
 
 
