@@ -79,6 +79,48 @@ make -j$(nproc)
 
 **FIN!**. Madre mía... pero parece que todo ha ido ok. Ahora voy a intentar compilar el firmware de ejemplo
 
+### Instalación de icestorm
+
+Puedo usar apio... pero voy a compilar las herramientas de icestorm primero. Sigo las instrucciones de aquí: http://www.clifford.at/icestorm/
+
+* Prerrequisitos:
+
+```
+sudo apt-get install build-essential clang bison flex libreadline-dev gawk tcl-dev libffi-dev git mercurial graphviz                        xdot pkg-config python python3 libftdi-dev
+```
+**OK**
+
+* Icestorm:
+```
+git clone https://github.com/cliffordwolf/icestorm.git icestorm
+cd icestorm
+make -j$(nproc)
+sudo make install
+```
+
+**OK**
+
+* Arachne:
+
+```
+git clone https://github.com/cseed/arachne-pnr.git arachne-pnr
+cd arachne-pnr
+make -j$(nproc)
+sudo make install
+```
+**OK**
+
+* Yosys:
+
+```
+git clone https://github.com/cliffordwolf/yosys.git yosys
+cd yosys
+make -j$(nproc)
+sudo make install
+```
+
+
+
 ### Compilación del firmaware
 
 
