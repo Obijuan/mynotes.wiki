@@ -119,9 +119,12 @@ make -j$(nproc)
 sudo make install
 ```
 
-
+**ok**
 
 ### Compilación del firmaware
+
+Vamos a por la compilación del firmaware. Hay instrucciones en el readme de aqui: https://github.com/cliffordwolf/picorv32/tree/master/picosoc
+
 
 
 
