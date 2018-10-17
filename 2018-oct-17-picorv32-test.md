@@ -45,8 +45,26 @@ sudo apt-get install autoconf automake autotools-dev curl libmpc-dev \
         libmpfr-dev libgmp-dev gawk build-essential bison flex texinfo \
         gperf libtool patchutils bc zlib1g-dev git libexpat1-dev
 ```
-**OK**
+**OK**.
 
+```
+# Ubuntu packages needed:
+sudo apt-get install autoconf automake autotools-dev curl libmpc-dev \
+        libmpfr-dev libgmp-dev gawk build-essential bison flex texinfo \
+    gperf libtool patchutils bc zlib1g-dev git libexpat1-dev
 
+sudo mkdir /opt/riscv32i
+sudo chown $USER /opt/riscv32i
+
+git clone https://github.com/riscv/riscv-gnu-toolchain riscv-gnu-toolchain-rv32i
+cd riscv-gnu-toolchain-rv32i
+git checkout c3ad555
+```
+Todo **ok**...
+
+```
+git submodule update --init --recursive
+```
+...Esto está tardando media vida...
 
 
