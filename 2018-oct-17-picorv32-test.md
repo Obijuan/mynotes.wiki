@@ -11,3 +11,10 @@ He hecho un clon del repositorio del picorv32 y desde su directorio raiz estoy p
 ```
 $ make download-tools
 ```
+**OK**: ha terminado y parece que va. Siguiente paso:
+
+```
+$ make -j$(nproc) build-tools
+```
+
+
