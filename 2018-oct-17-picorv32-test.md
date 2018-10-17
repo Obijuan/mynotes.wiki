@@ -211,5 +211,9 @@ $ make firmware.bin
 
 **OK**. El firmware sin problemas...
 
+***CONSEGUIDO!!!!!!*****  Lo he conseguido con apio!!!!!!!!! la hostia!!!!!!!!!!!!!!!!
+
+### Alhambra II
+
 
 
