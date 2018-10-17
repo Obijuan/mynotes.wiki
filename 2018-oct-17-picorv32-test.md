@@ -8,5 +8,6 @@ Lo primero es tener la toolchain (software) compilada y lista. Las instrucciones
 
 He hecho un clon del repositorio del picorv32 y desde su directorio raiz estoy probando el primer comando (que está tardando muchísimo!!!!)
 
+```
 $ make download-tools
-
+```
