@@ -241,9 +241,6 @@ rm -f icebreaker_syn.v icebreaker_syn_tb.vvp icebreaker_tb.vvp
 hx8kdemo.blif: hx8kdemo.v spimemio.v simpleuart.v picosoc.v ../picorv32.v
 	yosys -ql hx8kdemo.log -p 'synth_ice40 -top hx8kdemo -blif hx8kdemo.blif' $^
 
-hx8kdemo_syn.v: hx8kdemo.blif
-	yosys -p 'read_blif -wideports hx8kdemo.blif; write_verilog hx8kdemo_syn.v'
-
 hx8kdemo.asc: hx8kdemo.pcf hx8kdemo.blif
 	arachne-pnr -d 8k -o hx8kdemo.asc -p hx8kdemo.pcf hx8kdemo.blif
 
@@ -397,6 +394,26 @@ $ make clean
 $ make hx8kprog
 ```
 
+* **SIIII!!!!** Funciona!!!. Algunos datos para estadísticas:
+
+```
+place...
+  initial wire length = 113022
+  at iteration #50: temp = 12.916, wire length = 101666
+  at iteration #100: temp = 7.34662, wire length = 75944
+  at iteration #150: temp = 3.96982, wire length = 50800
+  at iteration #200: temp = 1.74722, wire length = 35111
+  at iteration #250: temp = 0.120383, wire length = 26272
+  at iteration #300: temp = 2.68463e-06, wire length = 25715
+  final wire length = 25690
+
+After placement:
+PIOs       17 / 206
+PLBs       869 / 960
+BRAMs      6 / 32
+```
+
+## Probando picosoc en la Alhambra II
 
 
 
