@@ -435,6 +435,17 @@ total 168
 
 ```
 
+* Antes de hacerlo con apio, voy a intentar hacer con el mismo makefile... necesito saber los parámetros que se le pasan a la A2. Los voy a leer desde icestudio con la nueva opción de view output:
+
+```
+yosys -p "synth_ice40 -blif hardware.blif" -q main.v
+Warning: Wire main.\vce1443.vbd6086.rst is used but has no driver.
+arachne-pnr -d 8k -P tq144:4k -p main.pcf -o hardware.asc -q hardware.blif
+```
+
+Lo voy a poner en el makefile...
+
+
 
 
 
