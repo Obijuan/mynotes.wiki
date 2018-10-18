@@ -386,6 +386,8 @@ Tengo que averiguar por qué pasa esto... Al sintetizar aparece un warning... qu
 Warning: Wire hx8kdemo.\soc.spimemio.xfer.flash_io3_di is used but has no driver.
 Warning: Wire hx8kdemo.\soc.spimemio.xfer.flash_io2_di is used but has no driver
 ```
+* Joder.... ahora sí ha pasado.... creo que es un poco aleatorio... bueno... voy a seguir simplificando....
+
 
 
 
