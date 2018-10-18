@@ -389,6 +389,18 @@ Warning: Wire hx8kdemo.\soc.spimemio.xfer.flash_io2_di is used but has no driver
 * Joder.... ahora sí ha pasado.... creo que es un poco aleatorio... bueno... voy a seguir simplificando....
 * Acabo de eliminar los pines **flash_io2** y **flash_io3** de todos los verilog... y vuelvo a sintetizar... a ver si hay suerte...
 
+**SIIIIII!!!!!***** Genial!!!!!
+* Lo siguiente será migrarlo a la Alhambra II... antes voy a hacer un make clean y sintetizarlo de nuevo a ver si va bien....
+
+```
+$ make clean
+$ make hx8kprog
+```
+
+
+
+
+
 
 
 
