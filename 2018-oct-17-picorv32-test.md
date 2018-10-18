@@ -281,7 +281,13 @@ clean:
 .PHONY: icebprog icebprog_fw icebsim icebsynsim
 ```
 
-* Construimos el proyecto:
+* **Añadimos el path** con la toolchain del riscv: 
+
+```bash
+export PATH=$PATH:/opt/riscv32i/bin/
+```
+
+* **Construimos** el proyecto:
 
 
 
