@@ -372,6 +372,20 @@ $ make hx8kprog
 
 Voy a intentar eliminar todos los cables de la flash no usados, para dejar lo mínimo, y comprobar si funciona...
 
+* Ha fallado:
+
+```
+fatal error: failed to route
+Makefile:11: recipe for target 'hx8kdemo.asc' failed
+make: *** [hx8kdemo.asc] Error 1
+```
+
+Tengo que averiguar por qué pasa esto... Al sintetizar aparece un warning... que tal vez esté relacionado:
+
+```
+Warning: Wire hx8kdemo.\soc.spimemio.xfer.flash_io3_di is used but has no driver.
+Warning: Wire hx8kdemo.\soc.spimemio.xfer.flash_io2_di is used but has no driver
+```
 
 
 
