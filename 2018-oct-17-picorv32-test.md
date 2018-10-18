@@ -368,6 +368,9 @@ $ make hx8kprog
 ```
 **OK!!!!!!**
 
+### Simplificando en la breakboard
+
+Voy a intentar eliminar todos los cables de la flash no usados, para dejar lo mínimo, y comprobar si funciona...
 
 
 
