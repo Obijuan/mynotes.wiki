@@ -215,7 +215,9 @@ $ make firmware.bin
 
 # Jueves, Oct-18-2018
 
-Ya tengo lo breakboard! La he puesto en marcha con Icestudio: OK! (**NOTA**: Creo que los LEDs están con los pesos cambiados. Lo confirmaré más adelante...)
+Ya tengo lo **breakboard**! La he puesto en marcha con Icestudio: OK! (**NOTA**: Creo que los LEDs están con los pesos cambiados. Lo confirmaré más adelante...)
+
+## Probando en la breakboard
 
 * Voy a bajar el proyecto picosoc de nuevo, desde 0: **OK**. He borrado los ficheros relacionados con la icebreaker
 * Limpiamos el proyecto:
@@ -291,12 +293,20 @@ export PATH=$PATH:/opt/riscv32i/bin/
 
 ```
 $ make hx8kdemo.bin
+...
+...
+...
+write_txt hx8kdemo.asc...
+icetime -d hx8k -c 12 -mtr hx8kdemo.rpt hx8kdemo.asc
+// Reading input .asc file..
+// Reading 8k chipdb file..
+// Creating timing netlist..
+// Timing estimate: 33.19 ns (30.13 MHz)
+// Checking 83.33 ns (12.00 MHz) clock constraint: PASSED.
+icepack hx8kdemo.asc hx8kdemo.bin
 ```
+* **ok!!**. Todo sintetizado!!!!!!!
 
-
-
-
-### Alhambra II
 
 
 
