@@ -415,6 +415,25 @@ BRAMs      6 / 32
 
 ## Probando picosoc en la Alhambra II
 
+* Copio el proyecto anterior en este directorio: ~/develop/FPGAwars/Alhambra-II-FPGA/examples/picorv32/picosoc$
+* Elimino ficheros que no son necesarios. Los ficheros que tenemos son:
+
+```
+$ ls -l
+total 168
+-rw-r--r-- 1 obijuan obijuan 14358 oct 17 15:44 firmware.c
+-rw-r--r-- 1 obijuan obijuan   836 oct 17 15:44 hx8kdemo.pcf
+-rw-r--r-- 1 obijuan obijuan  3232 oct 18 08:32 hx8kdemo.v
+-rw-r--r-- 1 obijuan obijuan  1608 oct 18 08:39 Makefile
+-rw-r--r-- 1 obijuan obijuan 92469 oct 18 08:01 picorv32.v
+-rw-r--r-- 1 obijuan obijuan  6623 oct 18 08:42 picosoc.v
+-rw-r--r-- 1 obijuan obijuan  2410 oct 17 15:44 sections.lds
+-rw-r--r-- 1 obijuan obijuan  3514 oct 17 15:44 simpleuart.v
+-rw-r--r-- 1 obijuan obijuan  8548 oct 18 08:00 spiflash.v
+-rw-r--r-- 1 obijuan obijuan 13476 oct 18 08:50 spimemio.v
+-rw-r--r-- 1 obijuan obijuan  2431 oct 17 15:44 start.s
+
+```
 
 
 
