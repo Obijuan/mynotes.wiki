@@ -470,6 +470,8 @@ icepack hx8kdemo.asc hx8kdemo.bin
 ```
 
 * **SIII!!!!** Joder... ha sintetizado!!!!!!
+* Joder... mierda... no ha ido.... el led de cfg se queda encendido... y ningún led se enciende... tampoco sale nada por el puerto serie.... Algo no está bien... me cago en to.....
+* La síntesis, firmware y carga con **make hx8kprog** va bien... pero nero no ejecuta.... joder!
 
 
 
