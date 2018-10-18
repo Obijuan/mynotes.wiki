@@ -311,6 +311,50 @@ icepack hx8kdemo.asc hx8kdemo.bin
 ```
 make hx8kdemo_fw.bin
 ```
+* Ahora lo cargamos todos en la Breakout:
+
+```
+$ make hx8kprog
+iceprog hx8kdemo.bin
+init..
+cdone: high
+reset..
+cdone: low
+flash ID: 0x20 0xBA 0x16 0x10 0x00 0x00 0x23 0x12 0x42 0x18 0x14 0x00 0x58 0x00 0x18 0x03 0x11 0x11 0xA3 0xF8
+file size: 135100
+erase 64kB sector at 0x000000..
+erase 64kB sector at 0x010000..
+erase 64kB sector at 0x020000..
+programming..
+reading..
+VERIFY OK
+cdone: high
+Bye.
+iceprog -o 1M hx8kdemo_fw.bin
+init..
+cdone: high
+reset..
+cdone: low
+flash ID: 0x20 0xBA 0x16 0x10 0x00 0x00 0x23 0x12 0x42 0x18 0x14 0x00 0x58 0x00 0x18 0x03 0x11 0x11 0xA3 0xF8
+file size: 5656
+erase 64kB sector at 0x100000..
+programming..
+reading..
+VERIFY OK
+cdone: high
+Bye.
+```
+
+*  **¡¡Ha cargado!!**. Todos los LEDs se ponen a parpadear a frecuencia baja (periodo mayor a 1seg).
+* Voy a poner en marcha las comunicaciones serie... Parece que el dispositivo serie es **/dev/ttyUSB1**... SIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIII. Velocidad: 115200 Baudios!
+* JODER!!! **FUNCIONA!!!!!** DIOS!!!!!!. Veo la información en la terminal!!!!!
+
+
+
+
+
+
+
 
 
 
