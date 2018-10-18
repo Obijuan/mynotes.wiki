@@ -445,9 +445,31 @@ arachne-pnr -d 8k -P tq144:4k -p main.pcf -o hardware.asc -q hardware.blif
 
 Lo voy a poner en el makefile...
 
+OK. He modificado el makefile y el fichero de restricciones... Sintetizamos!
 
+```
+$make hx8kdemo.bin
+...
+...
+  pass 17, 1 shared.
+  pass 18, 0 shared.
 
+After routing:
+span_4     12512 / 29696
+span_12    2209 / 5632
 
+  route time 41.25s
+write_txt hx8kdemo.asc...
+icetime -d hx8k -c 12 -mtr hx8kdemo.rpt hx8kdemo.asc
+// Reading input .asc file..
+// Reading 8k chipdb file..
+// Creating timing netlist..
+// Timing estimate: 33.53 ns (29.82 MHz)
+// Checking 83.33 ns (12.00 MHz) clock constraint: PASSED.
+icepack hx8kdemo.asc hx8kdemo.bin
+```
+
+* **SIII!!!!** Joder... ha sintetizado!!!!!!
 
 
 
