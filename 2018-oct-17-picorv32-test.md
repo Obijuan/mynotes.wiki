@@ -472,6 +472,45 @@ icepack hx8kdemo.asc hx8kdemo.bin
 * **SIII!!!!** Joder... ha sintetizado!!!!!!
 * Joder... mierda... no ha ido.... el led de cfg se queda encendido... y ningún led se enciende... tampoco sale nada por el puerto serie.... Algo no está bien... me cago en to.....
 * La síntesis, firmware y carga con **make hx8kprog** va bien... pero nero no ejecuta.... joder!
+* ¡¡¡¡¡¡FUNCIONA!!!!!!! sIIIIIIIIIIIIIIIIIIIIIIIIIII!!!! Joder!!! El miso y mosi están cambiados!!!!!!!!!
+* Subida la configuración actual a github: https://github.com/FPGAwars/Alhambra-II-FPGA/tree/master/examples/picorv32/picosoc
+
+### Alhambra-II y Apio
+
+El siguiente paso es lograr sintetizarlo todo con apio... vamos a ellos!!!
+
+* He añadido el prefijo **/opt/riscv32i/bin/** a las llamadas al gcc en el makefile, para no tener que estar exportando el path... ¡Funciona!
+* Invocamos apio con el comando:
+
+```
+$ apio build -v
+...
+...
+After routing:
+span_4     12777 / 29696
+span_12    2228 / 5632
+
+route time 37.72s
+write_txt hardware.asc...
+icepack hardware.asc hardware.bin
+======================== [SUCCESS] Took 145.31 seconds
+```
+
+* **¡Ha sintetizado!!!**.  Tengo generado el hardware.bin!!!!.... Lo cargamos a ver....
+
+```
+$ apio upload -v
+```
+* ¡¡Funciona!!!!!!!! Como ya staba cargado el firmware... va bien... Ahora tengo que cargar el firmaware de manera independiente...
+
+```
+$ make hx8kprog_fw
+```
+* **Perfecto!!!!!!** :-)
+
+
+
+
 
 
 
