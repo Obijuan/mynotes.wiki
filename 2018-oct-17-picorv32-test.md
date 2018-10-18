@@ -387,6 +387,7 @@ Warning: Wire hx8kdemo.\soc.spimemio.xfer.flash_io3_di is used but has no driver
 Warning: Wire hx8kdemo.\soc.spimemio.xfer.flash_io2_di is used but has no driver
 ```
 * Joder.... ahora sí ha pasado.... creo que es un poco aleatorio... bueno... voy a seguir simplificando....
+* Acabo de eliminar los pines **flash_io2** y **flash_io3** de todos los verilog... y vuelvo a sintetizar... a ver si hay suerte...
 
 
 
