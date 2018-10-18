@@ -349,6 +349,24 @@ Bye.
 * Voy a poner en marcha las comunicaciones serie... Parece que el dispositivo serie es **/dev/ttyUSB1**... SIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIII. Velocidad: 115200 Baudios!
 * JODER!!! **FUNCIONA!!!!!** DIOS!!!!!!. Veo la información en la terminal!!!!!
 
+* Voy a probar a quitar los pines de debug... para simplificar el fichero **hx8kdemo.v**, y lo volvemos a sintetizar:
+
+```
+$ time make hx8kdemo.bin
+// Timing estimate: 36.45 ns (27.43 MHz)
+// Checking 83.33 ns (12.00 MHz) clock constraint: PASSED.
+icepack hx8kdemo.asc hx8kdemo.bin
+
+real	2m24,277s
+user	2m23,519s
+sys	0m0,680s
+```
+* Grabamos y probamos...
+
+```
+$ make hx8kprog
+```
+**OK!!!!!!**
 
 
 
