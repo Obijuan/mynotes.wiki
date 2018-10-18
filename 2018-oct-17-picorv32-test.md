@@ -287,8 +287,11 @@ clean:
 export PATH=$PATH:/opt/riscv32i/bin/
 ```
 
-* **Construimos** el proyecto:
+* **Sintetizamos** el proyecto:
 
+```
+$ make hx8kdemo.bin
+```
 
 
 
