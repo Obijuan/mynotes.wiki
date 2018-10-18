@@ -306,7 +306,11 @@ icetime -d hx8k -c 12 -mtr hx8kdemo.rpt hx8kdemo.asc
 icepack hx8kdemo.asc hx8kdemo.bin
 ```
 * **ok!!**. Todo sintetizado!!!!!!!
+* Compilamos el firmware:
 
+```
+make hx8kdemo_fw.bin
+```
 
 
 
