@@ -213,6 +213,13 @@ $ make firmware.bin
 
 ***CONSEGUIDO!!!!!!*****  Lo he conseguido con apio!!!!!!!!! la hostia!!!!!!!!!!!!!!!!
 
+# Jueves, Oct-18-2018
+
+Ya tengo lo breakboard! La he puesto en marcha con Icestudio: OK! (**NOTA**: Creo que los LEDs están con los pesos cambiados. Lo confirmaré más adelante...)
+
+* Voy a bajar el proyecto picosoc de nuevo, desde 0
+
+
 ### Alhambra II
 
 
