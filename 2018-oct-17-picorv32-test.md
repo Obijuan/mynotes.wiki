@@ -501,12 +501,14 @@ icepack hardware.asc hardware.bin
 ```
 $ apio upload -v
 ```
-* ¡¡Funciona!!!!!!!! Como ya staba cargado el firmware... va bien... Ahora tengo que cargar el firmaware de manera independiente...
+* ¡¡Funciona!!!!!!!! Como ya estaba cargado el firmware... va bien... Ahora tengo que cargar el firmaware de manera independiente...
 
 ```
 $ make hx8kprog_fw
 ```
 * **Perfecto!!!!!!** :-)
+
+* He modificado el .pcf para usar solo lo que tiene el picosoc, y focalizarse en las conexiones. **OK**... ¡¡Funciona!!!
 
 
 
