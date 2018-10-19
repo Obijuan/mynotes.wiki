@@ -1,3 +1,6 @@
+* Anuncios: Charla hacking el 24 de Oct
+* Clase del próximo viernes: muy importante! La pila
+
 ## Contenido
 
 * [Comparaciones](#1-comparaciones)
