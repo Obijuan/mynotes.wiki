@@ -1,11 +1,13 @@
 ## Contenido
 
-* []()
+* [Comparaciones](#1-comparaciones)
+  * [Ejemplo 1: Números iguales]()
 
 ## 1. Comparaciones
 * Instrucciones beq, bne, bgt... Mirar apéndice A-59
 
-### Ejemplo 1: Indicar si dos números introducidos por la consola son iguales o no
+### Ejemplo 1: Números iguales
+* Indicar si dos números introducidos por la consola son iguales o no
 
 ### Ejercicio: Indicar cual de los dos números (supondremos que son diferentes), es mayor. Imprimir el mayor
 
