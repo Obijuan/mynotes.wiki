@@ -160,5 +160,67 @@ fin:
 
 ### Ejemplo 4: Convertir un número positivo
 
+```asm
+	.data
+cad:	.space 1024
 
+
+	#-- Convertir una cadena de texto a un numero
+	
+	.text
+	
+	#-- Pedir la cadena al usuario
+	li $v0, 8
+	la $a0, cad
+	li $a1, 1024
+	syscall
+	
+	#-- Num: Numero a calcular --> s1
+	#-- Puntero a la cadena: --> s0
+	#-- Caracter actual: car --> s2
+	
+	#-- num = 0;
+	li $s1, 0
+	
+	#-- Inicializar puntero
+	la $s0, cad
+	
+	
+	#-- Repetir
+bucle:
+
+	#-- Leer caracter actual
+	lb $s2, 0($s0)
+	
+	#--si es \n terminar
+	li $t0, '\n'
+	beq $s2, $t0, fin 
+
+	#--   num = num * 10;
+	li $t0, 10
+	mult $s1, $t0
+	mflo $s1	
+	
+	#-- Restar '0' para convertirlo a numero
+	subi $s2, $s2, '0'
+	
+	#--   num = num + (car - '0')
+	add $s1, $s1, $s2
+	
+	#-- Apuntar al siguiente caracter
+	addi $s0, $s0, 1
+	b bucle
+	
+fin:
+
+	#-- Imprimir número
+	li $v0, 1
+	move $a0, $s1
+	syscall
+	
+	#-- Fin
+	li $v0, 10
+	syscall
+
+```
 
