@@ -4,7 +4,7 @@
 * Lectura de cadenas de caracteres (Ej. Recorrer la cadena)
 * Conversión de cadena a número: atoi
 
-## Comparaciones
+## 1. Comparaciones
 * Instrucciones beq, bne, bgt... Mirar apéndice A-59
 
 ### Ejemplo 1: Indicar si dos números introducidos por la consola son iguales o no
