@@ -1,7 +1,7 @@
 ## Contenido
 
 * [Comparaciones](#1-comparaciones)
-  * [Ejemplo 1: Números iguales]()
+  * [Ejemplo 1: Números iguales](#ejemplo-1-n%C3%BAmeros-iguales)
 
 ## 1. Comparaciones
 * Instrucciones beq, bne, bgt... Mirar apéndice A-59
