@@ -92,7 +92,7 @@ fin:	li $v0, 10
 ### Ejercicio: Imprimir n multiplos del número A
 * Se introducen los números A y n y se devuelve:  Ax1, Ax2, ..., Axn
 
-## Leer una línea de texto en la consola
+## 3. Leer una línea de texto en la consola
 * Aprender a introducir cadenas
 * Opción de mars para que aparezca el diálogo de introducción de datos
 * Las cadenas terminan en \n
