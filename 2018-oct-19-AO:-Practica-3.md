@@ -12,6 +12,7 @@
 * [3. Leer una cadena de texto](#3-leer-una-l%C3%ADnea-de-texto-en-la-consola)
   * [Ejemplo 3: Recorrer la cadena](#ejemplo-3-recorrer-la-cadena)
   * [Ejercicio: palindromo.asm](#ejercicio-pal%C3%ADndromo)
+* [4. Conversión de texto a número](#4-conversion-de-texto-a-n%C3%BAmero)
 
 ## 1. Comparaciones
 * Instrucciones beq, bne, bgt... Mirar apéndice A-59
