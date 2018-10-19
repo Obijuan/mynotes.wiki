@@ -6,13 +6,12 @@
 * [Comparaciones](#1-comparaciones)
   * [Ejemplo 1: Números iguales](#ejemplo-1-n%C3%BAmeros-iguales)
 
+
 ## 1. Comparaciones
 * Instrucciones beq, bne, bgt... Mirar apéndice A-59
 
 ### Ejemplo 1: Números iguales
 * Indicar si dos números introducidos por la consola son iguales o no
-
-### Ejercicio: Indicar cual de los dos números (supondremos que son diferentes), es mayor. Imprimir el mayor
 
 ```asm
 	.data
@@ -45,6 +44,8 @@ cad:	.asciiz "Son iguales\n"
 fin:	li $v0, 10
 	syscall	
 ```
+
+### Ejercicio: Indicar cual de los dos números (supondremos que son diferentes), es mayor. Imprimir el mayor
 
 ## Bucles
 * Ahora que sabemos comparar ya podemos hacer bucles: realizar acciones que se repiten n veces
