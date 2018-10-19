@@ -1,8 +1,6 @@
 * Anuncios: Charla hacking el 24 de Oct. Aula 322. 15h
-```
 Esta charla consistirá en explicar como es el mundo del Hacking a nivel profesional e investigación desde el punto de vista de dos consultores de seguridad que trabajan en IOActive, una de las empresas mas importantes del mundo en el sector. Te has preguntando alguna vez, como los Hackers comprometen una pagina web? un sistema operativo?  Un banco? un cajero automático? un coche? o incluso un barco o un avión? Se cubrirán brevemente las principales áreas de la seguridad ofensiva y se mostraran ejemplos prácticos con los que poder comprender como se afrontan estos problemas.
 Te gustaría dedicarte a este sector pero no sabes como empezar? Nosotros te contamos como hacerlo bajo nuestras propias experiencias. 
-```
 
 * Clase del próximo viernes: muy importante! La pila
 
