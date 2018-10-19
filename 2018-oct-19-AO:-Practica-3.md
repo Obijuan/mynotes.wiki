@@ -102,11 +102,58 @@ fin:	li $v0, 10
 
 ### Ejemplo 3: Recorrer la cadena
 
+```asm
+	.data
+cad:	.space 1024
 
+	.text
+	#-- Leer una cadena introducida por el usuario
+	li $v0, 8
+	la $a0, cad
+	li $a1, 1024
+	syscall
+	
+	#-- Recorrer una cadena 
+	#-- s0: puntero al caracter a leer
+	la $s0, cad
+	
+	
+bucle:
+	#-- Leer caracter apuntado --> s1
+	lb $s1, 0($s0)
+	
+	#-- Imprimir caracter
+	move $a0, $s1
+	li $v0, 11
+	syscall
+	
+	#-- Imprimir caracter
+	li $a0, '\n'
+	li $v0, 11
+	syscall
+	
+	
+	#-- Si es \n, terminar
+	li $t1, '\n'
+	beq $s1,$t1, fin
+	
+	#-- Apuntar al siguiente caracter
+	addi $s0, $s0, 1
+	b bucle
+	
+	#-- Imprimir cada uno de los caracteres
+	
+	#-- Fin
+fin:	
+	li $v0,10
+	syscall
+```
 
 ### Ejercicio: Palíndromo
 
-## Convertir una cadena de texto en un número
+* Explicar el algoritmo
+
+## 4. Conversion de texto a número
 * Algoritmo de conversión
 
 ### Ejemplo 4: Convertir un número positivo
