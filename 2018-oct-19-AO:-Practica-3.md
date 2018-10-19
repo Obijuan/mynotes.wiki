@@ -1,8 +1,6 @@
-## Ideas importantes
-* Realizar comparaciones. Instrucciones de salto condicional (Ej. Dos numeros iguales)
-* Bucles (Ej. Contar del 1 al 10)
-* Lectura de cadenas de caracteres (Ej. Recorrer la cadena)
-* Conversión de cadena a número: atoi
+## Contenido
+
+* []()
 
 ## 1. Comparaciones
 * Instrucciones beq, bne, bgt... Mirar apéndice A-59
