@@ -48,7 +48,7 @@ fin:	li $v0, 10
 ### Ejercicio A: mayor.asm
 * Realizar en casa
 
-## Bucles
+## 2. Bucles
 * Ahora que sabemos comparar ya podemos hacer bucles: realizar acciones que se repiten n veces
 
 ### Ejemplo 2: Imprimir los números del 1 al 10
