@@ -55,7 +55,8 @@ fin:	li $v0, 10
 
 ### Ejemplo 2: Imprimir los números del 1 al 10
 
-### Ejercicio: Imprimir n multiplos del número A: A*1, A*2, ..., A*n. Tanto n como A se introducen por el teclado
+### Ejercicio: Imprimir n multiplos del número A
+* Se introducen los números A y n y se devuelve:  A*1, A*2, ..., A*n
 
 ## Leer una línea de texto en la consola
 * Aprender a introducir cadenas
