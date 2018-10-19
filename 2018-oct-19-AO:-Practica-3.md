@@ -90,7 +90,7 @@ fin:	li $v0, 10
 ```
 
 ### Ejercicio: Imprimir n multiplos del número A
-* Se introducen los números A y n y se devuelve:  A*1, A*2, ..., A*n
+* Se introducen los números A y n y se devuelve:  A***1, A***2, ..., A***n
 
 ## Leer una línea de texto en la consola
 * Aprender a introducir cadenas
