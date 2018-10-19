@@ -55,6 +55,40 @@ fin:	li $v0, 10
 
 ### Ejemplo 2: Imprimir los números del 1 al 10
 
+```asm	
+	#-- Imprimir los números del 1 al 10
+	
+	.text
+	
+	#-- Indice: s1
+	#-- i = 0
+	li $s1, 0
+	
+	#-- repetir
+bucle:
+	#--   i = i + 1
+	addi $s1, $s1, 1
+	
+	#--   print i
+	li $v0, 1
+	move $a0, $s1
+	syscall
+	
+	#-- print \n
+	li $v0, 11
+	li $a0, '\n'
+	syscall
+	
+	#-- si i es 10, terminar
+	li $t1, 10
+	beq $s1, $t1, fin
+	
+	b bucle
+	
+fin:	li $v0, 10
+	syscall
+```
+
 ### Ejercicio: Imprimir n multiplos del número A
 * Se introducen los números A y n y se devuelve:  A*1, A*2, ..., A*n
 
