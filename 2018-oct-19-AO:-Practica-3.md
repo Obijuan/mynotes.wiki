@@ -7,6 +7,8 @@
   * [Ejemplo 1: Números iguales](#ejemplo-1-n%C3%BAmeros-iguales)
   * [Ejercicio: mayor.asm](#ejercicio-a-mayorasm)
 * [2. Bucles](#2-bucles)
+  * [Ejemplo 2: Imprimir números del 1 al 10](#ejemplo-2-imprimir-los-n%C3%BAmeros-del-1-al-10)
+  * [Ejercicio: multiplos]()
 
 ## 1. Comparaciones
 * Instrucciones beq, bne, bgt... Mirar apéndice A-59
