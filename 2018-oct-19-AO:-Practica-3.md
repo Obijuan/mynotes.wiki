@@ -9,6 +9,7 @@
 * [2. Bucles](#2-bucles)
   * [Ejemplo 2: Imprimir números del 1 al 10](#ejemplo-2-imprimir-los-n%C3%BAmeros-del-1-al-10)
   * [Ejercicio: multiplos]()
+* [3. Leer una cadena de texto](#3-leer-una-l%C3%ADnea-de-texto-en-la-consola)
 
 ## 1. Comparaciones
 * Instrucciones beq, bne, bgt... Mirar apéndice A-59
