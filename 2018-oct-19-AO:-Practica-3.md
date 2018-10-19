@@ -13,6 +13,7 @@
   * [Ejemplo 3: Recorrer la cadena](#ejemplo-3-recorrer-la-cadena)
   * [Ejercicio: palindromo.asm](#ejercicio-pal%C3%ADndromo)
 * [4. Conversión de texto a número](#4-conversion-de-texto-a-n%C3%BAmero)
+  * [Ejemplo 4: Convertir un número positivo](#ejemplo-4-convertir-un-n%C3%BAmero-positivo)
 
 ## 1. Comparaciones
 * Instrucciones beq, bne, bgt... Mirar apéndice A-59
