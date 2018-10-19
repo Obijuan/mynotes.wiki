@@ -39,13 +39,13 @@ cad:	.asciiz "Son iguales\n"
 	la $a0, cad
 	syscall
 	
-	
 	#-- No son iguales: terminar
 fin:	li $v0, 10
 	syscall	
 ```
 
-### Ejercicio: Indicar cual de los dos números (supondremos que son diferentes), es mayor. Imprimir el mayor
+### Ejercicio A: mayor.asm
+* Realizar en casa
 
 ## Bucles
 * Ahora que sabemos comparar ya podemos hacer bucles: realizar acciones que se repiten n veces
