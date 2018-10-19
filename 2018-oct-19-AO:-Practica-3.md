@@ -14,6 +14,38 @@
 
 ### Ejercicio: Indicar cual de los dos números (supondremos que son diferentes), es mayor. Imprimir el mayor
 
+```asm
+	.data
+cad:	.asciiz "Son iguales\n"
+	
+	#-- Indicar si dos números introducidos por la consola son iguales
+
+	.text
+			
+	#-- Pedir operando a --> s1
+	li $v0, 5
+	syscall
+	move $s1, $v0
+	
+	#-- Pedir operando b --> s2
+	li $v0, 5
+	syscall
+	move $s2, $v0
+	
+	#-- Si no son iguales terminar
+	bne $s1, $s2, fin 
+	
+	#-- Son iguales: imprimir la cadena
+	li $v0, 4
+	la $a0, cad
+	syscall
+	
+	
+	#-- No son iguales: terminar
+fin:	li $v0, 10
+	syscall	
+```
+
 ## Bucles
 * Ahora que sabemos comparar ya podemos hacer bucles: realizar acciones que se repiten n veces
 
