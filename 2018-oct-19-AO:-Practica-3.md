@@ -3,7 +3,7 @@
 
 ## Contenido
 
-1. [Comparaciones](#1-comparaciones)
+* [1. Comparaciones](#1-comparaciones)
   * [Ejemplo 1: Números iguales](#ejemplo-1-n%C3%BAmeros-iguales)
   * [Ejercicio: mayor.asm](#ejercicio-a-mayorasm)
 
