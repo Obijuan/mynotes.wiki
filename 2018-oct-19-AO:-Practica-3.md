@@ -10,6 +10,7 @@
   * [Ejemplo 2: Imprimir números del 1 al 10](#ejemplo-2-imprimir-los-n%C3%BAmeros-del-1-al-10)
   * [Ejercicio: multiplos](#ejercicio-imprimir-n-multiplos-del-n%C3%BAmero-a)
 * [3. Leer una cadena de texto](#3-leer-una-l%C3%ADnea-de-texto-en-la-consola)
+  * [Ejemplo 3: Recorrer la cadena](#ejemplo-3-recorrer-la-cadena)
 
 ## 1. Comparaciones
 * Instrucciones beq, bne, bgt... Mirar apéndice A-59
@@ -99,6 +100,8 @@ fin:	li $v0, 10
 * Las cadenas terminan en \n
 
 ### Ejemplo 3: Recorrer la cadena
+
+
 
 ### Ejercicio: Palíndromo
 
