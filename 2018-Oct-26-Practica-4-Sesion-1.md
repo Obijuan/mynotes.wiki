@@ -137,8 +137,12 @@ saludo1:
 ## Pila
 * **Pila**: zona de memoria usada para salvar y restaurar este contexto
 * Implementación de la pila: De muchas formas!!! Pero usaremos el convenio
+* Puntero de pila: $sp (Stack Pointer). Registro que apunta a la dirección dispoinible
+* La pila crece hacia abajo
+* Para cada función creamos su **marco de pila**: la zona de la pila que usará nuestra función. Y sólo nuestra función!!!!
+* Nosotros usaremos marcos de pila de 32 bytes (8 palabras: nos permite almacenar 8 registros)
+* **Dibujo del marco de pila**
 
 
- 
 
 
