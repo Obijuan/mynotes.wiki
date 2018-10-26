@@ -81,5 +81,8 @@ saludo1:
 ```
 * Al llamar con jal: se modifica el PC para saltar. Se guarda en $ra la dirección de retorno: dirección de la siguiente instrucción
 * Hacer la simulación en la pizarra
+* Esto lo hace la CPU por nosotros, para dar soporte a subrutinas, PERO de solo 1 nivel
+
+
 
 
