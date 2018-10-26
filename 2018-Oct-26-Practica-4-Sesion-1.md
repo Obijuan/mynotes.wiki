@@ -6,9 +6,8 @@
 * [La pila](#pila)
 * [Convenio de uso de registros](#convenio-de-uso-de-registros)
 * [Subrutinas y parámetros: Convenio de paso de parámetros](#subrutinas-y-par%C3%A1metros-convenio-de-paso-de-par%C3%A1metros)
-* Recursividad. Profundidad n (fact.asm)
-  * Simulación en la pizarra
-  * Ejercicios: Optimización! (próximo día)
+* [Recursividad. Calculo del factorial]()
+
 
 ## Subrutinas. Profundidad 1
 
@@ -310,5 +309,6 @@ mult2:
 ```
 ## Recursividad. Cálculo del factorial
 
-
+  * Simulación en la pizarra
+  * Ejercicios: Optimización! (próximo día)
 
