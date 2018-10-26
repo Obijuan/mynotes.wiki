@@ -209,5 +209,40 @@ saludo1:
 	  
 ```
 
+## Convenio de uso de registros
+
+
+* Ahora en el ejemplo anterior usamos el registro a0 desde el programa principal, para guardar un valor importante...
+* Y despues de llamar a saludo3 usamos ese valor... ERROR!!!!!!! La subrutina saludo3 nos ha modificado a0
+
+
+```
+	.text
+	
+	
+	#.... se usa el registro a0 para almacenar un valor importante
+	li $a0, 6
+	
+	#--- Llamar a la subrutina
+	jal saludo3
+	
+	
+	#-- Ahora se imprime usa o imprime $a0
+	#-- ERROR!!!!!!! El registro a0 se ha modificado en la subrutina3!!!!!!!!
+	
+	#-- Terminar
+	li $v0, 10
+	syscall
+```
+* ¿Significa eso que tengo que saber los registros que usa cada subrutina? ¿Y si no la he escrito yo? ¿Y si tengo 200 subrutinas???
+* **Solución**: Convenio para el uso de registros
+* a0-a3, t0-t9: Registros temporales. **No garantizado su cambio**
+* s0-s7: Registros estáticos. Se debe mantener siempre su valor!!!
+* En el programa anterior, se soluciona el problema si almacenamos el valor importante en cualquiera de los registros estáticos S0-S7
+* **CONCLUSIÓN IMPORTANTE**:
+  * Nunca almacenar información importante en los registros temporales. Y si se hace, hay que salvarla en la pila y luego recuperarla
+  * Las subrutinas DEBEN SALVAR EN LA PILA los registros estáticos si los usan!!!! 
+
+
 
 
