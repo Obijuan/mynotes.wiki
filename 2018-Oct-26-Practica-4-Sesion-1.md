@@ -79,3 +79,7 @@ saludo1:
 	
 	jr $ra
 ```
+* Al llamar con jal: se modifica el PC para saltar. Se guarda en $ra la dirección de retorno: dirección de la siguiente instrucción
+* Hacer la simulación en la pizarra
+
+
