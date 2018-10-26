@@ -213,7 +213,7 @@ saludo1:
 * Y despues de llamar a saludo3 usamos ese valor... ERROR!!!!!!! La subrutina saludo3 nos ha modificado a0
 
 
-```
+```asm
 	.text
 	
 	
