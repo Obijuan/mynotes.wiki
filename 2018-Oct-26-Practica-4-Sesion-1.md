@@ -24,5 +24,26 @@
 
 * Nos permiten implementar procedimientos y funciones
 * Importante: **Reutilización** de código. **Estructuración** del código
+* Partimos del programa principal que imprime una cadena en la consola
 
+```
+## Ejemplo de llamada a subrutina. Profundidad 1
+## Parte 1: programa que nos saluda
+
+	.data
+cad:	.asciiz "Saludos...\n"
+
+	.text
+	
+	
+	la $a0, cad
+	li $v0, 4
+	syscall
+	
+	#-- Terminar
+	li $v0, 10
+	syscall
+```
+* ¿Cómo hacemos para que nos salude varias veces?: Haríamos copy&paste.... cutre
+* En informática encapsulamos el código en funciones/procedimientos
 
