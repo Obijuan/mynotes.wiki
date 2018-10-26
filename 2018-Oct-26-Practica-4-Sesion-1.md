@@ -236,6 +236,27 @@ saludo1:
 * a0-a3, t0-t9: Registros temporales. **No garantizado su cambio**
 * s0-s7: Registros estáticos. Se debe mantener siempre su valor!!!
 * En el programa anterior, se soluciona el problema si almacenamos el valor importante en cualquiera de los registros estáticos S0-S7
+
+```asm
+	.text
+	
+	
+	#.... se usa el registro s0 para almacenar un valor importante
+	li $s0, 6
+	
+	#--- Llamar a la subrutina
+	jal saludo3
+	
+	
+	#-- Ahora se imprime usa o imprime $s0
+	#-- Es correcto!!! Porque ninguna subrutina debe mofidicar su valor
+	
+	#-- Terminar
+	li $v0, 10
+	syscall
+```
+
+* **¡¡OJO CON LAS VILACIONES DEL CONVENIO!!**
 * **CONCLUSIÓN IMPORTANTE**:
   * Nunca almacenar información importante en los registros temporales. Y si se hace, hay que salvarla en la pila y luego recuperarla
   * Las subrutinas DEBEN SALVAR EN LA PILA los registros estáticos si los usan!!!! 
