@@ -5,9 +5,7 @@
 * [Subrutinas. Profundidades mayores](#subrutinas-profundidades-mayores)
 * [La pila](#pila)
 * [Convenio de uso de registros](#convenio-de-uso-de-registros)
-* Subrutinas y parámetros: Convenio de paso de parámetros
-  * v0 funcion(a0, a1, a2, a3)
-  * Ejemplo4.asm --> Mult x 2
+* [Subrutinas y parámetros: Convenio de paso de parámetros]()
 * Recursividad. Profundidad n (fact.asm)
   * Simulación en la pizarra
   * Ejercicios: Optimización! (próximo día)
