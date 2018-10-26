@@ -308,5 +308,7 @@ mult2:
 	jr $ra
 
 ```
+## Recursividad. Cálculo del factorial
+
 
 
