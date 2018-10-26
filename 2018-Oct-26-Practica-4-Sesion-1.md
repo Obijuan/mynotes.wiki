@@ -26,7 +26,7 @@
 * Importante: **Reutilización** de código. **Estructuración** del código
 * Partimos del programa principal que imprime una cadena en la consola
 
-```
+```asm
 ## Ejemplo de llamada a subrutina. Profundidad 1
 ## Parte 1: programa que nos saluda
 
@@ -47,3 +47,35 @@ cad:	.asciiz "Saludos...\n"
 * ¿Cómo hacemos para que nos salude varias veces?: Haríamos copy&paste.... cutre
 * En informática encapsulamos el código en funciones/procedimientos
 
+```asm
+## Ejemplo de llamada a subrutina. Profundidad 1
+
+	.data
+cad:	.asciiz "Saludos...\n"
+
+	.text
+	
+	
+	#--- Llamar a la subrutina
+	jal saludo1
+	
+	jal saludo1
+	
+	jal saludo1
+	
+	
+	#-- Terminar
+	li $v0, 10
+	syscall
+	
+	
+	#-- Subrutina de saludo (Función de saludo)
+	#-- Imprimir por la consola 1 saludo
+saludo1:
+
+	la $a0, cad
+	li $v0, 4
+	syscall
+	
+	jr $ra
+```
