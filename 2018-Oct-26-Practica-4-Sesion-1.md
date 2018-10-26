@@ -3,11 +3,8 @@
 ## Contenido
 * [Subrutinas. Profundidad 1](#subrutinas-profundidad-1)
 * [Subrutinas. Profundidades mayores](#subrutinas-profundidades-mayores)
-  * Contexto: Valores de todos los registros que hace referencia la función
-  * Pila: zona de memoria usada para salvar y restaurar este contexto
-  * Jal: llamada a subrutina (Modifica PC, RA)
-  * jr $ra: Retorno de subrutina
-* Solución: Uso Pila (Ejemplo2-OK.asm). Uso estandarizado. Registros sp, y fp
+* [La pila]()
+  * Solución: Uso Pila (Ejemplo2-OK.asm). Uso estandarizado. Registros sp, y fp
 * Problema: Uso de registros. Ejemplo3-NOK.asm. 
   * s0-s7 estáticos. Su valor está garantizado. NO se modifica
   * a0-a3, t0-t9: Registros temporales. No garantizado su cambio
@@ -131,11 +128,14 @@ saludo1:
 ```
 * ¡¡¡Se queda en bucle infinito!!!!!!!!!
 * **Problema**: El procesador NO nos da soporte para profundidades mayores de 1.... Tenemos que gestionar nosotros los mecanismos para aumentar la profundidad!!!!
-* Contexto: Todos los registros a los que hace referencia la función
+* **Contexto**: Valores de todos los registros que hace referencia la función
 * Contexto de la función saludo1: $ra
 * Contexto de la función saludo3: $ra
 * Antes de invocar a saludos3 hay que guardar el contexto: TODOS LOS REGISTROS USADOS. En este caso sólo el registro ra
 * Solución general: Uso de la Pila: zona de memoria donde guardar el contexto de las funciones
+
+## Pila
+* **Pila**: zona de memoria usada para salvar y restaurar este contexto
 * Implementación de la pila: De muchas formas!!! Pero usaremos el convenio
 
 
