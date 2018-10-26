@@ -310,6 +310,7 @@ mult2:
 ## Recursividad. Cálculo del factorial
 
 * Programa del factorial
+* Ejemplo de profundidad n
 
 ```asm
 	.data
@@ -363,7 +364,6 @@ return_fact:
 	jr $ra
 
 ```
-
 * Simulación en la pizarra
 * Ejercicios: Optimización! (próximo día)
 
