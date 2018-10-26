@@ -4,10 +4,7 @@
 * [Subrutinas. Profundidad 1](#subrutinas-profundidad-1)
 * [Subrutinas. Profundidades mayores](#subrutinas-profundidades-mayores)
 * [La pila](#pila)
-* Problema: Uso de registros. Ejemplo3-NOK.asm. 
-  * s0-s7 estáticos. Su valor está garantizado. NO se modifica
-  * a0-a3, t0-t9: Registros temporales. No garantizado su cambio
-* Solución: Convenio uso de registros: sx, ax.... Ejemplo3-OK.asm
+* [Convenio de uso de registros](#convenio-de-uso-de-registros)
 * Subrutinas y parámetros: Convenio de paso de parámetros
   * v0 funcion(a0, a1, a2, a3)
   * Ejemplo4.asm --> Mult x 2
