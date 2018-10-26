@@ -2,7 +2,7 @@
 
 ## Contenido
 * [Subrutinas. Profundidad 1](#subrutinas-profundidad-1)
-* Problema. Llamada a subrutinas anidadas. Profundidad >= 2. (Ejemplo2-NOK.asm)
+* [Subrutinas. Profundidades mayores](#subrutinas-profundidades-mayores)
   * Contexto: Valores de todos los registros que hace referencia la función
   * Pila: zona de memoria usada para salvar y restaurar este contexto
   * Jal: llamada a subrutina (Modifica PC, RA)
