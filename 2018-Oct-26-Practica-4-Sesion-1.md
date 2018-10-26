@@ -82,6 +82,10 @@ saludo1:
 * Hacer la simulación en la pizarra
 * Esto lo hace la CPU por nosotros, para dar soporte a subrutinas, PERO de solo 1 nivel
 
+## Subrutinas. Profundidades mayores
+
+* Vamos a hacer que desde una subrutina se llame a otra subrutina: profundidad 2. ¿Qué ocurre?
+
 
 
 
