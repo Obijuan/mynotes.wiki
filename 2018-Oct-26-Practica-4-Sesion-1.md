@@ -1,13 +1,12 @@
 # Convenio de llamada a subrutina
 
 ## Contenido
-* Subrutinas. Profundidad 1. (Ejemplo1.asm). jal, jr, ra
-  * Procedimientos y funciones
+* Subrutinas. Profundidad 1
+* Problema. Llamada a subrutinas anidadas. Profundidad >= 2. (Ejemplo2-NOK.asm)
   * Contexto: Valores de todos los registros que hace referencia la función
   * Pila: zona de memoria usada para salvar y restaurar este contexto
   * Jal: llamada a subrutina (Modifica PC, RA)
   * jr $ra: Retorno de subrutina
-* Problema. Llamada a subrutinas anidadas. Profundidad >= 2. (Ejemplo2-NOK.asm)
 * Solución: Uso Pila (Ejemplo2-OK.asm). Uso estandarizado. Registros sp, y fp
 * Problema: Uso de registros. Ejemplo3-NOK.asm. 
   * s0-s7 estáticos. Su valor está garantizado. NO se modifica
