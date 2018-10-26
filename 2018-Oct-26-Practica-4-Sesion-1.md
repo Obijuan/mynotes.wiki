@@ -261,6 +261,54 @@ saludo1:
   * Nunca almacenar información importante en los registros temporales. Y si se hace, hay que salvarla en la pila y luego recuperarla
   * Las subrutinas DEBEN SALVAR EN LA PILA los registros estáticos si los usan!!!! 
 
+## Subrutinas y parámetros: Convenio de paso de parámetros
 
+* Las funciones debe devolver el valor retornado por $v0
+* Los parámetros de la función se pasan por los registros $a0, $a1, $a2, $a3. Si hay más parámetros se pasarían por la pila
+* Ejemplo:  Implementación de la función   int mult2(int n);
+* Hace la operación: n * 2 y devuelve el resultado
+
+```asm
+#   int mult2 (int n);
+#
+#  Tenemos 1 parámetro (n) y devolvemos un valor
+
+
+	.text
+	
+	#-- Programa principal
+	
+	
+	#-- El parametro lo pasamos por a0 (CONVENIO)
+	
+	li $a0, 4
+	jal mult2
+	
+	#-- El resultado está en $v0 (CONVENIO)
+	
+	#-- Imprimir el resultado
+	move $a0, $v0
+	li $v0,1
+	syscall
+	
+	#-- Terminar
+	li $v0, 10
+	syscall	
+	
+	#-- Subrutina de multiplicación
+	#-- Parametro entrada: a0: múmero a multiplicar
+	#-- Salida: V0: resultado
+mult2:
+
+	#-- En el registro temporal t0 metemos un 2
+	#-- Lo podemos hacer. El valor de los registros t puede cambiar en cualquier momento
+	li $t0, 2
+
+	#-- Multiplicar a0 * 2 y dejar resultado en V0
+	mul $v0, $a0, $t0
+
+	jr $ra
+
+```
 
 
