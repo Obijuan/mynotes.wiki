@@ -1,5 +1,6 @@
-(TODO)
+# Convenio de llamada a subrutina
 
+## Contenido
 * Subrutinas. Profundidad 1. (Ejemplo1.asm). jal, jr, ra
   * Procedimientos y funciones
   * Contexto: Valores de todos los registros que hace referencia la función
@@ -18,4 +19,10 @@
 * Recursividad. Profundidad n (fact.asm)
   * Simulación en la pizarra
   * Ejercicios: Optimización! (próximo día)
+
+## Subrutinas. Profundidad 1
+
+* Nos permiten implementar procedimientos y funciones
+* Importante: **Reutilización** de código. **Estructuración** del código
+
 
