@@ -130,6 +130,15 @@ saludo1:
 	jr $ra
 ```
 * ¡¡¡Se queda en bucle infinito!!!!!!!!!
-* El procesador NO nos da soporte para profundidades mayores de 1.... Tenemos que gestionar nosotros los mecanismos para aumentar la profundidad!!!! ---> PILA!!!
+* **Problema**: El procesador NO nos da soporte para profundidades mayores de 1.... Tenemos que gestionar nosotros los mecanismos para aumentar la profundidad!!!!
+* Contexto: Todos los registros a los que hace referencia la función
+* Contexto de la función saludo1: $ra
+* Contexto de la función saludo3: $ra
+* Antes de invocar a saludos3 hay que guardar el contexto: TODOS LOS REGISTROS USADOS. En este caso sólo el registro ra
+* Solución general: Uso de la Pila: zona de memoria donde guardar el contexto de las funciones
+* Implementación de la pila: De muchas formas!!! Pero usaremos el convenio
+
+
+ 
 
 
