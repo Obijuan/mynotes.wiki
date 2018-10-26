@@ -142,6 +142,7 @@ saludo1:
 * Para cada función creamos su **marco de pila**: la zona de la pila que usará nuestra función. Y sólo nuestra función!!!!
 * Nosotros usaremos marcos de pila de 32 bytes (8 palabras: nos permite almacenar 8 registros)
 * **Dibujo del marco de pila**
+* Para movernos por el marco de pila... usamos el **registro fp** (Frame pointer). **Puntero de marco de pila**
 
 
 
