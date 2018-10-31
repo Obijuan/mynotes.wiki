@@ -169,4 +169,45 @@ fact_recur:
 
 ### fact3.asm: Optimizacion 3: mejor uso de los registros
 
+* Hacemos un mejor uso de los registros
 
+```asm
+fact:
+	#---- Subrutina: Calcular el Factorial
+	#-- Primero evaluamos el retorno
+	#-- Si a0 es mayor que 1, calculamos factorial
+	#-- en caso contrario, retornamos 1 directamente
+	bgt $a0, 1, fact_recur
+	li $v0, 1  #-- Devolver 1 y retornar
+	jr $ra
+	
+fact_recur:
+	#-- Crear marco de pila
+	subu $sp, $sp, 32
+	sw $ra, 20($sp)
+	sw $fp, 16($sp)
+	addiu $fp, $sp, 28
+	sw $a0, 0($fp)    #-- Guardar a0 (n) en la pila
+	
+	#-- Esto se deja como antes (se puede optimizar mas)
+	subu $a0, $a0, 1  #-- calcular fact(n-1)
+	jal fact
+
+	lw $v1, 0($fp)  #-- Recuperar n
+	mul $v0, $v0, $v1 #-- n * fact(n-1)
+	
+	#-- Recuperar marco de pila
+	lw $ra, 20($sp)
+	lw $fp, 16($sp)
+	addiu $sp, $sp, 32
+	
+	#-- Retornar
+	jr $ra
+```
+
+| n  | Factorial  | Instrucciones | R   | I   | J  | Mejora |
+|----|------------|---------------|-----|-----|----|--------|
+| 3  |         6  |   56          | 28% | 66% | 5% |  6    |
+
+
+* Esta versión **mejora en 33 instrucciones** la primera (para el factorial de 3)
