@@ -1,6 +1,7 @@
 ## Contenido
 * [Cálculo del factorial](#calculo-del-factorial)
   * [Fact.asm: sin optimización](#factasm-sin-optimizaci%C3%B3n)
+  * [Fact1.asm: Optimización 1](#fact1asm-optimizaci%C3%B3n-1-terminar-cuando-n1)
 
 ## Calculo del Factorial
 
