@@ -4,7 +4,7 @@
 
 ```asm
 	.data
-msg:	.asciiz "El factorial de 3 es: "
+msg:	.asciiz "El factorial es: "
 
 	.text
 	
