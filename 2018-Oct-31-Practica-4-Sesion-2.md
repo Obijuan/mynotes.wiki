@@ -282,7 +282,7 @@ fibo_recur:
 	subu $sp, $sp, 32
 	sw $ra, 20($sp)
 	sw $fp, 16($sp)
-	addiu $fp, $sp, 24
+	addiu $fp, $sp, 28
 	
 	#-- Guardar n en la pila
 	sw $a0, 0($fp)
@@ -292,7 +292,7 @@ fibo_recur:
 	jal fibonacci
 	
 	#-- Guardar en la pila F(n-1)
-	sw $v0, 4($fp)
+	sw $v0, -4($fp)
 	
 	#-- Calcular F(n-2)
 	#-- Recuperar n
@@ -301,7 +301,7 @@ fibo_recur:
 	jal fibonacci     #-- Calcular F(n-2)
 	
 	#-- Recuperar F(n-1)
-	lw $v1, 4($fp)
+	lw $v1, -4($fp)
 	add $v0, $v0, $v1  #-- Calcular F(n-1) + F(n-2)
 	
 	#-- Recuperar marco pila
