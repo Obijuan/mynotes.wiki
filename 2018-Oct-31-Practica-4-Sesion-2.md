@@ -83,8 +83,45 @@ return_fact:
 * fact(0) = 1, fact(1) = 1. Nos podemos ahorrar una llamada
 
 ```asm
+#-- Factorial. Optimización 1
+#-- Solo se muetra la funcion fact
+	
+	#-- Subrutina: Calcular el Factorial
+fact:	subu $sp, $sp, 32
+	sw $ra, 20($sp)
+	sw $fp, 16($sp)
+	addiu $fp, $sp, 28
+	sw $a0, 0($fp)
+	
+	lw $v0, 0($fp)
+	bgt $v0, 1, fact_recur  #-- Si n > 1 calcular el factorial
+	li $v0, 1 #-- n<=1, retornar 1
+	b return_fact
+	
+fact_recur:
+	lw $v1, 0($fp)
+	subu $v0, $v1, 1
+	move $a0, $v0
+	jal fact
+
+	lw $v1, 0($fp)
+	mul $v0, $v0, $v1
+	
+return_fact:
+	lw $ra, 20($sp)
+	lw $fp, 16($sp)
+	addiu $sp, $sp, 32
+	jr $ra
 ```
+
+* Sólo hemos cambiado una instrucción, pero en la ejecición ahorramos 15 instrucciones
+
 | n  | Factorial  | Instrucciones | R   | I   | J  | Mejora |
 |----|------------|---------------|-----|-----|----|--------|
 | 3  |         6  |   74          | 25% | 70% | 4% |  15    |
+
+### fact2.asm: Optimización 2: Eliminar creación marco pila al calcular fact(1)
+
+* Cuando estamos en la máxima profundidad (calculo de factorial de 1), no hace falta crear el marco de pila porque ya no se van a llamar a más funciones
+* De esta forma ahorramos 
 
