@@ -55,7 +55,7 @@ return_fact:
 ```
 
 * Nos aseguramos que este **programa funciona bien**, calculando diferentes factoriales
-* Podemos comprobar los resultados desde la terminal de python
+* Podemos comprobar los resultados desde la **terminal de python**
 
 ```python
 >>> import math
@@ -64,5 +64,6 @@ return_fact:
 >>> math.factorial(3)
 6
 >>> 
-
 ```
+
+
