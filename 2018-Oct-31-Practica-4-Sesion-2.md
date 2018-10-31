@@ -1,4 +1,6 @@
-## Calculo del Factorial (No optimizado)
+## Calculo del Factorial
+
+### fact.asm: Sin optimización
 
 * Partimos del ejemplo de **cálculo del factorial**
 
@@ -77,6 +79,13 @@ return_fact:
 | 10 |   3628800  |   236         | 23% | 71% | 4% |
 | 12 | 479001600  |   278         | 23% | 71% | 4% |
 
+### fact1.asm: Optimización 1: Terminar cuando n=1
 
+* Primera optimización: Eliminar el cálculo de fact(1)
+* Ej. fact(3) --> fact(2) --> fact(1) --> fact(0)
+* fact(0) = 1, fact(1) = 1. Nos podemos ahorrar una llamada
+
+```asm
+```
 
 
