@@ -309,6 +309,15 @@ fibo_recur:
 	jr $ra
 ```
 
+| n  | Fib   | Instrucciones | R   | I   | J  | 
+|----|-------|---------------|-----|-----|----|
+| 10 |  55   |  1582         | 27% | 65% | 6% |
+| 13 |  233  |  6744         | 27% | 65% | 6% |
 
 
 ## Secuencia de fibonacci iterativa
+
+* Mismo programa pero calculando fibonacci de forma iterativa
+
+```asm
+```
