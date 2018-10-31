@@ -167,3 +167,6 @@ fact_recur:
 |----|------------|---------------|-----|-----|----|--------|
 | 3  |         6  |   62          | 29% | 66% | 4% |  12    |
 
+### fact3.asm: Optimizacion 3: mejor uso de los registros
+
+
