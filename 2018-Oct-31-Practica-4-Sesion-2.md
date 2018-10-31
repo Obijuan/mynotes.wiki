@@ -282,7 +282,7 @@ fibo_recur:
 	subu $sp, $sp, 32
 	sw $ra, 20($sp)
 	sw $fp, 16($sp)
-	addiu $fp, $sp, 28
+	addiu $fp, $sp, 24
 	
 	#-- Guardar n en la pila
 	sw $a0, 0($fp)
