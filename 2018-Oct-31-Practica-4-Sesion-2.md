@@ -66,4 +66,17 @@ return_fact:
 >>> 
 ```
 
+* Podemos comprobar las instrucciones necesarias para diferentes factoriales. Desde la opción: **Tools/instruction counter**
+* Le damos a **Connect** y ejecutamos el programa
+* Obtenemos datos para diferentes factoriales y los ponemos en una tabla de referencia
+
+| n  | Factorial  | Instrucciones | R   | I   | J  |
+|----|------------|---------------|-----|-----|----|
+| 3  |         6  |   89          | 23% | 71% | 4% |
+| 5  |       120  |   131         | 23% | 71% | 4% |
+| 10 |   3628800  |   236         | 23% | 71% | 4% |
+| 12 | 479001600  |   278         | 23% | 71% | 4% |
+
+
+
 
