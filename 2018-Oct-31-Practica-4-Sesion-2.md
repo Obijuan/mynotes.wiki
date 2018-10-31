@@ -114,7 +114,7 @@ return_fact:
 	jr $ra
 ```
 
-* Sólo hemos cambiado una instrucción, pero en la ejecición ahorramos 15 instrucciones
+* Sólo hemos cambiado **una instrucción**, pero en la ejecición ahorramos 15 instrucciones
 
 | n  | Factorial  | Instrucciones | R   | I   | J  | Mejora |
 |----|------------|---------------|-----|-----|----|--------|
@@ -124,4 +124,46 @@ return_fact:
 
 * Cuando estamos en la máxima profundidad (calculo de factorial de 1), no hace falta crear el marco de pila porque ya no se van a llamar a más funciones
 * De esta forma ahorramos 
+
+```asm
+
+act:
+	#---- Subrutina: Calcular el Factorial
+	#-- Primero evaluamos el retorno
+	#-- Si a0 es mayor que 1, calculamos factorial
+	#-- en caso contrario, retornamos 1 directamente
+	bgt $a0, 1, fact_recur
+	li $v0, 1  #-- Devolver 1 y retornar
+	jr $ra
+	
+fact_recur:
+	#-- Crear marco de pila
+	subu $sp, $sp, 32
+	sw $ra, 20($sp)
+	sw $fp, 16($sp)
+	addiu $fp, $sp, 28
+	sw $a0, 0($fp)    #-- Guardar a0 (n) en la pila
+	
+	#-- Esto se deja como antes (se puede optimizar mas)
+	lw $v0, 0($fp)
+	lw $v1, 0($fp)
+	subu $v0, $v1, 1
+	move $a0, $v0
+	jal fact
+
+	lw $v1, 0($fp)
+	mul $v0, $v0, $v1
+	
+	#-- Recuperar marco de pila
+	lw $ra, 20($sp)
+	lw $fp, 16($sp)
+	addiu $sp, $sp, 32
+	
+	#-- Retornar
+	jr $ra
+```
+
+| n  | Factorial  | Instrucciones | R   | I   | J  | Mejora |
+|----|------------|---------------|-----|-----|----|--------|
+| 3  |         6  |   62          | 29% | 66% | 4% |  12    |
 
