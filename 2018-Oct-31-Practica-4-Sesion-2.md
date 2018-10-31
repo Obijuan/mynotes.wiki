@@ -4,8 +4,7 @@
   * [Fact1.asm: Optimización 1](#fact1asm-optimizaci%C3%B3n-1-terminar-cuando-n1)
   * [Fact2.asm: Optimización 2](#fact2asm-optimizaci%C3%B3n-2-eliminar-creaci%C3%B3n-marco-pila-al-calcular-fact1)
   * [Fact3.asm: Optimización 3](#fact3asm-optimizacion-3-mejor-uso-de-los-registros)
-
-* [Secuencia de fibonacci recursiva]()
+* [Secuencia de fibonacci recursiva](#secuencia-de-fibonacci-recursiva)
 
 ## Calculo del Factorial
 
