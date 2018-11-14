@@ -11,6 +11,12 @@ Notas sobre el desarrollo de la teroría de máquinas secuenciales en FPGA
 * **Descripción**: Produce un "tic" cuando llega un flanco de subida
 * **Retraso**: 0.  Sorprendentemente. En realidad, el flanco de baja sí está retraso, pero el flanco de subida de la salida llega exactamente a la vez que el de entrada 
 
+#### Diagrama de bloques
+
+Este componente está creado a partir de un biestable D del sistema y puertas lógicas. Vemos que existe un **camino de retraso 0** desde la entrada a la salida, por lo que su **retraso es 0**
+
+![]()
+
 #### Medida 1
 
 ![](https://github.com/Obijuan/mynotes/raw/master/wiki/FPGA-mechines/rising-edge-tic-02.png)
@@ -18,8 +24,8 @@ Notas sobre el desarrollo de la teroría de máquinas secuenciales en FPGA
 
 #### Medida 2
 
-![]()
-![]()
+![](https://github.com/Obijuan/mynotes/raw/master/wiki/FPGA-mechines/rising-edge-tic-03.png)
+![](https://github.com/Obijuan/mynotes/raw/master/wiki/FPGA-mechines/rising-edge-tic-04.png)
 
 
 
