@@ -13,9 +13,9 @@ Notas sobre el desarrollo de la teroría de máquinas secuenciales en FPGA
 
 #### Diagrama de bloques
 
-Este componente está creado a partir de un biestable D del sistema y puertas lógicas. Vemos que existe un **camino de retraso 0** desde la entrada a la salida, por lo que su **retraso es 0**
+Este componente está creado a partir de un **biestable D** del sistema y **puertas lógicas**. Vemos que existe un **camino de retraso 0** desde la entrada a la salida, por lo que su **retraso es 0**
 
-![]()
+![](https://github.com/Obijuan/mynotes/raw/master/wiki/FPGA-mechines/rising-edge-tic-05.png)
 
 #### Medida 1
 
