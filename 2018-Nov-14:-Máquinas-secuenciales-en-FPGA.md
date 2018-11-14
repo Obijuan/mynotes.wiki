@@ -19,7 +19,12 @@ Este componente está creado a partir de un **biestable D** del sistema y **puer
 
 #### Recursos gastados
 
-(TODO)
+![](https://github.com/Obijuan/mynotes/raw/master/wiki/FPGA-mechines/rising-edge-tic-06.png)
+
+* **Flip-flips**: 1
+* **LUTs**: 2
+* **PLBs**: 1
+* **BRAMs**: 0
 
 #### Medida 1
 
