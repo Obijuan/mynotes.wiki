@@ -6,4 +6,20 @@ Notas sobre el desarrollo de la teroría de máquinas secuenciales en FPGA
 
 ## Componentes fundamentales
 
-* **Detectos de flancos de subida**. Produce un "tic" cuando llega un flanco de subida
+### Detector de flancos de subida
+
+* **Descripción**: Produce un "tic" cuando llega un flanco de subida
+* **Retraso**: 0.  Sorprendentemente. En realidad, el flanco de baja sí está retraso, pero el flanco de subida de la salida llega exactamente a la vez que el de entrada 
+
+#### Medida 1
+
+![]()
+![]()
+
+#### Medida 2
+
+![]()
+![]()
+
+
+
