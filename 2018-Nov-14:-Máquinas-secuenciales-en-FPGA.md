@@ -17,6 +17,10 @@ Este componente está creado a partir de un **biestable D** del sistema y **puer
 
 ![](https://github.com/Obijuan/mynotes/raw/master/wiki/FPGA-mechines/rising-edge-tic-05.png)
 
+#### Recursos gastados
+
+(TODO)
+
 #### Medida 1
 
 ![](https://github.com/Obijuan/mynotes/raw/master/wiki/FPGA-mechines/rising-edge-tic-02.png)
