@@ -13,8 +13,8 @@ Notas sobre el desarrollo de la teroría de máquinas secuenciales en FPGA
 
 #### Medida 1
 
-![]()
-![]()
+![](https://github.com/Obijuan/mynotes/raw/master/wiki/FPGA-mechines/rising-edge-tic-02.png)
+![](https://github.com/Obijuan/mynotes/raw/master/wiki/FPGA-mechines/rising-edge-tic-01.png)
 
 #### Medida 2
 
