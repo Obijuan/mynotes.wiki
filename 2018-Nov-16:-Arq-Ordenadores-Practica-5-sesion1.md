@@ -126,3 +126,32 @@ tree_insert:
   # Retornar
 # end tree_insert
 ```
+
+#### Tree_print
+
+```asm
+# tree_print(tree): recorre el árbol de forma inorder imprimiendo el
+# valor de cada nodo. Código C equivalente:
+# void tree_print (tree_t *tree)
+# {
+#   if (tree != NULL)
+#   {
+#     tree_print (tree->left);
+#     printf ("%d\n", tree->val);
+#     tree_print (tree->right);
+#   }
+# }
+
+tree_print:
+  # Crear pila
+  ...
+  jal tree_print # Recursivo por la izquierda
+  ...
+  jal tree_print # Recursivo por la derecha
+  ...
+  # Liberar pila
+  # Retornar
+# end tree_print
+```
+
+
