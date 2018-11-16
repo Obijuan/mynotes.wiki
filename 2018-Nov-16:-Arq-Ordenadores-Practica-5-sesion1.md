@@ -74,3 +74,55 @@ main:
 # end main
 ```
 
+#### Subrutina Tree_node_create
+
+```asm
+  # tree_node_create (val, left, right): crear un nuevo nodo con el valor indicado y
+  # con los punteros a los subárboles y izquierdo y derecho indicados
+
+tree_node_create:
+  # Crear pila
+  # Invocar sbrk syscall
+  # Comprobar si queda memoria
+  # Liberar pila
+  # Retornar
+  # end tree_node_create
+```
+
+#### Subrutina Tree_insert
+
+```asm
+  # tree_insert (val, root): crea un nuevo nodo y lo inserta en el árbol de forma
+  # ordenada
+
+tree_insert:
+  # Crear pila
+  # Crear un nuevo nodo, tree_node_create (val, 0, 0);
+  jal tree_node_create
+  ...
+  # Insertar el nuevo nodo creado implementando el siguiente algoritmo en C
+  # for (;;)
+  # {
+  #   root_val = root->val;
+  #   if (val <= root_val) // Recorrer subárbol izquierdo
+  #   {
+  #      ptr = root->left;
+  #      if (ptr != NULL)
+  #      {
+  #        root = ptr;
+  #        continue;
+  #      }
+  #    else
+  #    {
+  #      root->left = new_node;
+  #      break;
+  #    }
+  #  }
+  #  else // Recorrer subárbol derecho
+  # {
+  #    // Igual que para el subárbol izquierdo
+  # }
+  # Liberar pila
+  # Retornar
+# end tree_insert
+```
