@@ -74,7 +74,14 @@ void loop() {
 
 #### Mediciones
 
-(pulseview)
+* Recepción de los dos bytes
+
+![](https://github.com/Obijuan/mynotes/raw/master/wiki/2018-12-09-SPI/slave-1-03.png)
+
+* Detalles del envío del primer byte (frec. reloj)
+
+![](https://github.com/Obijuan/mynotes/raw/master/wiki/2018-12-09-SPI/slave-1-04.png)
+
 
 
 
