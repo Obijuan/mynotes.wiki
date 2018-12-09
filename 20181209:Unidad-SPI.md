@@ -82,6 +82,9 @@ void loop() {
 
 ![](https://github.com/Obijuan/mynotes/raw/master/wiki/2018-12-09-SPI/slave-1-04.png)
 
+#### Escenario
+
+![]()
 
 
 
