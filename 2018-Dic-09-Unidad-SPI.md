@@ -1,4 +1,4 @@
-# unidad de comunicaciones SPI
+# Unidad de comunicaciones SPI
 
 * **Objetivo**: Desarrollar una unidad de comunidaciones por el SPI (Maestro y esclavo)
 
