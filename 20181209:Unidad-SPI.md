@@ -31,7 +31,7 @@
 
 #### Circuito de pruebas
 
-Este circuito captura el dato recibido por el SPI en un registro de datos, y lo saca por los 8 LEDs de la Icezum Alhambra
+Este circuito **captura el dato** recibido por el **SPI** en un registro de datos, y lo saca por los 8 **LEDs** de la Icezum Alhambra
 
 ![](https://github.com/Obijuan/mynotes/raw/master/wiki/2018-12-09-SPI/slave-1-02.png)
 
