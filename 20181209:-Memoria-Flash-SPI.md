@@ -4,4 +4,10 @@
 
 * SS es activa a nivel bajo
 
+* Soporta los modos 00 y 11 (polaridad de reloj 0 ó 1. Siempre se captura en flanco de subida)
+
+* ¿En qué modo está configurado por defecto? ¿Cómo se cambia?
+
+
+
 
