@@ -19,7 +19,9 @@
 ### Implementación
 
 * [Info sobre SPI en Arduino](https://www.arduino.cc/en/Reference/SPI)
-
+* Arduino D11: Mosi (out)
+* Arduino D13: SCK (out)
+* Arduino D10: SS (out)
 
 
 
