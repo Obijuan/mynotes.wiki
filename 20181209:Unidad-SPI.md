@@ -88,8 +88,9 @@ void loop() {
 
 ### Bloque SPI-slave
 
+# Créditos
 
-
+* Dibujo SVG de la cadena, Por [www.freepik.com](https://www.freepik.com/). Icon licensed by [Creative Commonts BY 3.0](http://creativecommons.org/licenses/by/3.0/) 
 
 
 
