@@ -22,6 +22,13 @@
 
 ![](https://github.com/Obijuan/mynotes/raw/master/wiki/2018-12-09-SPI/slave-01.png)
 
+| Pin Arduino  |  Pin Alhambra | Descripción  |
+|--------------|---------------|--------------|
+|  D11 (MOSI)  |   D11         | Arduino->FPGA |
+|  D13 (SCK)   |   D13         | Reloj. sck    |
+|  D10 (SS)    |   D10         | Slave select (SS). Arduino ->FPGA |
+|  GND         |   GND         | Masa         |
+
 #### Circuito de pruebas
 
 (circuito icestudio)
