@@ -12,6 +12,7 @@
 * Comando Read ID: 9Fh (pag 35 datasheet)
   * Primero se pone SS a 0
   * El primer byte devuelto es 20h
+  * Cronograma en pág. 36 y 62
 
 
 
