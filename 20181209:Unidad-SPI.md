@@ -88,6 +88,14 @@ void loop() {
 
 ### Bloque SPI-slave
 
+El **bloque receptor SPI** es el siguiente:
+
+(Dibujo)
+
+Y este es el **ejemplo de uso**:
+
+(Screenshot)
+
 # Créditos
 
 * Dibujo SVG de la cadena, Por [www.freepik.com](https://www.freepik.com/). Icon licensed by [Creative Commonts BY 3.0](http://creativecommons.org/licenses/by/3.0/) 
