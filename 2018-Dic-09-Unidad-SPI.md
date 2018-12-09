@@ -11,7 +11,7 @@
 
 ## SPI esclavo
 
-- [ ] Poner en marcha otra vez los [ejemplos de comunicación síncrona entre Arduino y FPGA](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/V%C3%ADdeo-29:-Registros-y-comparadores#comunicando-la-fpga-con-un-arduino). Escritura en los LEDs: puerto de salida
+- [ x ] Poner en marcha otra vez los [ejemplos de comunicación síncrona entre Arduino y FPGA](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/V%C3%ADdeo-29:-Registros-y-comparadores#comunicando-la-fpga-con-un-arduino). Escritura en los LEDs: puerto de salida
 - [ ] Adaptar [Estos ejemplos del tutorial](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/V%C3%ADdeo-29:-Registros-y-comparadores#comunicando-la-fpga-con-un-arduino) para que funcionen mediante SPI en vez de Software. Puerto de salida por SPI
 
 
