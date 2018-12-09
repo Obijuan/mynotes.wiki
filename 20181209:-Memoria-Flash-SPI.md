@@ -9,6 +9,7 @@
 
 * ¿En qué modo está configurado por defecto? ¿Cómo se cambia?
 
+* Comando Read ID: 9Fh
 
 
 
