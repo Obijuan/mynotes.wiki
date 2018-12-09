@@ -90,11 +90,11 @@ void loop() {
 
 El **bloque receptor SPI** es el siguiente:
 
-(Dibujo)
+![](https://github.com/Obijuan/mynotes/raw/master/wiki/2018-12-09-SPI/slave-2-01.png)
 
 Y este es el **ejemplo de uso**:
 
-(Screenshot)
+![](https://github.com/Obijuan/mynotes/raw/master/wiki/2018-12-09-SPI/slave-2-02.png)
 
 # Créditos
 
