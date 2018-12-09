@@ -25,7 +25,7 @@
 
 #### Conexionado
 
-(dibujo en fritzing)
+![](https://github.com/Obijuan/mynotes/raw/master/wiki/2018-12-09-SPI/slave-01.png)
 
 #### Circuito de pruebas
 
