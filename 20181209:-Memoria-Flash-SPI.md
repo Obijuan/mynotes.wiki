@@ -28,6 +28,8 @@ El modo que voy a utilizar es el SDR (Single data Rate)... que es el SPI de toda
   * Cronograma: Página 64
 * Joder... no saco nada en claro... Voy a intentar medir de algun diseño que ya esté funcionando...
 
+HAY UN ERROR EN EL MISO Y MOSI DE ICESTUDIO EN LA ICEZUM ALHAMBRA!!!!!!!!!!
 
+Subo un pull-request y vuelvo a realizar las pruebas en Icestudio, con la versión de development
 
 
