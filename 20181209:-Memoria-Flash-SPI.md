@@ -26,7 +26,7 @@ El modo que voy a utilizar es el SDR (Single data Rate)... que es el SPI de toda
 * Comandos. Página 58
 * Comando RDID: Read ID (JEDEC Manufacturer ID). Instrucción: 9F. Página 60
   * Cronograma: Página 64
-
+* Joder... no saco nada en claro... Voy a intentar medir de algun diseño que ya esté funcionando...
 
 
 
