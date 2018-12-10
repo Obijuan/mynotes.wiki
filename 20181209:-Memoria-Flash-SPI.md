@@ -32,4 +32,8 @@ HAY UN ERROR EN EL MISO Y MOSI DE ICESTUDIO EN LA ICEZUM ALHAMBRA!!!!!!!!!!
 
 Subo un pull-request y vuelvo a realizar las pruebas en Icestudio, con la versión de development
 
+FUNCIONA!!!!!!!!!!!!!!!!!!!!!!!  :-)
+
+Ya he conseguido leer la identificación!!!!!! uuuuueeeeeeeeeeee
+
 
