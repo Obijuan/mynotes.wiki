@@ -18,8 +18,14 @@
 
 ## Datasheet Cypress
 
-Este datasheet es infinitamente mejor
+Este datasheet es infinitamente mejor  
+El modo que voy a utilizar es el SDR (Single data Rate)... que es el SPI de toda la vida  
 
+* Cronograma general: Página 16. La señal SS se tiene qe bajar antes de empezar occon los flancos del reloj...
+* Más informacción: Página 19
+* Comandos. Página 58
+* Comando RDID: Read ID (JEDEC Manufacturer ID). Instrucción: 9F. Página 60
+  * Cronograma: Página 64
 
 
 
