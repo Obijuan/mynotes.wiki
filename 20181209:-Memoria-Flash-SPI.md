@@ -36,4 +36,8 @@ FUNCIONA!!!!!!!!!!!!!!!!!!!!!!!  :-)
 
 Ya he conseguido leer la identificación!!!!!! uuuuueeeeeeeeeeee
 
+Lecture de Memoria: OK. Comando 03 seguido de una dirección de 3 bytes.
 
+La memoria es de 4MB. El bitstream ocupa 32KB (Un poco menos, desde la dirección 0 hasta la 0x7DDB)
+
+Comprobado que lo que se lee en la flash es lo mismo que hay en el fichero .bin
