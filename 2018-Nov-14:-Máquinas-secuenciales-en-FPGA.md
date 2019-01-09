@@ -17,6 +17,18 @@ Este componente está creado a partir de un **biestable D** del sistema y **puer
 
 ![](https://github.com/Obijuan/mynotes/raw/master/wiki/FPGA-mechines/rising-edge-tic-05.png)
 
+#### Código verilog
+
+```verilog
+reg q = 0;
+
+always @(posedge clk)
+  q <= i;
+  
+assign o = (~q & i);  
+
+```
+
 #### Recursos gastados
 
 ![](https://github.com/Obijuan/mynotes/raw/master/wiki/FPGA-mechines/rising-edge-tic-06.png)
