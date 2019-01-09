@@ -107,14 +107,14 @@ Este componente tiene la ventaja de que **ocupa menos recursos** que si usamos 2
 
 #### Recursos gastados
 
-![]()
+![](https://github.com/Obijuan/mynotes/raw/master/wiki/FPGA-mechines/Detector-2/detector-02.png)
 
 | Recurso    | Usado | Total | Descripción |
 |------------|-------|-------|-------------|
-| FFs        | 0     | 1280  | Biestables  |
-| LUTs       | 0     | 1280  | Tablas combinacionales |
-| PIOs       | 0     | 96    | Bloques de entrada/salida |
-| PLBs       | 0     | 160   | Bloques lógicos |
+| FFs        | 1     | 1280  | Biestables  |
+| LUTs       | 3     | 1280  | Tablas combinacionales |
+| PIOs       | 7     | 96    | Bloques de entrada/salida |
+| PLBs       | 2     | 160   | Bloques lógicos |
 | BRAMs      | 0     | 16    | Bloques de memoria |
 
 #### Medida 1
