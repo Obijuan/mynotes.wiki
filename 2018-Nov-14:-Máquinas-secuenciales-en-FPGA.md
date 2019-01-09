@@ -139,6 +139,11 @@ Hay un **ahorro** de **1 biestable** y **1 Lut** usando este bloque doble, frent
 
 TODO
 
+* Componente machine-state en la Jedi-Collection
+* Probado: ok
+* Falta documentarlo
+* Y medirlo: recursos, tiempos, etc...
+
 ## Máquinas
 
 Definimos una **máquina** como un circuito que es capaz de ejecutar una **serie de acciones** de manera **secuencial**: secuencia de luces, notas, instrucciones, etc... Todas las máquinas tienen **dos estados**: **Apagadas** o **funcionando**. Tienen una **entrada de start** para arrancar, ejecutar sus instrucciones y emitir un **tic de done** al terminar. El estado de la máquina (apagada/funcionando) también es accesible a través de su salida **Busy**
