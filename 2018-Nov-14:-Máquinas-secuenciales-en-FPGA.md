@@ -61,7 +61,14 @@ Este componente está creado a partir de un **biestable D** del sistema y **puer
 
 #### Código verilog
 
-TODO
+```verilog
+reg q = 0;
+
+always @(posedge clk)
+  q <= i;
+  
+assign o = (q & ~i); 
+```
 
 #### Recursos gastados
 
