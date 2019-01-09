@@ -89,6 +89,18 @@ assign o = (q & ~i);
 
 ### Detector de flancos
 
+* **Descripción**: Produce un "tics" por las salidas correspondientes cuando llegan flancos (tanto de subida como de bajada)
+* **Retraso**: 0
+
+#### Diagrama de bloques
+
+Este componente está creado a partir de un **biestable D** del sistema y **puertas lógicas**. Vemos que existe un **camino de retraso 0** desde la entrada a la salida, por lo que su **retraso es 0**
+
+Este componente tiene la ventaja de que **ocupa menos recursos** que si usamos 2 detectores por separado, ya que se reutiliza el biestable para ambas detecciones
+
+![]()
+
+#### Código verilog
 TODO
 
 (Tesis: El detector doble de flancos de subida y bajada ahorra recursos frente a dos detectores individuales). Hacer y probar
