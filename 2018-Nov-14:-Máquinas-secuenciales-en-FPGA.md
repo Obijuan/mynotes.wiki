@@ -67,10 +67,13 @@ TODO
 
 ![](https://github.com/Obijuan/mynotes/raw/master/wiki/FPGA-mechines/Detector-bajada/falling-edge-03.png)
 
-* **Flip-flips**: 1
-* **LUTs**: 2
-* **PLBs**: 1
-* **BRAMs**: 0
+| Recurso    | Usado | Total | Descripción |
+|------------|-------|-------|-------------|
+| FFs        | 1     | 1280  | Biestables  |
+| LUTs       | 2     | 1280  | Tablas combinacionales |
+| PIOs       | 7     | 96    | Bloques de entrada/salida |
+| PLBs       | 1     | 160   | Bloques lógicos |
+| BRAMs      | 0     | 16    | Bloques de memoria |
 
 TODO
 
