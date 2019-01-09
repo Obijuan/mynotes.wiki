@@ -101,6 +101,27 @@ Este componente tiene la ventaja de que **ocupa menos recursos** que si usamos 2
 ![](https://github.com/Obijuan/mynotes/raw/master/wiki/FPGA-mechines/Detector-2/detector-01.png)
 
 #### Código verilog
+
+```verilog
+```
+
+#### Recursos gastados
+
+![]()
+
+| Recurso    | Usado | Total | Descripción |
+|------------|-------|-------|-------------|
+| FFs        | 0     | 1280  | Biestables  |
+| LUTs       | 0     | 1280  | Tablas combinacionales |
+| PIOs       | 0     | 96    | Bloques de entrada/salida |
+| PLBs       | 0     | 160   | Bloques lógicos |
+| BRAMs      | 0     | 16    | Bloques de memoria |
+
+#### Medida 1
+
+![]()
+![]()
+
 TODO
 
 (Tesis: El detector doble de flancos de subida y bajada ahorra recursos frente a dos detectores individuales). Hacer y probar
