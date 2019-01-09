@@ -123,15 +123,10 @@ Hay un **ahorro** de **1 biestable** y **1 Lut** usando este bloque doble, frent
 
 **CONCLUSIÓN**: Siempre usar este bloque para la detección de flancos
 
-
 #### Medida 1
 
 ![](https://github.com/Obijuan/mynotes/raw/master/wiki/FPGA-mechines/Detector-2/detector-04.png)
-![]()
-
-TODO
-
-(Tesis: El detector doble de flancos de subida y bajada ahorra recursos frente a dos detectores individuales). Hacer y probar
+![](https://github.com/Obijuan/mynotes/raw/master/wiki/FPGA-mechines/Detector-2/detector-05.png)
 
 ## Máquinas
 
