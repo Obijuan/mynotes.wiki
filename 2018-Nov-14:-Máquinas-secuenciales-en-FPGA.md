@@ -162,7 +162,7 @@ Las **máquinas básicas** tienen **una entrada**: start, y **dos salidas**: don
 
 Ejemplos de **máquinas básicas**:
 
-* **Temporizador**: La única acción es la de esperar. Arranca, espera y termina
+* **Temporizador**: La única acción es la de esperar. Arranca, espera y termina (TODO: Es la wait-machine. Coleccion jedi. Documentar!)
 * **Transmisor serie**: Se activa al recibir el tic de transmisor, transmite el dato que hay en su entrada y termina
 
 
