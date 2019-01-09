@@ -65,11 +65,11 @@ TODO
 
 #### Recursos gastados
 
-![]()
+![](https://github.com/Obijuan/mynotes/raw/master/wiki/FPGA-mechines/Detector-bajada/falling-edge-03.png)
 
-* **Flip-flips**: 
-* **LUTs**: 
-* **PLBs**: 
+* **Flip-flips**: 1
+* **LUTs**: 2
+* **PLBs**: 1
 * **BRAMs**: 0
 
 TODO
