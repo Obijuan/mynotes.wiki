@@ -77,12 +77,8 @@ TODO
 
 #### Medida 1
 
-![]()
+![](https://github.com/Obijuan/mynotes/raw/master/wiki/FPGA-mechines/Detector-bajada/falling-edge-04.png)
 ![](https://github.com/Obijuan/mynotes/raw/master/wiki/FPGA-mechines/Detector-bajada/falling-edge-01.png)
-
-TODO
-
-
 
 ## Máquinas
 
