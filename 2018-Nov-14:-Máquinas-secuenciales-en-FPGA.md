@@ -117,6 +117,11 @@ Este componente tiene la ventaja de que **ocupa menos recursos** que si usamos 2
 | PLBs       | 2     | 160   | Bloques lógicos |
 | BRAMs      | 0     | 16    | Bloques de memoria |
 
+Hay un **ahorro** de **1 biestable** y **1 Lut** usando este bloque doble, frente a usar dos aislados. Pero incluso si sólo se usa el bloque doble para detectar un único flanco, se consumen los mismos recursos que usando un detector de un flanco. Esto es debido a que el optimizador elimina la lógica que no está conectada a ninguna salida
+
+(Dibujo)
+
+
 #### Medida 1
 
 ![]()
