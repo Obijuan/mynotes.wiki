@@ -119,7 +119,9 @@ Este componente tiene la ventaja de que **ocupa menos recursos** que si usamos 2
 
 Hay un **ahorro** de **1 biestable** y **1 Lut** usando este bloque doble, frente a usar dos aislados. Pero incluso si sólo se usa el bloque doble para detectar un único flanco, se consumen los mismos recursos que usando un detector de un flanco. Esto es debido a que el optimizador elimina la lógica que no está conectada a ninguna salida
 
-(Dibujo)
+![](https://github.com/Obijuan/mynotes/raw/master/wiki/FPGA-mechines/Detector-2/detector-03.png)
+
+**CONCLUSIÓN**: Siempre usar este bloque para la detección de flancos
 
 
 #### Medida 1
