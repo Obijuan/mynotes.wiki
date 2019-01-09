@@ -1,6 +1,6 @@
 ## Introducción
 
-Notas sobre el desarrollo de la teroría de máquinas secuenciales en FPGA
+Notas sobre el desarrollo de la teoría de máquinas secuenciales en FPGA
 
 * **Retraso** (D): Parámetro definido como el número de tics desde que una máquina arranca hasta que aparece el tic de done. Como referencia: el retraso de un biestable D del sistema es 1. El retraso de un circuito combinacional es 0. El retraso de 2 biestables D encadenados es 2. El retraso de dos circuitos combinacionales encadenados es 0
 
@@ -47,6 +47,21 @@ assign o = (~q & i);
 
 ![](https://github.com/Obijuan/mynotes/raw/master/wiki/FPGA-mechines/rising-edge-tic-03.png)
 ![](https://github.com/Obijuan/mynotes/raw/master/wiki/FPGA-mechines/rising-edge-tic-04.png)
+
+### Detector de flancos de bajada
+
+* **Descripción**: Produce un "tic" cuando llega un flanco de bajada
+* **Retraso**: 0.  El flanco de subida del tic se produce a la vez que el flanco de bajada de la señal de entrada
+
+#### Diagrama de bloques
+
+Este componente está creado a partir de un **biestable D** del sistema y **puertas lógicas**. Vemos que existe un **camino de retraso 0** desde la entrada a la salida, por lo que su **retraso es 0**
+
+![]()
+
+TODO
+
+![](https://github.com/Obijuan/mynotes/raw/master/wiki/FPGA-mechines/Detector-bajada/falling-edge-01.png)
 
 ## Máquinas
 
