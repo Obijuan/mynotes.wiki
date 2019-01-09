@@ -57,7 +57,20 @@ assign o = (~q & i);
 
 Este componente está creado a partir de un **biestable D** del sistema y **puertas lógicas**. Vemos que existe un **camino de retraso 0** desde la entrada a la salida, por lo que su **retraso es 0**
 
+![](https://github.com/Obijuan/mynotes/raw/master/wiki/FPGA-mechines/Detector-bajada/falling-edge-02.png)
+
+#### Código verilog
+
+TODO
+
+#### Recursos gastados
+
 ![]()
+
+* **Flip-flips**: 
+* **LUTs**: 
+* **PLBs**: 
+* **BRAMs**: 0
 
 TODO
 
