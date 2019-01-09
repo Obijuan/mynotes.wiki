@@ -75,9 +75,14 @@ TODO
 | PLBs       | 1     | 160   | Bloques lógicos |
 | BRAMs      | 0     | 16    | Bloques de memoria |
 
+#### Medida 1
+
+![]()
+![](https://github.com/Obijuan/mynotes/raw/master/wiki/FPGA-mechines/Detector-bajada/falling-edge-01.png)
+
 TODO
 
-![](https://github.com/Obijuan/mynotes/raw/master/wiki/FPGA-mechines/Detector-bajada/falling-edge-01.png)
+
 
 ## Máquinas
 
