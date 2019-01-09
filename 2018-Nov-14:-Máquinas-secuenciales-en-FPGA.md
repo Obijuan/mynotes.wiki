@@ -37,4 +37,6 @@ Este componente está creado a partir de un **biestable D** del sistema y **puer
 ![](https://github.com/Obijuan/mynotes/raw/master/wiki/FPGA-mechines/rising-edge-tic-04.png)
 
 
+# Créditos
 
+* Dibujo engranajes. By GitHub - https://github.com/github/octicons, MIT, https://commons.wikimedia.org/w/index.php?curid=33440388
