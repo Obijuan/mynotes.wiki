@@ -98,7 +98,7 @@ Este componente está creado a partir de un **biestable D** del sistema y **puer
 
 Este componente tiene la ventaja de que **ocupa menos recursos** que si usamos 2 detectores por separado, ya que se reutiliza el biestable para ambas detecciones
 
-![]()
+![](https://github.com/Obijuan/mynotes/raw/master/wiki/FPGA-mechines/Detector-2/detector-01.png)
 
 #### Código verilog
 TODO
