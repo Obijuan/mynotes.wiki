@@ -52,7 +52,7 @@ En general, una máquia que arranca realizará **N acciones** secuenciales, una 
 
 Las **máquinas básicas** tienen **una entrada**: start, y **dos salidas**: done (tic) y busy (además de las específicas para realizar su tarea)
 
-Ejemplos de ++máquinas básicas**:
+Ejemplos de **máquinas básicas**:
 
 * **Temporizador**: La única acción es la de esperar. Arranca, espera y termina
 * **Transmisor serie**: Se activa al recibir el tic de transmisor, transmite el dato que hay en su entrada y termina
