@@ -103,6 +103,13 @@ Este componente tiene la ventaja de que **ocupa menos recursos** que si usamos 2
 #### Código verilog
 
 ```verilog
+reg q = 0;
+
+always @(posedge clk)
+  q <= i;
+  
+assign up = (~q & i);  
+assign down = (q & ~i);  
 ```
 
 #### Recursos gastados
