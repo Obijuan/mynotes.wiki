@@ -46,16 +46,25 @@ Si la máquina **ejecuta** instrucciones, es un **procesador**. Si toca **notas*
 
 Las máquinas se pueden clasificar de infinitas formas. Empezaremos clasificándolas por el número de acciones internas que realiza
 
-#### Acciones realizadas
+#### Máquinas básicas
 
-En general, una máquia que arranca realizará **N acciones** secuenciales, una detrás de otra, y finalizará. Pero puede ocurrir que sólo realice **una única acciónn**: en ese caso se trata de una **máquina básica**. Por ejemplo un temporizador. Lo único que hace es esperar: Se arranca y se espera hasta que termine. No hace nada más.
+En general, una máquia que arranca realizará **N acciones** secuenciales, una detrás de otra, y finalizará. Pero puede ocurrir que sólo realice **una única acciónn**: en ese caso se trata de una **máquina básica**
 
-Las **máquinas básicas** tienen **una entrada**: start, y **dos salidas**: done (tic) y busy
+Las **máquinas básicas** tienen **una entrada**: start, y **dos salidas**: done (tic) y busy (además de las específicas para realizar su tarea)
+
+Ejemplos de ++máquinas básicas**:
+
+* **Temporizador**: La única acción es la de esperar. Arranca, espera y termina
+* **Transmisor serie**: Se activa al recibir el tic de transmisor, transmite el dato que hay en su entrada y termina
 
 
 ### Operaciones con máquinas
 
-Las máquinas se combinan entre ellas mediante tres operaciones
+Las máquinas se **combinan** entre ellas mediante **tres operaciones**
+
+* **Concatenación**. Las máquinas se colocan en serie. Al terminar una, arranca la siguiente
+* **Paralelización**. Las máquinas funcionan en paralelo, a la vez
+* **Composición**: Es el equivalente a la llamada a una función en software. La máquina ejecuta la acción i y lo comunica por su salida **exec**. Se queda esperando a recibir un tic por su entrada **next** para realizar su siguiente acción (i+1). Como las máquinas básicas sólo realizan 1 acción, no tienen la operación de composición
 
 
 # Créditos
