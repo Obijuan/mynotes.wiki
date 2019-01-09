@@ -36,6 +36,16 @@ Este componente está creado a partir de un **biestable D** del sistema y **puer
 ![](https://github.com/Obijuan/mynotes/raw/master/wiki/FPGA-mechines/rising-edge-tic-03.png)
 ![](https://github.com/Obijuan/mynotes/raw/master/wiki/FPGA-mechines/rising-edge-tic-04.png)
 
+## Máquinas
+
+Definimos una **máquina** como un circuito que es capaz de ejecutar una **serie de acciones** de manera **secuencial**: secuencia de luces, notas, instrucciones, etc... Todas las máquinas tienen **dos estados**: **Apagadas** o **funcionando**. Tienen una **entrada de start** para arrancar, ejecutar sus instrucciones y emitir un **tic de done** al terminar. El estado de la máquina (apagada/funcionando) también es accesible a través de su salida **Busy**
+
+### Clasificación de máquinas
+
+### Operaciones con máquinas
+
+Las máquinas se combinan entre ellas mediante tres operaciones
+
 
 # Créditos
 
