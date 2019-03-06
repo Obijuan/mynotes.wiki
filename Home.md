@@ -1,5 +1,9 @@
 # Mis notas
 
+## TODO
+
+* Electron serial port: https://github.com/nodebots/electron-serialport
+
 ## Analizador Lógico USB saleae
 
 * 8 Canales
