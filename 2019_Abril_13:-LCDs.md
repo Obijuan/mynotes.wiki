@@ -8,5 +8,8 @@ Voy a hacer pruebas en la parte de bajo nivel, para documentar los tiempos e imp
 
 ### Sábado, 13 de Abril de 2019
 
+Este es el primer ejemplo de icecrystal. Es una conexión a 8 bits. ¡A funcionado a la primera!
+
+![](https://github.com/Obijuan/mynotes/raw/master/wiki/2019-04-13-LCD/lcd-01.jpg)
 
 
