@@ -12,4 +12,6 @@ Este es el primer ejemplo de icecrystal. Es una conexión a 8 bits. ¡A funciona
 
 ![](https://github.com/Obijuan/mynotes/raw/master/wiki/2019-04-13-LCD/lcd-01.jpg)
 
+He hecho una primera medida con el saleae. La señal E está constantemente funcionando, con periodo de 1.5ms (y 50% de ciclo de trabajo)
+
 
