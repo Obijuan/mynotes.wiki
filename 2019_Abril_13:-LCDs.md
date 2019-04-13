@@ -1,0 +1,12 @@
+## Introducción
+
+En el repo de mytest, en [este enlace](https://github.com/Obijuan/mytests/tree/master/2018-07-6-LCD) puse en marcha el LCD, pero lo dejé sin documentar y sin profundizar. [Carlos Venegas](https://github.com/charliva/icecrystal/commits?author=charliva) (Charli) ha creado la colección [icecrystal](https://github.com/charliva/icecrystal) para trabajar con los LCDs, y ¡está super bien!
+
+Voy a hacer pruebas en la parte de bajo nivel, para documentar los tiempos e implementar la lectura del flag de busy
+
+## LOG
+
+### Sábado, 13 de Abril de 2019
+
+
+
