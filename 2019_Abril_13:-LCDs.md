@@ -42,4 +42,5 @@ SIIII. El fichero prueba6.ice ya funciona. Al darle a SW1 se escribe el comando 
 
 Mierda, falta alarma... el prueba6.ice no está bien. Continuo en el prueba7.ice. Lo que tengo implementando es que se para cuando busy se pone a uno, pero no es así. Tiene que repetirse el ciclo hasta que busy se ponga a 0...
 
+Joder... ahora sí.. pffffff.... prueba7.ice OK!
 
