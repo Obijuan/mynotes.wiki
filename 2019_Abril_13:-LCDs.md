@@ -38,3 +38,5 @@ OK. Para reproducirlo hay que quitar la alimentación (desconectar por el usb, c
 
 Lo siguiente será realizar varios ciclos de lectura, y no sólo uno, hasta observar que el flag de busy se pone a 0
 
+SIIII. El fichero prueba6.ice ya funciona. Al darle a SW1 se escribe el comando y genera ciclos de espera hasta que busy se pone a 0. En ese momento termina
+
