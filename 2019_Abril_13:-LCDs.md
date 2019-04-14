@@ -40,3 +40,6 @@ Lo siguiente será realizar varios ciclos de lectura, y no sólo uno, hasta obse
 
 SIIII. El fichero prueba6.ice ya funciona. Al darle a SW1 se escribe el comando y genera ciclos de espera hasta que busy se pone a 0. En ese momento termina
 
+Mierda, falta alarma... el prueba6.ice no está bien. Continuo en el prueba7.ice. Lo que tengo implementando es que se para cuando busy se pone a uno, pero no es así. Tiene que repetirse el ciclo hasta que busy se ponga a 0...
+
+
