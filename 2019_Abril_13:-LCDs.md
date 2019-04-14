@@ -30,3 +30,6 @@ Vaya, no consigo leerlo a 1. Siempre está a cero...
 
 Vamos a probar con otro circuito de prueba: prueba 3. Al apretar sw1 se debe generar un ciclo de escritura y luego un ciclo de lectura. A ver qué se lee...
 
+¡He conseguido leer el flag de busy!! :-)
+
+Voy a jugar un poco con el circuito (prueba 4) para capturar el flag en su propio biestable y sacarlo por un LED para poder verlo sin el analizador
