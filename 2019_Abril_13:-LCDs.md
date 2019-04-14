@@ -16,7 +16,7 @@ He hecho una primera medida con el saleae. La señal E está constantemente func
 
 La señal de RW está siempre a 0 (Siempre escrituras) y la de RS está a 0 en los primeros 8 comandos y luego se alterna: 1-0-1-0...
 
-#### Prueba 1
+#### Pruebas
 
 Vamos a lanzar un ciclo de lectura en el LCD. El bit de datos 7 lo vamos a introducir por una entrada para leer su valor....
 
@@ -33,3 +33,8 @@ Vamos a probar con otro circuito de prueba: prueba 3. Al apretar sw1 se debe gen
 ¡He conseguido leer el flag de busy!! :-)
 
 Voy a jugar un poco con el circuito (prueba 4) para capturar el flag en su propio biestable y sacarlo por un LED para poder verlo sin el analizador
+
+OK. Para reproducirlo hay que quitar la alimentación (desconectar por el usb, conectar otra vez) y darle al SW1. El LED se encenderá indicando que se ha leido el flag de busy
+
+Lo siguiente será realizar varios ciclos de lectura, y no sólo uno, hasta observar que el flag de busy se pone a 0
+
