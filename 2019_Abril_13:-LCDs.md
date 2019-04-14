@@ -22,6 +22,7 @@ Vamos a lanzar un ciclo de lectura en el LCD. El bit de datos 7 lo vamos a intro
 
 Lo leemos siempre a 0. Eso cuadra. He probado a leerlo al arrancar el LCD y hay un momento en el que se pone a 1. Los datos no cuadran mucho, pero al menos parece que sí que se lee algo del LCD
 
+Voy a repetir la medida, pero configurando el pin donde se conecta DB7 como E/S
 
 
 
