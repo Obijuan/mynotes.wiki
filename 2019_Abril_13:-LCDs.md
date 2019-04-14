@@ -24,5 +24,7 @@ Lo leemos siempre a 0. Eso cuadra. He probado a leerlo al arrancar el LCD y hay 
 
 Voy a repetir la medida, pero configurando el pin donde se conecta DB7 como E/S
 
+Usando el pin como E/S parece que todo va bien. Leemos siempre busy a 0. Hay que intentar emitir un comando y lograr leer el flag de busy a 1...
 
+Vaya, no consigo leerlo a 1. Siempre está a cero...
 
