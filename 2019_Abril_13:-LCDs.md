@@ -20,5 +20,8 @@ La señal de RW está siempre a 0 (Siempre escrituras) y la de RS está a 0 en l
 
 Vamos a lanzar un ciclo de lectura en el LCD. El bit de datos 7 lo vamos a introducir por una entrada para leer su valor....
 
+Lo leemos siempre a 0. Eso cuadra. He probado a leerlo al arrancar el LCD y hay un momento en el que se pone a 1. Los datos no cuadran mucho, pero al menos parece que sí que se lee algo del LCD
+
+
 
 
