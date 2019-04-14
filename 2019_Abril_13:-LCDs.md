@@ -14,4 +14,11 @@ Este es el primer ejemplo de icecrystal. Es una conexión a 8 bits. ¡A funciona
 
 He hecho una primera medida con el saleae. La señal E está constantemente funcionando, con periodo de 1.5ms (y 50% de ciclo de trabajo)
 
+La señal de RW está siempre a 0 (Siempre escrituras) y la de RS está a 0 en los primeros 8 comandos y luego se alterna: 1-0-1-0...
+
+#### Prueba 1
+
+Vamos a lanzar un ciclo de lectura en el LCD. El bit de datos 7 lo vamos a introducir por una entrada para leer su valor....
+
+
 
