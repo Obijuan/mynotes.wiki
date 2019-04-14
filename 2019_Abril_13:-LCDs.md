@@ -42,5 +42,13 @@ SIIII. El fichero prueba6.ice ya funciona. Al darle a SW1 se escribe el comando 
 
 Mierda, falta alarma... el prueba6.ice no está bien. Continuo en el prueba7.ice. Lo que tengo implementando es que se para cuando busy se pone a uno, pero no es así. Tiene que repetirse el ciclo hasta que busy se ponga a 0...
 
-Joder... ahora sí.. pffffff.... prueba7.ice OK!
+Joder... ahora sí.. pffffff.... prueba7.ice OK! Funciona super bien!!!!!!
+
+Se quita la alimentación del LCD y se vuelve a poner. Aparece la primera línea "en negro". Ponemos en prueba7.ice para que envíe el comando SET (0x38) que establece una conexión con el display de 8 bits y 2 líneas de funcionamiento. Apretamos SW1 y vemos cómo la primera línea deja de estar en negro
+
+### Pruebas de espera
+
+El controlador que hay ahora (prueba7.ice) escribe el comando y luego comprueba el flag de busy. Tal vez sería mejor al revés: primero hacer ciclos de lectura para comprobar está activo busy, y en ese caso se envía el comando. Una vez envíado no se comprobaría nada, se emitiría la señal comando terminado. ¿Tiene sentido? ¿Será compatible con el resto de máquinas? Vamos a probarlo
+
+ 
 
