@@ -54,6 +54,6 @@ He empezado por hacer ejemplos simples de lectura y escritura. El último ejempl
 
 El último ejemplo de lectura es (simple-read-4.ice). Al apretar el puslador se leen los 8 datos provenientes del LCD y se muestran en los LEDs. Tengo que analizar bien los datos, pero aparentemente está funcionando
 
-
+¡Ya está! Ya tengo el simple-write-read1.ice. Escribe un comando y a continuación realiza una lectura y deja el resultado en los LEDs. Podemos ver cómo la escritura funciona (porque aparecen caracteres en el LCD) y la lectura también: el flag de busy se activa (LED7) y la direccion del caracter en memoria aparece en los LEDs
  
 
