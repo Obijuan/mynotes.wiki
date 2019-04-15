@@ -76,4 +76,6 @@ Ejemplos de desarrollo a realizar y probar:
 * Escritura de la secuencia de inicialización
 * Escritura a través del puerto serie
 
+He probado a enviar diferentes caracteres (simple-write-read9.ice) y va muy rápido! He tenido que meter un retraso de 10ms enstre el stop y start de la máquina...
+
 
