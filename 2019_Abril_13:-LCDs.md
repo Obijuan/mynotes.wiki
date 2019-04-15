@@ -56,4 +56,4 @@ El último ejemplo de lectura es (simple-read-4.ice). Al apretar el puslador se 
 
 ¡Ya está! Ya tengo el simple-write-read1.ice. Escribe un comando y a continuación realiza una lectura y deja el resultado en los LEDs. Podemos ver cómo la escritura funciona (porque aparecen caracteres en el LCD) y la lectura también: el flag de busy se activa (LED7) y la direccion del caracter en memoria aparece en los LEDs
  
-
+¡Ya tengo repetición! simple-write-read2.ice. Funciona super bien!!!!
