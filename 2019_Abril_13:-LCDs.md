@@ -64,3 +64,4 @@ simple-write-read3.ice Funciona. Primero comprueba si busy es cero y luego ejecu
 
 simple-write-read4.ice. Funciona! Primero hace lectura y si el LCD NO está ocupado entonces escribe. Lo siguiente es modificar ese controlador para que permita escribir comandos (siempre primero leyendo). Y que permita también la lectura. Si se pide lectura simplemente se hace un ciclo y se termina. Las entradas son los comandos de 9 bits, RW y el tic de ejecución. La salida es el bit de busy, el tic de final y los datos leidos (si era lectura). Una vez que funcione ese bloque hay que componerlo con una máquina y seguir haciendo pruebas....
 
+OK. Ya tengo una primera versión funcionando: simple-write-read-7.ice. Me falta por probar el caso de que esté a busy... De moento congelo esa versión porque va bien!
