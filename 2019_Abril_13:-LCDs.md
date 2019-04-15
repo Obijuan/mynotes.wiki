@@ -62,5 +62,5 @@ Ahora vamos a probarlo al revés. Queremos comprobar primero el flag de busy, y 
 
 simple-write-read3.ice Funciona. Primero comprueba si busy es cero y luego ejecuta el comando. Voy a realimentar a sí mismo para comprobar si se envía todo el rato el mismo comando
 
-
+simple-write-read4.ice. Funciona! Primero hace lectura y si el LCD NO está ocupado entonces escribe. Lo siguiente es modificar ese controlador para que permita escribir comandos (siempre primero leyendo). Y que permita también la lectura. Si se pide lectura simplemente se hace un ciclo y se termina. Las entradas son los comandos de 9 bits, RW y el tic de ejecución. La salida es el bit de busy, el tic de final y los datos leidos (si era lectura). Una vez que funcione ese bloque hay que componerlo con una máquina y seguir haciendo pruebas....
 
