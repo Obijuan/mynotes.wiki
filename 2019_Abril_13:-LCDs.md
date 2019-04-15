@@ -56,4 +56,8 @@ El último ejemplo de lectura es (simple-read-4.ice). Al apretar el puslador se 
 
 ¡Ya está! Ya tengo el simple-write-read1.ice. Escribe un comando y a continuación realiza una lectura y deja el resultado en los LEDs. Podemos ver cómo la escritura funciona (porque aparecen caracteres en el LCD) y la lectura también: el flag de busy se activa (LED7) y la direccion del caracter en memoria aparece en los LEDs
  
-¡Ya tengo repetición! simple-write-read2.ice. Funciona super bien!!!!
+¡Ya tengo repetición! **simple-write-read2.ice**. Funciona super bien!!!!
+
+Ahora vamos a probarlo al revés. Queremos comprobar primero el flag de busy, y una vez que esté listo, hacer la escritura del comando. Este será el controlador definitivo que usaremos. Si lo que pides es lectura, entonces se hace sólo un ciclo. Si se pide escritura, se hacen los ciclos necesarios de lectura para que el controlador esté listo y luego se envía el comando.  Una vez que funcione, sobre este componente crearemos una máquina (por composición) que envíe varios comandos
+
+
