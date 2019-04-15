@@ -60,4 +60,7 @@ El último ejemplo de lectura es (simple-read-4.ice). Al apretar el puslador se 
 
 Ahora vamos a probarlo al revés. Queremos comprobar primero el flag de busy, y una vez que esté listo, hacer la escritura del comando. Este será el controlador definitivo que usaremos. Si lo que pides es lectura, entonces se hace sólo un ciclo. Si se pide escritura, se hacen los ciclos necesarios de lectura para que el controlador esté listo y luego se envía el comando.  Una vez que funcione, sobre este componente crearemos una máquina (por composición) que envíe varios comandos
 
+simple-write-read3.ice Funciona. Primero comprueba si busy es cero y luego ejecuta el comando. Voy a realimentar a sí mismo para comprobar si se envía todo el rato el mismo comando
+
+
 
