@@ -50,5 +50,10 @@ Se quita la alimentación del LCD y se vuelve a poner. Aparece la primera línea
 
 El controlador que hay ahora (prueba7.ice) escribe el comando y luego comprueba el flag de busy. Tal vez sería mejor al revés: primero hacer ciclos de lectura para comprobar está activo busy, y en ese caso se envía el comando. Una vez envíado no se comprobaría nada, se emitiría la señal comando terminado. ¿Tiene sentido? ¿Será compatible con el resto de máquinas? Vamos a probarlo
 
+He empezado por hacer ejemplos simples de lectura y escritura. El último ejemplo de escritura (simple-write3.ice) envía comandos al LCD, uno a uno (manualmente). Estoy usando pines de E/S, donde la entrada de oe está a 1. ¡Funciona!
+
+El último ejemplo de lectura es (simple-read-4.ice). Al apretar el puslador se leen los 8 datos provenientes del LCD y se muestran en los LEDs. Tengo que analizar bien los datos, pero aparentemente está funcionando
+
+
  
 
