@@ -104,4 +104,5 @@ Refactorización y documentaciónn: lcd-low-controller-06.ice
 
 Preparado el cto de reloj y todo para convertirlo en bloque: lcd-low-controller-07.ice
 
+¡Ya tengo el primer controlador! El componente está en lcd-raw.ice. Y el circuito de pruebas que envía lo que hay en una memoria: lcd-raw-test-1.ice
 
