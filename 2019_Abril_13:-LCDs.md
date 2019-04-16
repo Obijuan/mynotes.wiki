@@ -82,5 +82,8 @@ Estoy probando la secuencia de inicialización... pero no consigo que funcione. 
 
 He encontrado errores en el cronograma. Los valores para el periodo de E no estaban bien. Me he asegurado de que se cumpla por lo alto (estoy metiendo más retraso del debido). Aún así, el efecto ocurre, un poco aleatorio. Con el nuevo cronograma, he añadio un retraso de 2.5usec antes de realizar la escritura (después del busy) y parece que funciona. Es el ejemplo simple-write-read-10.ice. Como funciona no lo toco y haré la pruebas en el simple-write-read-12.ice (El simple-write-read-11.ice lo dejo para pruebas en sucio)
 
+SIIIIIII!! simple-write-read-12.ice envía 5 comandos: cls, y print("Hola")... funciona y es estable!!! Hay mucho margen de optimización y mejora... pero al menos ya es funcional
+
+
 
 
