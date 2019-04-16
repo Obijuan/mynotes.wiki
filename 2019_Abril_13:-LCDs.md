@@ -100,5 +100,6 @@ Nuevo componente: dos biestables encadendos. Documentados los módulos iniciales
 
 Nueva version. He sustituido los dos timers del ciclo de lectura por un nuevo bloque: bus-cycle. Es lo mismo que los timers, pero en un bloque para que todo quede más compacto: lcd-low-controller-05.ice. Sigue funcionando con normalidad
 
+Refactorización y documentaciónn: lcd-low-controller-06.ice
 
 
