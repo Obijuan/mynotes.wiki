@@ -94,5 +94,6 @@ En este primer ejemplo se quiere asegurar la estabilidad. Enviamos 57 caracteres
 
 La vercion lcd-low-controller-02.ice es igual pero he añadido al comienzo los comandos de inicializacion del LCD: Set, Display ON y CLS. Luego se imprimen las dos líneas. Quitamos la alimentación del LCD. Arrancamos. Sale el LCD en estado no inicializado. Apretamos Sw1: Se inicializa y sale el texto!! Bien!!! :-)
 
+Primera mini-optimización: He eliminado un timer en el ciclo de lectura: lcd-low-controller-03.ice
 
 
