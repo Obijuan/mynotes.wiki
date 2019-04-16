@@ -92,4 +92,7 @@ Voy a empezar a hacer el controlador: lcd-low-controller-01.ice a partir del sim
 
 En este primer ejemplo se quiere asegurar la estabilidad. Enviamos 57 caracteres (para rellenar la memoria hasta que aparezcan las 2 lineas completas)
 
+La vercion lcd-low-controller-02.ice es igual pero he añadido al comienzo los comandos de inicializacion del LCD: Set, Display ON y CLS. Luego se imprimen las dos líneas. Quitamos la alimentación del LCD. Arrancamos. Sale el LCD en estado no inicializado. Apretamos Sw1: Se inicializa y sale el texto!! Bien!!! :-)
+
+
 
