@@ -86,6 +86,10 @@ SIIIIIII!! simple-write-read-12.ice envía 5 comandos: cls, y print("Hola")... f
 
 He heco pruebas con simple-write-read-13.ice y la conclusión es: Despues del ciclo de lectura donde se lee busy a 1, hay que esperar otro ciclo completo (1micro-seg = 12 ciclos del sistema) para poder hacer la escritura. Y así ya siempre es ESTABLE!
 
+### LCD Low controller
+
+Voy a empezar a hacer el controlador: lcd-low-controller-01.ice a partir del simple-write-read-13.ice. Iré poco a poco optimizando...
+
 
 
 
