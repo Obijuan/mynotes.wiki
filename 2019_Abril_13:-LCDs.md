@@ -102,4 +102,6 @@ Nueva version. He sustituido los dos timers del ciclo de lectura por un nuevo bl
 
 Refactorización y documentaciónn: lcd-low-controller-06.ice
 
+Preparado el cto de reloj y todo para convertirlo en bloque: lcd-low-controller-07.ice
+
 
