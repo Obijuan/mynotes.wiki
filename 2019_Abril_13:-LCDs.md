@@ -90,6 +90,6 @@ He heco pruebas con simple-write-read-13.ice y la conclusión es: Despues del ci
 
 Voy a empezar a hacer el controlador: lcd-low-controller-01.ice a partir del simple-write-read-13.ice. Iré poco a poco optimizando...
 
-
+En este primer ejemplo se quiere asegurar la estabilidad. Enviamos 57 caracteres (para rellenar la memoria hasta que aparezcan las 2 lineas completas)
 
 
