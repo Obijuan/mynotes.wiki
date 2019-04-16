@@ -96,4 +96,7 @@ La vercion lcd-low-controller-02.ice es igual pero he añadido al comienzo los c
 
 Primera mini-optimización: He eliminado un timer en el ciclo de lectura: lcd-low-controller-03.ice
 
+Nuevo componente: dos biestables encadendos. Documentados los módulos iniciales del controlador. Sigue funcionando con normalidad: lcd-low-controller-03.ice
+
+
 
