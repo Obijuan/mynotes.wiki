@@ -80,7 +80,7 @@ He probado a enviar diferentes caracteres (simple-write-read9.ice) y va muy ráp
 
 Estoy probando la secuencia de inicialización... pero no consigo que funcione. Indagando más (ejemplo simple-read-write-10.ice) he visto que el problema está en la escritura después de los ciclos de busy... que no se realiza (aunque en el cronograma aparece todo ok). Estoy enviando dos caracteres seguidos, y el segundo no lo imprime. Y no consigo encontrar el problema...
 
-He encontrado errores en el cronograma. Los valores para el periodo de E no estaban bien. Me he asegurado de que se cumpla por lo alto (estoy metiendo más retraso del debido). Aún así, el efecto ocurre, un poco aleatorio. Con el nuevo cronograma, he añadio un retraso de 2.5usec antes de realizar la escritura (después del busy) y parece que funciona. Es el ejemplo simple-write-read-10.ice. Como funciona no lo toco y haré la pruebas en el simple-write-11.ice
+He encontrado errores en el cronograma. Los valores para el periodo de E no estaban bien. Me he asegurado de que se cumpla por lo alto (estoy metiendo más retraso del debido). Aún así, el efecto ocurre, un poco aleatorio. Con el nuevo cronograma, he añadio un retraso de 2.5usec antes de realizar la escritura (después del busy) y parece que funciona. Es el ejemplo simple-write-read-10.ice. Como funciona no lo toco y haré la pruebas en el simple-write-read-12.ice (El simple-write-read-11.ice lo dejo para pruebas en sucio)
 
 
 
