@@ -84,6 +84,8 @@ He encontrado errores en el cronograma. Los valores para el periodo de E no esta
 
 SIIIIIII!! simple-write-read-12.ice envía 5 comandos: cls, y print("Hola")... funciona y es estable!!! Hay mucho margen de optimización y mejora... pero al menos ya es funcional
 
+He heco pruebas con simple-write-read-13.ice y la conclusión es: Despues del ciclo de lectura donde se lee busy a 1, hay que esperar otro ciclo completo (1micro-seg = 12 ciclos del sistema) para poder hacer la escritura. Y así ya siempre es ESTABLE!
+
 
 
 
