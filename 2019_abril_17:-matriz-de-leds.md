@@ -20,6 +20,10 @@ Ahora conectamos el LED a dos pines de la alhambra. El pin D0 es para la fila 1 
 
 Hacemos lo mismo, pero colocando un 0 en la fila 1 y un pulsador en la columna 1: led-aislado-4.ice. Al apretar se enciende
 
+Vamos a por 2 LEDs, situados en la misma fila: led2-fila1-1.ice. Siempre hay un 1 led encendido. Con un demux conectado al pulsador decidimos si el que se enciende es el de la col1 ó col2
+
+
+
 
 
 
