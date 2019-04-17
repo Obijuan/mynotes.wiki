@@ -12,6 +12,10 @@ Aquí está la [documentación en Adafruit](https://learn.adafruit.com/adafruit-
 
 El LED es cuadrado, pero para entender el patillaje hay que poner los pines en vertical, igual que en los chipts ttl. La numeración es la misma. El pin 1 es el de la izquina superior izquierda. El que tiene en frente en la derecha es el último: 16
 
-Empezamos con la primera prueba: Encender un LED. Conectamos el pin 1 a GND y el pin 5 a la D0
+Empezamos con la primera prueba: Encender un LED. Conectamos el pin 1 a GND y el pin 5 a la D0: led-aislado-1.ice. OK! Se enciende! Es el LED de la esquina superior izquierda: fila 1, columna 1  
+
+Conectamos un pulsador para controlarlo manualmente: led-aislado-2.ice
+
+
 
 
