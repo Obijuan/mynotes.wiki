@@ -18,6 +18,9 @@ Conectamos un pulsador para controlarlo manualmente: led-aislado-2.ice
 
 Ahora conectamos el LED a dos pines de la alhambra. El pin D0 es para la fila 1 y el pin D4 para la fila 1: led-aislado-3.ice. Por la fila-1 sacamos un 0. Y por la columna 1 un 1
 
+Hacemos lo mismo, pero colocando un 0 en la fila 1 y un pulsador en la columna 1: led-aislado-4.ice. Al apretar se enciende
+
+
 
 
 
