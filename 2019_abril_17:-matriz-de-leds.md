@@ -16,6 +16,8 @@ Empezamos con la primera prueba: Encender un LED. Conectamos el pin 1 a GND y el
 
 Conectamos un pulsador para controlarlo manualmente: led-aislado-2.ice
 
-Ahora conectamos el LED a dos pines de la alhambra. El pin D0 es para la fila 1 y el pin D4 para la fila 1: led-aislado-3.ice
+Ahora conectamos el LED a dos pines de la alhambra. El pin D0 es para la fila 1 y el pin D4 para la fila 1: led-aislado-3.ice. Por la fila-1 sacamos un 0. Y por la columna 1 un 1
+
+
 
 
