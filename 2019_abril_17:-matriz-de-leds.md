@@ -22,6 +22,7 @@ Hacemos lo mismo, pero colocando un 0 en la fila 1 y un pulsador en la columna 1
 
 Vamos a por 2 LEDs, situados en la misma fila: led2-fila1-1.ice. Siempre hay un 1 led encendido. Con un demux conectado al pulsador decidimos si el que se enciende es el de la col1 ó col2
 
+pfff qué barbaridad. Ya está funcionado la matrix de 8x8. He hecho los mismos ejemplos que en el cuaderno técnico de la VGA... es tremendamente parecido! 
 
 
 
