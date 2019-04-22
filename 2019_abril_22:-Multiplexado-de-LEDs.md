@@ -12,7 +12,7 @@ En este tutorial empezaremos a manejar de forma práctica los fundamentos. Para 
 
 Principios de funcionamiento:
 
-* Se procesa un LED cada vez. Cada led tiene un estado encendido u apagado según lo que se quiera representar. Este esta se va estableciendo en serie: se empieza por el led0, luego se pasa al led1, luego al 2... hasta llegar al y vuelta a empezar
+* Se procesa un LED cada vez. Cada led tiene un estado encendido u apagado según lo que se quiera representar. Este esta se va estableciendo en serie: se empieza por el led0, luego se pasa al led1, luego al 2... hasta llegar al y vuelta a empezar. De esta forma, siempre hay un LED seleccionado, al que se le aplica su estado. Esta selección va se va moviendo hacia los siguientes LEDs
 
 * La frecuencia de parpadeo de cada led tiene que ser mayor de 30Hz. A partir de 30Hz nuestro ojo no aprecia este parpadeo. Los experimentos sobre esto ya se mostraron en el Cuaderno técnica 1, sobre PWM
 
