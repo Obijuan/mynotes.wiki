@@ -10,3 +10,11 @@ En este tutorial empezaremos a manejar de forma práctica los fundamentos. Para 
 
 ### 2019-Abril-22
 
+Principios de funcionamiento:
+
+* Se procesa un LED cada vez. Cada led tiene un estado encendido u apagado según lo que se quiera representar. Este esta se va estableciendo en serie: se empieza por el led0, luego se pasa al led1, luego al 2... hasta llegar al y vuelta a empezar
+
+* La frecuencia de parpadeo de cada led tiene que ser mayor de 30Hz. A partir de 30Hz nuestro ojo no aprecia este parpadeo. Los experimentos sobre esto ya se mostraron en el Cuaderno técnica 1, sobre PWM
+
+Para cumplir con el principio 1, utilizaremos un decodificador de 3 a 8. A su salida sólo hay un led encendido. El circuito básico es el siguiente:  multiplexado-01.ice
+
