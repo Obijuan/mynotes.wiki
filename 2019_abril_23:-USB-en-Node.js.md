@@ -32,3 +32,8 @@ Manufacturer: Mareldem
 Product: Alhambra II v1.0 - P01-004
 DESCONECTADO!
 ```
+
+### FTDI
+
+Para poder grabar el bitstream necesitamos acceder al FTDI FT2232C
+
