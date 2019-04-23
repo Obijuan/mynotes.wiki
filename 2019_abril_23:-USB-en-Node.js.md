@@ -16,3 +16,6 @@ Siguiendo las instrucciones, lo instalo con:
 npm install usb
 ```
 
+Ok. Ya tengo el ejemplo test1 que devuelve el identificador del USB conectado
+
+Tengo que descubrir cómo leer la cadena de identificación del dispositivo
