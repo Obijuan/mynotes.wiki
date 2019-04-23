@@ -22,7 +22,7 @@ Tengo que descubrir cómo leer la cadena de identificación del dispositivo
 
 Listo! ya está! Mola!!!
 
-```js
+```
 obijuan@Dagobah:~/develop/mynotes/wiki/2018-04-23-USB-node/research/test-1$ node test1.js 
 Testing usb...
 Waiting for attaching or dettaching...
