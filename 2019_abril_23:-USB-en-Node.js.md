@@ -35,5 +35,9 @@ DESCONECTADO!
 
 ### FTDI
 
-Para poder grabar el bitstream necesitamos acceder al FTDI FT2232C
+Para poder grabar el bitstream necesitamos acceder al FTDI FT2232C. He encontrado esto:
+
+https://github.com/thomaschaaf/node-ftdi
+
+
 
