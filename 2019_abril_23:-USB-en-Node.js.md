@@ -39,5 +39,10 @@ Para poder grabar el bitstream necesitamos acceder al FTDI FT2232C. He encontrad
 
 https://github.com/thomaschaaf/node-ftdi
 
+Este paquete me da error al instalarlo con npm install ftdi. Viendo la documentación he visto que en realidad es para el driver privativo FTD2XX (https://elinux.org/Libftdi_vs_FTD2XX). La versión libre es el ftdi. He buscado más información y he encontrado esto:
+
+https://github.com/pmgration/node-libftdi
+
+
 
 
