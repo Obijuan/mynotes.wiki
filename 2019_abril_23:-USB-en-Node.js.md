@@ -10,3 +10,9 @@ Haciendo una búsqueda en google encuentro esto lo primero:
 
 https://github.com/tessel/node-usb
 
+Siguiendo las instrucciones, lo instalo con:
+
+```
+npm install usb
+```
+
