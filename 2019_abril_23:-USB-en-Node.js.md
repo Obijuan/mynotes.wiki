@@ -43,6 +43,6 @@ Este paquete me da error al instalarlo con npm install ftdi. Viendo la documenta
 
 https://github.com/pmgration/node-libftdi
 
-
+También da un error al instalar...
 
 
