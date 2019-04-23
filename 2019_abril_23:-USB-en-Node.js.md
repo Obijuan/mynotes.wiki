@@ -19,3 +19,16 @@ npm install usb
 Ok. Ya tengo el ejemplo test1 que devuelve el identificador del USB conectado
 
 Tengo que descubrir cómo leer la cadena de identificación del dispositivo
+
+Listo! ya está! Mola!!!
+
+```js
+obijuan@Dagobah:~/develop/mynotes/wiki/2018-04-23-USB-node/research/test-1$ node test1.js 
+Testing usb...
+Waiting for attaching or dettaching...
+Dispositivo conectado!
+Bus 2 Device 33: ID 403:6010
+Manufacturer: Mareldem
+Product: Alhambra II v1.0 - P01-004
+DESCONECTADO!
+```
