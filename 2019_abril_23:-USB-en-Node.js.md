@@ -123,3 +123,24 @@ ftdi_init(&mpsse_ftdic);
 donde mpsse_ftdic es el contexto del ftdi (tipo struct ftdi_context). 
 
 Por tanto, lo primero es leer este contexto!!!
+
+He conseguido que compile!! Pero no funciona, porque tengo que prestar más atención a los detalles... pero algo es algo!!!
+
+Para compilar he usado:
+
+```
+node-gyp build
+```
+
+Y luego desde no ejecuto:
+
+```
+var libftdi = require('./build/Release/libftdi')
+```
+
+Ahora desde node ejecuto:
+
+> var ctx = libftdi.create_context();
+node: symbol lookup error: /home/obijuan/develop/node-libftdi/build/Release/libftdi.node: undefined symbol: _ZN4demo18FtdiContextWrapper11NewInstanceERKN2v820FunctionCallbackInfoINS1_5ValueEEE
+
+Y me sale ese mensaje de error, que tendré que mirar con más calma mañana
