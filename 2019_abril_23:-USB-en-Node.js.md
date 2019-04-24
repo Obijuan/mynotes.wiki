@@ -51,4 +51,14 @@ Tengo que seguir probando...
 
 ## 2019-Abril-24
 
+La libftdi se instala así:  
 
+```
+npm install libftdi
+```
+El error que sale es:
+
+```
+../src/ftdi_context_wrapper.cc:40:46: error: no matching function for call to ‘v8::Function::NewInstance()’
+
+```
