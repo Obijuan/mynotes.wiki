@@ -122,4 +122,4 @@ ftdi_init(&mpsse_ftdic);
 
 donde mpsse_ftdic es el contexto del ftdi (tipo struct ftdi_context). 
 
-
+Por tanto, lo primero es leer este contexto!!!
