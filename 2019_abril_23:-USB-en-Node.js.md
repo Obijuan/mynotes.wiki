@@ -102,4 +102,24 @@ https://github.com/lipro/libftdi
 3. Prabar el ejemplo simple.py
 4. Estudiar los addons
 
+He decidio otro enfoque. Ya tengo iceprog compilado, y he sacado una versión mínima que simplemente lee el identificador de la flash:
+
+```
+obijuan@Dagobah:~/develop/icestorm/iceprog$ ./icemin 
+init..
+cdone: high
+reset..
+cdone: low
+flash ID: 0xEF 0x40 0x16 0x00
+cdone: high
+Bye.
+```
+La primera intrucción del ftdi que se ejecuta es:
+
+```
+ftdi_init(&mpsse_ftdic);
+```
+
+donde mpsse_ftdic es el contexto del ftdi (tipo struct ftdi_context). 
+
 
