@@ -97,3 +97,9 @@ Voy a usar la libftdi que está en este github:
 
 https://github.com/lipro/libftdi
 
+1. Compilar
+2. Probar el ejemplo simple.c
+3. Prabar el ejemplo simple.py
+4. Estudiar los addons
+
+
