@@ -83,5 +83,9 @@ bueno, parece que es un proceso largo y complejo. voy a hacer lo siguiente:
 3. Aprender a hacer addons
 4. Usarlo con el hola mundo mínimo
 
+Otra opción para empezar es simplemente portando los ejemplos de la propioa libftdi: find_all y otros:
 
+https://github.com/FPGAwars/libftdi-cross-builder/wiki
+
+Tal vez eso tenga más sentido...
 
