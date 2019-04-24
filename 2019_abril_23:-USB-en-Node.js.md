@@ -76,4 +76,12 @@ En esta página hay muchos ejemplos para aprender:
 
 https://github.com/nodejs/node-addon-examples
 
+bueno, parece que es un proceso largo y complejo. voy a hacer lo siguiente:
+
+1. Poner en marcha iceprog nativo. Volver a compilar y ver que está todo ok
+2. Reducir al mínimo para obtener un programa mínimo que acceda al FTDI para hacer algo simple
+3. Aprender a hacer addons
+4. Usarlo con el hola mundo mínimo
+
+
 
