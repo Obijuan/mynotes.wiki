@@ -67,4 +67,6 @@ Debe ser sencillo de arreglar. Seguramente será un tema de versiones, ya que es
 
 https://nodejs.org/api/addons.html
 
+Parece que la función NewInstance está deprecated: https://github.com/phusion/node-sha3/issues/29
+Tengo que ver las alternativas...
 
