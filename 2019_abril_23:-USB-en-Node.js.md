@@ -71,3 +71,9 @@ Parece que la función NewInstance está deprecated: https://github.com/phusion/
 Tengo que ver las alternativas...
 
 no veo otra que hacer un wrapper desde cero de la libftdi... pero primero tengo que aprender...
+
+En esta página hay muchos ejemplos para aprender:
+
+https://github.com/nodejs/node-addon-examples
+
+
