@@ -89,3 +89,11 @@ https://github.com/FPGAwars/libftdi-cross-builder/wiki
 
 Tal vez eso tenga más sentido...
 
+OK. Voy a empezar migrando el ejemplo simple.c. Además existe una versión en python que me permite entender mejor la api
+
+https://github.com/lipro/libftdi/blob/master/python/examples/simple.py
+
+Voy a usar la libftdi que está en este github:
+
+https://github.com/lipro/libftdi
+
