@@ -436,3 +436,11 @@ Return values
     -2	USB device unavailable 
 ```
 
+Obtendo este error:
+
+```
+/ftdimin06.cc:77:56: error: invalid conversion from ‘int’ to ‘ftdi_interface’ [-fpermissive]
+```
+
+He asumido que el argumento era un valor entero, pero es de tipo ftdi_interface. Tengo que ver cómo solucionar esto...
+
