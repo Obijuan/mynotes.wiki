@@ -149,5 +149,13 @@ Y me sale ese mensaje de error, que tendré que mirar con más calma mañana
 
 Voy a focalizar ideas. Lo primero es conseguir crear el contexto, y que no salga este error. Lo voy a empezar a hacer desde un ejemplo hola mundo desde cero
 
+Hay que poner en marcha esto:
+
+```js
+
+var libftdi = require('libftdi');
+var ctx = libftdi.create_context();
+```
+
 
 
