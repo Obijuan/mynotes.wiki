@@ -156,6 +156,16 @@ Hay que poner en marcha esto:
 var libftdi = require('libftdi');
 var ctx = libftdi.create_context();
 ```
+Una vez que se tiene el contexto ya se puede llamar al resto de funciones. La siguiente será establecer el interfaz del FTDI a usar:  libftdi.set_interface(ctx, ifnum)
+
+Desde el punto de vista de la libftdi, la operación de crear el contexto significa definir una estructura ftdi_context e invocar a la función ftdi_init(&mpsse_ftdic);
+
+int ftdi_init(struct ftdi_context *ftdi);
+
+La información de esta función se encuentra localmente aquí: file:///usr/share/doc/libftdi-dev/html/group__libftdi.html#ga21e2ed53cad4fa8242022afe1e12d2ee  Devuelve 0 si todo ha ido bien, y -1 si ha ocurrido algún problema
+
+Empiezo creando la carpeta ftdimin-01 donde iré poniendo este primer hola mundo. De momento haremos que create_context() devuelva una cadena, para comprobar que todo está ok.
+
 
 
 
