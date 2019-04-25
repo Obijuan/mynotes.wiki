@@ -290,5 +290,54 @@ Sobre este ejemplo que funciona, voy a ir añadiendo las llamadas a la libftdi p
 
 ### ftdimin-04
 
+¡Listo! ya está y parece que funciona! No peta... En realidad todavía no se si está accediendo a la libftdi..
 
- 
+Este es el programa de pruebas:
+
+```js
+var libftdi = require('./build/Release/ftdimin04')
+var msg = libftdi.hello();
+
+console.log("Llamando a libftdi.hello()");
+console.log(msg)
+
+console.log("Creando contexto")
+var ctx = libftdi.create_context();
+
+console.log("Otras pruebas")
+
+const obj = libftdi.FtdiContextWrapper(10);
+console.log(obj.plusOne());
+// Prints: 11
+console.log(obj.plusOne());
+// Prints: 12
+console.log(obj.plusOne());
+// Prints: 13
+```
+Y esto es lo obtenido al ejecutarlo
+
+```
+obijuan@Dagobah:~/develop/mynotes/wiki/2018-04-23-USB-node/ftdimin-04$ node test.js 
+Llamando a libftdi.hello()
+Hola!
+Creando contexto
+Otras pruebas
+11
+12
+13
+obijuan@Dagobah:~/develop/mynotes/wiki/2018-04-23-USB-node/ftdimin-04$
+```
+El ejecutable está linkado con la libftdi y la libusb
+
+```
+$ ldd build/Release/ftdimin04.node 
+	linux-vdso.so.1 (0x00007ffcac741000)
+	libftdi.so.1 => /usr/lib/x86_64-linux-gnu/libftdi.so.1 (0x00007f4137a05000)
+	libstdc++.so.6 => /usr/lib/x86_64-linux-gnu/libstdc++.so.6 (0x00007f413767c000)
+	libpthread.so.0 => /lib/x86_64-linux-gnu/libpthread.so.0 (0x00007f413745d000)
+	libc.so.6 => /lib/x86_64-linux-gnu/libc.so.6 (0x00007f413706c000)
+	libusb-0.1.so.4 => /lib/x86_64-linux-gnu/libusb-0.1.so.4 (0x00007f4136e63000)
+	libm.so.6 => /lib/x86_64-linux-gnu/libm.so.6 (0x00007f4136ac5000)
+	/lib64/ld-linux-x86-64.so.2 (0x00007f4137e12000)
+	libgcc_s.so.1 => /lib/x86_64-linux-gnu/libgcc_s.so.1 (0x00007f41368ad000)
+``` 
