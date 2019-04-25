@@ -270,3 +270,14 @@ Vamos ahora a por el contexto!
 
 vaya! lo tengo ya hecho... iba muy bien... compilando todo... pero ahora me da un segmentation fault... :-(  Eso es lo peor, porque no tengo información de nada...
 
+```
+$ node ftdimin-02.js 
+Llamando a libftdi.hello()
+Hola!
+Creando contexto
+Segmentation fault (core dumped)
+```
+
+He quitado las referencias a ftdi_init() y sigue petando. Son buenas noticias, porque no está relacionado con la libftdi, sino con algo que no estoy haciendo bien en el wrapper.... Por tanto... voy a poner en marcha primero el ejemplo hola mundo de creación de un objeto... y sobre ese añado la llamada a la libftdi
+
+ 
