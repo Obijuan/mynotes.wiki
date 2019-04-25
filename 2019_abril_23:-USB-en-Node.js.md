@@ -280,4 +280,8 @@ Segmentation fault (core dumped)
 
 He quitado las referencias a ftdi_init() y sigue petando. Son buenas noticias, porque no está relacionado con la libftdi, sino con algo que no estoy haciendo bien en el wrapper.... Por tanto... voy a poner en marcha primero el ejemplo hola mundo de creación de un objeto... y sobre ese añado la llamada a la libftdi
 
+### ftdimin-03
+
+Voy a hacer [este ejemplo de la documentación de node](https://nodejs.org/api/addons.html#addons_wrapping_c_objects). El problema puede ser por algo que haya puesto mal, o que esté utilizando algo que es para una versión diferente de node.... vete tu a saber... así que quiero empezar por un ejemplo de creación de objetos de confianza
+
  
