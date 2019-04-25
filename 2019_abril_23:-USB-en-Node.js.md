@@ -409,3 +409,21 @@ La función también devuelve un código de retorno, que se puede ver fácilment
 
 El código 0 indica que está conectada, mientras que el -3 significa que no se ha encontrado
 
+### ftdimin-06
+
+La siguiente función a implementar (siguiendo el orden de iceprog para poder leer el identificador de la flash), es la de establecimiento del interfaz:
+
+int ftdi_set_interface(struct ftdi_context *ftdi, enum ftdi_interface interface);
+
+Los valores usados para las interfaces son:
+
+enum ftdi_interface
+{
+    INTERFACE_ANY = 0,
+    INTERFACE_A   = 1,
+    INTERFACE_B   = 2,
+    INTERFACE_C   = 3,
+    INTERFACE_D   = 4
+};
+
+El que hay que usar para la Alhambra es el INTERFACE_A
