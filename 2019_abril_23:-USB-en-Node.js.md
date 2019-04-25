@@ -268,3 +268,5 @@ Hola!
 
 Vamos ahora a por el contexto!
 
+vaya! lo tengo ya hecho... iba muy bien... compilando todo... pero ahora me da un segmentation fault... :-(  Eso es lo peor, porque no tengo información de nada...
+
