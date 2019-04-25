@@ -346,3 +346,66 @@ $ ldd build/Release/ftdimin04.node
 
 ### ftdimin-05
 
+Vamos con la prueba de fuego! La implementación de ftdi_usb_open_desc() y ftdi_get_error_string()
+
+¡¡¡SIIIIIIIIIIII!! :-)  ¡¡¡Funciona!!!!
+
+El programa de prueba es el anterior pero ampliado:
+
+```js
+var libftdi = require('./build/Release/ftdimin05')
+var msg = libftdi.hello();
+
+console.log("Llamando a libftdi.hello()");
+console.log(msg)
+
+console.log("Otras pruebas")
+
+const obj = libftdi.FtdiContextWrapper(10);
+console.log(obj.plusOne());
+// Prints: 11
+console.log(obj.plusOne());
+// Prints: 12
+console.log(obj.plusOne());
+// Prints: 13
+
+var usbVendor = 0x0403;
+var usbProduct = 0x6010;
+
+console.log("Creando contexto")
+var ctx = libftdi.create_context();
+
+console.log("Abriendo dispositivo!")
+libftdi.ftdi_usb_open_desc(ctx, usbVendor, usbProduct, null, null);
+console.log(libftdi.ftdi_get_error_string(ctx));
+```
+
+Al ejecutarlo con la Alhambra II conectada obtenemos lo siguiente:
+
+```
+obijuan@Dagobah:~/develop/mynotes/wiki/2018-04-23-USB-node/ftdmin-05$ node test.js 
+Llamando a libftdi.hello()
+Hola!
+Otras pruebas
+11
+12
+13
+Creando contexto
+Abriendo dispositivo!
+all fine
+```
+
+Ese mensaje de "all fine" es la cadena que devuelve ftdi_get_error_string() cuando detecta la placa. Si ahora la desconectamos sale el mensaje: "device not found"
+
+La función también devuelve un código de retorno, que se puede ver fácilmente desde la consola de node:
+
+```
+> libftdi.ftdi_usb_open_desc(ctx, usbVendor, usbProduct, null, null);
+0
+> libftdi.ftdi_usb_open_desc(ctx, usbVendor, usbProduct, null, null);
+-3
+> 
+```
+
+El código 0 indica que está conectada, mientras que el -3 significa que no se ha encontrado
+
