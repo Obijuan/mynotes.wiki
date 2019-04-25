@@ -286,5 +286,9 @@ Voy a hacer [este ejemplo de la documentación de node](https://nodejs.org/api/a
 
 ¡Perfecto! El ejemplo funciona bien (como era de esperar)
 
+Sobre este ejemplo que funciona, voy a ir añadiendo las llamadas a la libftdi para crear el contexto
+
+### ftdimin-04
+
 
  
