@@ -341,3 +341,8 @@ $ ldd build/Release/ftdimin04.node
 	/lib64/ld-linux-x86-64.so.2 (0x00007f4137e12000)
 	libgcc_s.so.1 => /lib/x86_64-linux-gnu/libgcc_s.so.1 (0x00007f41368ad000)
 ``` 
+
+¡Listos para llamar a la siguiente función del ftdi!!!
+
+### ftdimin-05
+
