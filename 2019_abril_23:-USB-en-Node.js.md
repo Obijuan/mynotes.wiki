@@ -427,3 +427,12 @@ enum ftdi_interface
 };
 
 El que hay que usar para la Alhambra es el INTERFACE_A
+
+Los valores devueltos son:
+```
+Return values
+    0	all fine
+    -1	unknown interface
+    -2	USB device unavailable 
+```
+
