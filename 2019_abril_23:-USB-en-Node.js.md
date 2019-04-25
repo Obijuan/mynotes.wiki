@@ -217,5 +217,25 @@ y este el fichero de construcción: binding.gyp
 }
 ```
 
+Creamos el proyecto:
 
+```
+obijuan@Dagobah:~/develop/mynotes/wiki/2018-04-23-USB-node/ftdimin-01$ node-gyp configure
+```
 
+y ahora compilamos:
+
+```
+$ node-gyp build
+gyp info it worked if it ends with ok
+gyp info using node-gyp@4.0.0
+gyp info using node@10.15.3 | linux | x64
+gyp info spawn make
+gyp info spawn args [ 'BUILDTYPE=Release', '-C', 'build' ]
+make: Entering directory '/home/obijuan/develop/mynotes/wiki/2018-04-23-USB-node/ftdimin-01/build'
+  CXX(target) Release/obj.target/ftdimin01/ftdimin01.o
+  SOLINK_MODULE(target) Release/obj.target/ftdimin01.node
+  COPY Release/ftdimin01.node
+make: Leaving directory '/home/obijuan/develop/mynotes/wiki/2018-04-23-USB-node/ftdimin-01/build'
+gyp info ok 
+```
