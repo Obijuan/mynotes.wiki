@@ -166,6 +166,56 @@ La información de esta función se encuentra localmente aquí: file:///usr/shar
 
 Empiezo creando la carpeta ftdimin-01 donde iré poniendo este primer hola mundo. De momento haremos que create_context() devuelva una cadena, para comprobar que todo está ok.
 
+Bueno, mejor añadiremos la función hello para devolver la cadena. Vamos, el hola mundo de la documentación, para entender todo bien
+
+Este es el fichero ftdimin01.cc
+
+```cc
+#include <node.h>
+
+namespace demo {
+
+using v8::FunctionCallbackInfo;
+using v8::Isolate;
+using v8::Local;
+using v8::NewStringType;
+using v8::Object;
+using v8::String;
+using v8::Value;
+
+void Method(const FunctionCallbackInfo<Value>& args) {
+  Isolate* isolate = args.GetIsolate();
+
+  //-- Establecer el valor de retorno: Cadena "Hola!"
+  args.GetReturnValue().Set(String::NewFromUtf8(
+      isolate, "Hola!", NewStringType::kNormal).ToLocalChecked());
+}
+
+//-- Funcion de inicializacion
+void Initialize(Local<Object> exports) {
+  NODE_SET_METHOD(exports, "hello", Method);
+}
+
+//-- NODE_GYP_MODULE_NAME es el nombre del modulo
+//-- Es el nombre del fichero .node
+//-- node-gyp de encarga de ello
+NODE_MODULE(NODE_GYP_MODULE_NAME, Initialize)
+
+}
+```
+
+y este el fichero de construcción: binding.gyp
+
+```json
+{
+  "targets": [
+    {
+      "target_name": "ftdimin01",
+      "sources": [ "ftdimin01.cc" ]
+    }
+  ]
+}
+```
 
 
 
