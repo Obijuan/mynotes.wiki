@@ -243,4 +243,24 @@ gyp info ok
 Se ha generado el fichero ./build/Release/ftdimin01.node  
 Es el "ejecutable" para importar desde node
 
+El fichero de pruebas en node es:  ***ftdimin-01.js**
+
+```js
+var libftdi = require('./build/Release/ftdimin01')
+var msg = libftdi.hello();
+
+console.log("Llamando a libftdi.hello()");
+console.log(msg)
+```
+
+Lo ejecutamos:
+
+```
+obijuan@Dagobah:~/develop/mynotes/wiki/2018-04-23-USB-node/ftdimin-01$ node ftdimin-01.js 
+Llamando a libftdi.hello()
+Hola!
+
+```
+
+¡Nuestro primero hola mundo desde 0 funciona!!
 
