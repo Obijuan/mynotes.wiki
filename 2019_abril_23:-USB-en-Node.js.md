@@ -239,3 +239,8 @@ make: Entering directory '/home/obijuan/develop/mynotes/wiki/2018-04-23-USB-node
 make: Leaving directory '/home/obijuan/develop/mynotes/wiki/2018-04-23-USB-node/ftdimin-01/build'
 gyp info ok 
 ```
+
+Se ha generado el fichero ./build/Release/ftdimin01.node  
+Es el "ejecutable" para importar desde node
+
+
