@@ -284,4 +284,7 @@ He quitado las referencias a ftdi_init() y sigue petando. Son buenas noticias, p
 
 Voy a hacer [este ejemplo de la documentación de node](https://nodejs.org/api/addons.html#addons_wrapping_c_objects). El problema puede ser por algo que haya puesto mal, o que esté utilizando algo que es para una versión diferente de node.... vete tu a saber... así que quiero empezar por un ejemplo de creación de objetos de confianza
 
+¡Perfecto! El ejemplo funciona bien (como era de esperar)
+
+
  
