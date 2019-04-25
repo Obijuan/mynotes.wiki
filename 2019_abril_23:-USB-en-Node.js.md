@@ -144,3 +144,10 @@ Ahora desde node ejecuto:
 node: symbol lookup error: /home/obijuan/develop/node-libftdi/build/Release/libftdi.node: undefined symbol: _ZN4demo18FtdiContextWrapper11NewInstanceERKN2v820FunctionCallbackInfoINS1_5ValueEEE
 
 Y me sale ese mensaje de error, que tendré que mirar con más calma mañana
+
+## 2019-Abril-25
+
+Voy a focalizar ideas. Lo primero es conseguir crear el contexto, y que no salga este error. Lo voy a empezar a hacer desde un ejemplo hola mundo desde cero
+
+
+
