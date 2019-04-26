@@ -444,3 +444,13 @@ Obtendo este error:
 
 He asumido que el argumento era un valor entero, pero es de tipo ftdi_interface. Tengo que ver cómo solucionar esto...
 
+Listo! sólo hay que hacer un cast:
+
+```
+ftdi_interface ifnum = static_cast<ftdi_interface>(ftdi_ifnum);
+```
+Funciona!. Ya tengo ftdi_set_interface funcionando
+
+He ampliado con ftdi_usb_open(). Ya funciona
+
+
