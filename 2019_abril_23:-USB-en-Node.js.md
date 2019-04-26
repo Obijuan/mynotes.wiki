@@ -459,6 +459,6 @@ Voy a hacer pruebas para comprobar si podemos leer algo del chip. Lo que se ha l
 
 Una posibilidad es leer el tipo de chip ftdi, llamando a la función
 
-```c++
-int ftdi_read_chipid 	(truct ftdi_context *  	ftdi, unsigned int *chipid) 
+```c
+int ftdi_read_chipid (struct ftdi_context *ftdi, unsigned int *chipid) 
 ```
