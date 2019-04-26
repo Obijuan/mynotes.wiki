@@ -465,4 +465,25 @@ int ftdi_read_chipid (struct ftdi_context *ftdi, unsigned int *chipid)
 
 Lo he probado primero desde el programa icemin, y el resultado que obtendo al leer el identificador del chip es: 0xA5F0F7D1
 
+¡Ya lo tengo! ¡Funciona!
+
+```
+obijuan@Dagobah:~/develop/mynotes/wiki/2018-04-23-USB-node/ftdimin-07$ node test.js 
+Creando contexto
+Estableciendo interfaz A
+Abriendo dispositivo!
+all fine
+Operation code: 0
+Code: a5f0f7d1
+```
+El identificador del chip se lee así:
+
+```js
+code = libftdi.ftdi_read_chipid(ctx)
+console.log("Code: " + code.toString(16))
+```
+El único problema es que lo devuelvo en el return. No sé cómo hacerlo de otra forma, de momento.
+Es un hito muy importante porque significa que he hecho la primera lectura del chip real desde node!
+
+Lo que sería genial es poder leer la memoria eeprom interna del FTDI!
 
