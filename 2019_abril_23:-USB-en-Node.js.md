@@ -453,4 +453,12 @@ Funciona!. Ya tengo ftdi_set_interface funcionando
 
 He ampliado con ftdi_usb_open(). Ya funciona
 
+### ftdimin-07
 
+Voy a hacer pruebas para comprobar si podemos leer algo del chip. Lo que se ha leido hasta ahora lo proporcionaba la bibliotca libftdi.
+
+Una posibilidad es leer el tipo de chip ftdi, llamando a la función
+
+```c++
+int ftdi_read_chipid 	(truct ftdi_context *  	ftdi, unsigned int *chipid) 
+```
