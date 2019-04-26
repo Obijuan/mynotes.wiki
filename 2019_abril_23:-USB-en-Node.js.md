@@ -487,3 +487,18 @@ Es un hito muy importante porque significa que he hecho la primera lectura del c
 
 Lo que sería genial es poder leer la memoria eeprom interna del FTDI!
 
+He hecho una prueba desde icemin para leer el tamaño de la eeprom llamando a la función ftdi_read_eeprom_getsize(). El valor devuelto es 256! Eso cuadra!!!
+
+```
+obijuan@Dagobah:~/develop/icestorm/iceprog$ ./icemin 
+init..
+Chip ID! a5f0f7d1
+Size: 256
+cdone: high
+reset..
+cdone: low
+flash ID: 0xEF 0x40 0x16 0x00
+cdone: high
+Bye.
+```
+
