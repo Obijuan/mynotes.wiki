@@ -462,3 +462,7 @@ Una posibilidad es leer el tipo de chip ftdi, llamando a la función
 ```c
 int ftdi_read_chipid (struct ftdi_context *ftdi, unsigned int *chipid) 
 ```
+
+Lo he probado primero desde el programa icemin, y el resultado que obtendo al leer el identificador del chip es: 0xA5F0F7D1
+
+
