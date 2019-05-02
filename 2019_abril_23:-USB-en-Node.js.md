@@ -616,3 +616,89 @@ Bye.
 
 El objetivo es implementar todas las funciones necesarias para lograr leer ese mismo indentificador desde node. Una vez conseguido, empezamos con la implementación de la grabación del bitstream
 
+
+```c
+void mpsse_init(int ifnum, const char *devstr, bool slow_clock)
+{
+	enum ftdi_interface ftdi_ifnum = INTERFACE_A;
+
+	switch (ifnum) {
+		case 0:
+			ftdi_ifnum = INTERFACE_A;
+			break;
+		case 1:
+			ftdi_ifnum = INTERFACE_B;
+			break;
+		case 2:
+			ftdi_ifnum = INTERFACE_C;
+			break;
+		case 3:
+			ftdi_ifnum = INTERFACE_D;
+			break;
+		default:
+			ftdi_ifnum = INTERFACE_A;
+			break;
+	}
+
+	ftdi_init(&mpsse_ftdic);
+	ftdi_set_interface(&mpsse_ftdic, ftdi_ifnum);
+
+	if (devstr != NULL) {
+		if (ftdi_usb_open_string(&mpsse_ftdic, devstr)) {
+			fprintf(stderr, "Can't find iCE FTDI USB device (device string %s).\n", devstr);
+			mpsse_error(2);
+		}
+	} else {
+		if (ftdi_usb_open(&mpsse_ftdic, 0x0403, 0x6010) && ftdi_usb_open(&mpsse_ftdic, 0x0403, 0x6014)) {
+			fprintf(stderr, "Can't find iCE FTDI USB device (vendor_id 0x0403, device_id 0x6010 or 0x6014).\n");
+			mpsse_error(2);
+		}
+	}
+
+	mpsse_ftdic_open = true;
+
+	if (ftdi_usb_reset(&mpsse_ftdic)) {
+		fprintf(stderr, "Failed to reset iCE FTDI USB device.\n");
+		mpsse_error(2);
+	}
+
+	if (ftdi_usb_purge_buffers(&mpsse_ftdic)) {
+		fprintf(stderr, "Failed to purge buffers on iCE FTDI USB device.\n");
+		mpsse_error(2);
+	}
+
+	if (ftdi_get_latency_timer(&mpsse_ftdic, &mpsse_ftdi_latency) < 0) {
+		fprintf(stderr, "Failed to get latency timer (%s).\n", ftdi_get_error_string(&mpsse_ftdic));
+		mpsse_error(2);
+	}
+
+	/* 1 is the fastest polling, it means 1 kHz polling */
+	if (ftdi_set_latency_timer(&mpsse_ftdic, 1) < 0) {
+		fprintf(stderr, "Failed to set latency timer (%s).\n", ftdi_get_error_string(&mpsse_ftdic));
+		mpsse_error(2);
+	}
+
+	mpsse_ftdic_latency_set = true;
+
+	/* Enter MPSSE (Multi-Protocol Synchronous Serial Engine) mode. Set all pins to output. */
+	if (ftdi_set_bitmode(&mpsse_ftdic, 0xff, BITMODE_MPSSE) < 0) {
+		fprintf(stderr, "Failed to set BITMODE_MPSSE on iCE FTDI USB device.\n");
+		mpsse_error(2);
+	}
+
+	// enable clock divide by 5
+	mpsse_send_byte(MC_TCK_D5);
+
+	if (slow_clock) {
+		// set 50 kHz clock
+		mpsse_send_byte(MC_SET_CLK_DIV);
+		mpsse_send_byte(119);
+		mpsse_send_byte(0x00);
+	} else {
+		// set 6 MHz clock
+		mpsse_send_byte(MC_SET_CLK_DIV);
+		mpsse_send_byte(0x00);
+		mpsse_send_byte(0x00);
+	}
+}
+```
