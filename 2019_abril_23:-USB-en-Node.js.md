@@ -742,3 +742,11 @@ void mpsse_init(int ifnum, const char *devstr, bool slow_clock)
 	}
 }
 ```
+
+Ya tengo implementadas las funciones:
+
+* ftdi_usb_reset);
+* ftdi_usb_purge_buffers);
+* ftdi_get_latency_timer);
+
+
