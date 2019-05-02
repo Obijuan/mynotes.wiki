@@ -600,4 +600,19 @@ Si se examinan los bytes se ve que son los mismos que hemos obtenido en el ejemp
 
 A partir del ftdimin-0 comienzo con el icenode, que será el que permite grabar el bitstream en la FPGA. Vamos a comenzar implementando las funciones necesarias para leer el identificador el chip de la flash 
 
+Desde el iceprog leemos el identificador de esta forma
+
+```
+obijuan@Dagobah:~/develop/icestorm/iceprog$ ./iceprog -t
+init..
+cdone: high
+reset..
+cdone: low
+flash ID: 0xEF 0x40 0x16 0x00
+cdone: high
+Bye.
+
+```
+
+El objetivo es implementar todas las funciones necesarias para lograr leer ese mismo indentificador desde node. Una vez conseguido, empezamos con la implementación de la grabación del bitstream
 
