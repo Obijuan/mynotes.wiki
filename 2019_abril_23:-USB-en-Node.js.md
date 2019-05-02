@@ -616,6 +616,46 @@ Bye.
 
 El objetivo es implementar todas las funciones necesarias para lograr leer ese mismo indentificador desde node. Una vez conseguido, empezamos con la implementación de la grabación del bitstream
 
+La secuencia para esa lectura es la siguiente, donde test_mode se pone a true cuando se le pasa el flag -t a iceprog:
+
+```c
+        // ---------------------------------------------------------
+	// Initialize USB connection to FT2232H
+	// ---------------------------------------------------------
+
+	fprintf(stderr, "init..\n");
+
+	mpsse_init(ifnum, devstr, slow_clock);
+
+	fprintf(stderr, "cdone: %s\n", get_cdone() ? "high" : "low");
+
+	flash_release_reset();
+	usleep(100000);
+
+	if (test_mode)
+	{
+		fprintf(stderr, "reset..\n");
+
+		flash_chip_deselect();
+		usleep(250000);
+
+		fprintf(stderr, "cdone: %s\n", get_cdone() ? "high" : "low");
+
+		flash_reset();
+		flash_power_up();
+
+		flash_read_id();
+
+		flash_power_down();
+
+		flash_release_reset();
+		usleep(250000);
+
+		fprintf(stderr, "cdone: %s\n", get_cdone() ? "high" : "low");
+	}
+```
+
+La primera función que hay que tener lista es mpsee_init():
 
 ```c
 void mpsse_init(int ifnum, const char *devstr, bool slow_clock)
