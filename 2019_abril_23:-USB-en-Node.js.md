@@ -751,4 +751,5 @@ Ya tengo implementadas las funciones:
 * ftdi_set_latency_timer()
 * ftdi_set_bitmode()
 * ftdi_write_data()
+* mpsse_send_byte()
 
