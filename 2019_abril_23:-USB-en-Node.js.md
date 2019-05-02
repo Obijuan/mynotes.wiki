@@ -753,3 +753,7 @@ Ya tengo implementadas las funciones:
 * ftdi_write_data()
 * mpsse_send_byte()
 * ftdi_read_data()
+* mpsse_recv_byte()
+* mpsse_readb_low()
+* get_cdone()
+
