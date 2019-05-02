@@ -594,3 +594,10 @@ Byte count: 256
 
 Si se examinan los bytes se ve que son los mismos que hemos obtenido en el ejemplo de icemin
 
+## 2019-Mayo-02
+
+### icenode
+
+A partir del ftdimin-0 comienzo con el icenode, que será el que permite grabar el bitstream en la FPGA. Vamos a comenzar implementando las funciones necesarias para leer el identificador el chip de la flash 
+
+
