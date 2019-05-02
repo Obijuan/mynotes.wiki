@@ -756,4 +756,18 @@ Ya tengo implementadas las funciones:
 * mpsse_recv_byte()
 * mpsse_readb_low()
 * get_cdone()
+* mpsse_xfer_spi_bits()
+* flash_chip_select()
+
+Todavía no tengo la funcionalidad para leeer la flash pero.... ya se enciende el led de CFG y por lo menos se ve actividad. En la consola se obtiene esto:
+
+```
+obijuan@Dagobah:~/develop/mynotes/wiki/2018-04-23-USB-node/icenode$ node test.jsinit..
+latency: 16
+Cdone: high
+reset..
+cdone: low
+Code: a5f0f7d1
+```
+
 
