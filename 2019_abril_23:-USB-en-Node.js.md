@@ -828,4 +828,29 @@ SR1: 0x00
  -  WEL: Not write enabled
  - ~RDY: Ready
 ```
+La que obtenemos mediante icenode es la misma. La función de lectura del status funciona:
 
+```
+obijuan@Dagobah:~/develop/mynotes/wiki/2018-04-23-USB-node/icenode$ node test.js 
+init..
+latency: 1
+FTDI ID Code: a5f0f7d1
+Cdone: low
+Filename: test.bin
+Length: 135100
+<Buffer ff 00 00 ff 7e aa 99 7e 51 00 01 05 92 00 20 62 03 67 72 01 10 82 00 00 11 00 01 01 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ... >
+reset..
+cdone: low
+read flash ID..
+flash ID:  0xef 0x40 0x16 0x0
+Length: 135100
+Status: 0
+SR1: 0x0
+ - SPRL: unlocked
+ -  SPM: Byte/Page Prog Mode
+ -  EPE: Erase/Prog success
+-  SPM: ~WP asserted
+ -  SWP: All sectors unprotected
+ -  WEL: Not write enabled
+ - ~RDY: Ready
+```
