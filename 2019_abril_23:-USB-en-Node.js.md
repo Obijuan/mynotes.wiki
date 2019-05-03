@@ -769,5 +769,21 @@ reset..
 cdone: low
 Code: a5f0f7d1
 ```
+## 2019-Mayo-03
 
+OK! Ya tengo una vesión que lee correctamente el flash ID!!! Esta es la salida de la consola:
+
+```
+obijuan@Dagobah:~/develop/mynotes/wiki/2018-04-23-USB-node/icenode$ node test.js 
+init..
+latency: 16
+FTDI ID Code: a5f0f7d1
+Cdone: high
+---> TEST MODE
+reset..
+cdone: low
+read flash ID..
+flash ID:  0xef 0x40 0x16 0x0
+cdone: low
+```
 
