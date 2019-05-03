@@ -857,3 +857,5 @@ SR1: 0x0
 
 ¡Acabo de grabar el primer bitstream desde node!!!! uuuuuueeeeeeeeeee  :-)
 
+Ahora toca implementar la verificación, para comprobar que todo ha ido bien
+
