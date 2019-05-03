@@ -854,3 +854,6 @@ SR1: 0x0
  -  WEL: Not write enabled
  - ~RDY: Ready
 ```
+
+¡Acabo de grabar el primer bitstream desde node!!!! uuuuuueeeeeeeeeee  :-)
+
