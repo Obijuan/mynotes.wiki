@@ -860,3 +860,10 @@ SR1: 0x0
 Ahora toca implementar la verificación, para comprobar que todo ha ido bien
 
 LISTO!!!!!!! la verificación funciona!!!!!!!!!!!!!!  :-)
+
+## Icelectron
+
+Voy a empezar a combinar icenode con electron para tener interfaces web que permitan acceder a la FPGA para la descarga de bitstreams
+
+Empezamos por el hola-mundo en electron....
+
