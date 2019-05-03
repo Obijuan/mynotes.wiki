@@ -787,3 +787,25 @@ flash ID:  0xef 0x40 0x16 0x0
 cdone: low
 ```
 
+El siguiente paso es grabar un bitstream. Esto es lo que se obtiene cuando se hace con iceprog (la versión que tengo modificada para sacar más info):
+
+```
+obijuan@Dagobah:~/develop/icestorm/iceprog$ ./iceprog  test.bin
+init..
+Latency: 1
+Slow clock: 0
+cdone: high
+reset..
+cdone: low
+flash ID: 0xEF 0x40 0x16 0x00
+file size: 135100
+erase 64kB sector at 0x000000..
+erase 64kB sector at 0x010000..
+erase 64kB sector at 0x020000..
+programming..
+reading..
+VERIFY OK
+cdone: high
+Bye.
+obijuan@Dagobah:~/develop/icestorm/iceprog$
+```
