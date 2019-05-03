@@ -809,3 +809,23 @@ cdone: high
 Bye.
 obijuan@Dagobah:~/develop/icestorm/iceprog$
 ```
+
+Para hacer pruebas de grabación lo primero es pasar al modo verboso y guardar la información en un log:
+
+```
+obijuan@Dagobah:~/develop/icestorm/iceprog$ ./iceprog  -v test.bin 2> log.txt
+```
+Una de las primeras cosas que se hace es leer el registro de status de la flash. La información que muestra iceprog es:
+
+```
+status before enable:
+SR1: 0x00
+ - SPRL: unlocked
+ -  SPM: Byte/Page Prog Mode
+ -  EPE: Erase/Prog success
+-  SPM: ~WP asserted
+ -  SWP: All sectors unprotected
+ -  WEL: Not write enabled
+ - ~RDY: Ready
+```
+
