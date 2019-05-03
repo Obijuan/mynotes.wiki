@@ -859,3 +859,4 @@ SR1: 0x0
 
 Ahora toca implementar la verificación, para comprobar que todo ha ido bien
 
+LISTO!!!!!!! la verificación funciona!!!!!!!!!!!!!!  :-)
