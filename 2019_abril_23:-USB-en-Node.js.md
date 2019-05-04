@@ -890,3 +890,6 @@ He seguido estos pasos:
 
 Y con eso me ha funcionado!!! :-)
 
+He reutilizado el código del usb del test1 y ya me imprime en la consola de la app de electron cuándo se ha conectado y desconectado un USB!!!! Mola!!!! Ahora vamos a hacerlo pero con la interfaz web!
+
+
