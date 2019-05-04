@@ -896,5 +896,7 @@ Listo! Como mola!
 
 ![](https://github.com/Obijuan/mynotes/raw/master/wiki/2018-04-23-USB-node/icelectron-01.gif)
 
+Ya tengo una nueva versión, que sólo detecta las placas de FPGA con el chip FTDI. El resto de dispositivos USB conectados se ignora. Se han utilizado elementos de bootstrap para mostrar la información del fabricante y la descripción de la placa
 
+TODO: Al conectar la placa que aparezca un icono con su imagen
 
