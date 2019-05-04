@@ -875,3 +875,18 @@ Voy a echar un vistazo aquí:
 
 https://www.w3schools.com/bootstrap4/bootstrap_get_started.asp
 
+Voy a empezar por mezclar esto con el bajo nivel. Empezamos por la detección de dispositivos conectados por el USB
+
+Al importar el módulo del USB me sale un error diciendo que los binarios de electron están compilados para una versió anterior de node. La solución la he encontrao aquí:
+
+https://stackoverflow.com/questions/46384591/node-was-compiled-against-a-different-node-js-version-using-node-module-versio
+
+He seguido estos pasos:
+* Añadir require('usb') en el main.js de electron. Parece que esto es para que detecte las dependencias y lo compile todo ok (aunque en el main.js no se usa el usb)
+* npm i -D electron-rebuild  (Esto instala el paquete electron-rebuild)
+* Borrar el directorio node-modules y el package-lock.json
+* npm i para instalarlo todo
+* ./node_modules/.bin/electron-rebuild 
+
+Y con eso me ha funcionado!!! :-)
+
