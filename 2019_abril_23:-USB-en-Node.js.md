@@ -867,3 +867,11 @@ Voy a empezar a combinar icenode con electron para tener interfaces web que perm
 
 Empezamos por el hola-mundo en electron....
 
+## 2019-Mayo-04
+
+Ya tengo la mini electron app funcionando. Es el momento de aprender Bootstrap
+
+Voy a echar un vistazo aquí:
+
+https://www.w3schools.com/bootstrap4/bootstrap_get_started.asp
+
