@@ -900,7 +900,9 @@ Ya tengo una nueva versión, que sólo detecta las placas de FPGA con el chip FT
 
 ![](https://github.com/Obijuan/mynotes/raw/master/wiki/2018-04-23-USB-node/icelectron-02.gif)
 
-TODO: Al conectar la placa que aparezca un icono con su imagen
+Nueva versión. Ahora se muestran dos imágenes, una al conectar la placa y otra al desconectarla
+
+![](https://github.com/Obijuan/mynotes/raw/master/wiki/2018-04-23-USB-node/icelectron-03.gif)
 
 ## Creditos
 
