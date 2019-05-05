@@ -900,3 +900,6 @@ Ya tengo una nueva versión, que sólo detecta las placas de FPGA con el chip FT
 
 TODO: Al conectar la placa que aparezca un icono con su imagen
 
+## Creditos
+
+* By Nobbler 76 - Own work, Public Domain, https://commons.wikimedia.org/w/index.php?curid=3926756
