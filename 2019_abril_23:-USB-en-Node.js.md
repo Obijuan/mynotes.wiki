@@ -904,6 +904,8 @@ Nueva versión. Ahora se muestran dos imágenes, una al conectar la placa y otra
 
 ![](https://github.com/Obijuan/mynotes/raw/master/wiki/2018-04-23-USB-node/icelectron-03.gif)
 
+El siguiente paso es añadir la parte del ftdi para grabar el primer bitstream desde electron. La idea es que cuando esté conectada la placa (A2), mediante un botón se descargue el bitstream del circuito hola mundo
+
 ## Creditos
 
-* By Nobbler 76 - Own work, Public Domain, https://commons.wikimedia.org/w/index.php?curid=3926756
+* Tick, By Nobbler 76 - Own work, Public Domain, https://commons.wikimedia.org/w/index.php?curid=3926756
