@@ -972,6 +972,49 @@ Test1!!
 v12.0.0
 ```
 
+Ya tengo icenode con su package.json. Si partimos del proyecto icenode sin las carpetas build y node_modules, para probarlo hay que hacer lo siguiente:
+
+```
+obijuan@Dagobah:~/develop/mynotes/wiki/2018-04-23-USB-node/icenode$ npm install
+(...)
+obijuan@Dagobah:~/develop/mynotes/wiki/2018-04-23-USB-node/icenode$ npm start
+(...)
+```
+
+Se compila automáticamente todo y se ejecuta el test.js. Funciona todo bien.
+
+Sin embargo, si ahora lo compila para electron, sale un error
+
+```
+$(npm bin)/electron-rebuild --version 5.0.0 --module-dir .
+```
+Es un error de estos super-mortal y largo....
+
+Joder!! Era un error en Sleep!!!!!!!!!
+
+He editado el fichero module_init.cc:
+
+```
+gedit /home/obijuan/develop/mynotes/wiki/2018-04-23-USB-node/icenode/node_modules/sleep/module_init.cc 
+```
+
+Y he comentado la cuarta línea para eliminar v8::Handle;
+
+```
+//using v8::Handle;
+```
+
+Y ahora ejecuto:
+
+```
+$(npm bin)/electron-rebuild --version 5.0.0 --module-dir .
+✔ Rebuild Complete
+```
+¡Y se ha generado el nuevo icenode.node!. Lo he copiado en el directorio de icelectron y se ha cargado la biblioteca correctamente con el require!!!!!! :-)  ¡Increible!!
+
+
+
+
 Todo:
 
 * Incluir la biblioteca ftdi.node. Hacer require desde electron y hacer que funcione bien
