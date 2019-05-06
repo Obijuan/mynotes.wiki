@@ -1041,9 +1041,14 @@ NO es por el sleep. Es por el libftdi.create_context()....
 
 Mierda... lo he medito en la función principal... para que se ejecute nada más cargar la ventana principal... y al cabo de unos segundos se rompe...
 
+
+
+SIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIII
+
+JODER SIIII!!!! Ya está funcionando!!! El contexto lo he situado al comienzo de index.js y ya va bien!!! Debe ser que al tenerlo dentro de una función el recolector de basura se lo cepillaba, o algo así...
+
 Todo:
 
-* Lllamar a una función (program_board) para descargar el bitstream en la placa al apretar el botón
 * Implementar una funcion de callback que se llame cuando hay un update en la descarga. Imprimir en consola
 * Añadir la barra de progreso
 * Primero que funcione con la A2. Luego implementarlo para la A1. Hay que distinguir las placas con su cadena y generar diferentes bitstream
