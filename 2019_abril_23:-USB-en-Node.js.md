@@ -934,6 +934,12 @@ Para la versión de mi node, tengo que NODE_MODULE_VERSION=64
 
 Hay que recompilar... Pero tengo que ver cómo hacer para que se recompile icenode, porque no está paquetizado
 
+La raiz del problema es que electron y node usan módulos nativos diferentes. He encontrado información en este enlace:
+
+https://electronjs.org/docs/tutorial/using-native-node-modules
+
+(Tengo que procesarlo...)
+
 Todo:
 
 * Incluir la biblioteca ftdi.node. Hacer require desde electron y hacer que funcione bien
