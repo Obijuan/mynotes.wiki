@@ -1017,7 +1017,6 @@ $(npm bin)/electron-rebuild --version 5.0.0 --module-dir .
 
 Todo:
 
-* Incluir la biblioteca ftdi.node. Hacer require desde electron y hacer que funcione bien
 * Lllamar a una función (program_board) para descargar el bitstream en la placa al apretar el botón
 * Implementar una funcion de callback que se llame cuando hay un update en la descarga. Imprimir en consola
 * Añadir la barra de progreso
