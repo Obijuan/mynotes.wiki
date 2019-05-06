@@ -1017,8 +1017,15 @@ He invocado a la función para leer el contexto en la libftdi... y ha ido bien.
 //const libftdi = require('./icenode')
 Si no lo comento peta.  El requiere no se puede hacer dos veces (ya se hace en index.js). Tiene sentido
 
+Ahora intalamos el sleep para comprobar si funcioa:
 
+```
+npm install --save sleep
+```
 
+Pero como era de esperar, al hacer el require me da el error del NODE_MODULE. Hay que hacer un electron-rebuild:
+
+ 
 
 
 Todo:
