@@ -919,7 +919,20 @@ NODE_MODULE_VERSION 70. Please try re-compiling or re-installing
 the module (for instance, using `npm rebuild` or `npm install`)
 ```
 
+La versión de node que tengo es la última estable: 10.15.3. Se comprueba en la consola:
 
+```
+$ node --version
+v10.15.3
+```
+
+En esta página se puede ver la versión de la ABI (Application binary interface) que le corresponde a cada node. Solo son compatibles los ejecutables que tienen este mismo número:
+
+https://nodejs.org/es/download/releases/
+
+Para la versión de mi node, tengo que NODE_MODULE_VERSION=64
+
+Hay que recompilar... Pero tengo que ver cómo hacer para que se recompile icenode, porque no está paquetizado
 
 Todo:
 
