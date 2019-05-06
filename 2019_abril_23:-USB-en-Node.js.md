@@ -951,6 +951,15 @@ Ejecuto el comando:
 ```
 npm install --save-dev electron-rebuild
 ```
+Para compilarlo ejecuto este comando:
+
+```
+$(npm bin)/electron-rebuild --version 5.0.0 --module-dir .
+```
+
+Sin embargo sale un error porque me pide el package.json... Tengo que aprender a crear el package.json para los módulos. Ahora lo estaba compilando a pelo con node-gyp
+
+
 
 Todo:
 
