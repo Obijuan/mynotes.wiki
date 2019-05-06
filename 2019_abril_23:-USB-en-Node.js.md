@@ -906,6 +906,17 @@ Nueva versión. Ahora se muestran dos imágenes, una al conectar la placa y otra
 
 El siguiente paso es añadir la parte del ftdi para grabar el primer bitstream desde electron. La idea es que cuando esté conectada la placa (A2), mediante un botón se descargue el bitstream del circuito hola mundo
 
+## 2019-Mayo-06
+
+Todo:
+* Añadir un botón e imprimir algo en la consola al apretarlo
+* Incluir la biblioteca ftdi.node. Hacer require desde electron y hacer que funcione bien
+* Lllamar a una función (program_board) para descargar el bitstream en la placa al apretar el botón
+* Implementar una funcion de callback que se llame cuando hay un update en la descarga. Imprimir en consola
+* Añadir la barra de progreso
+* Primero que funcione con la A2. Luego implementarlo para la A1. Hay que distinguir las placas con su cadena y generar diferentes bitstream
+* Refactorizar la GUI para que quede más minimalista
+
 ## Creditos
 
 * Tick, By Nobbler 76 - Own work, Public Domain, https://commons.wikimedia.org/w/index.php?curid=3926756
