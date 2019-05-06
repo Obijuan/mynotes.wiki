@@ -942,6 +942,16 @@ https://electronjs.org/docs/tutorial/using-native-node-modules
 
 Es complicado...
 
+Parece que hay que recompilar el módulo con electron-rebuild. Lo voy a intentar primero con icenode. Sigo las instrucciones que indican aquí:
+
+https://github.com/electron/electron-rebuild
+
+Ejecuto el comando:
+
+```
+npm install --save-dev electron-rebuild
+```
+
 Todo:
 
 * Incluir la biblioteca ftdi.node. Hacer require desde electron y hacer que funcione bien
