@@ -908,8 +908,21 @@ El siguiente paso es añadir la parte del ftdi para grabar el primer bitstream d
 
 ## 2019-Mayo-06
 
+* Añadido un botón que imprime un mensaje en la consola algo en la consola al apretarlo
+Al incluir el require('./icenode'), con el ficero icenode.node copiado en app, al mismo nivel que index.js, se obtiene el error que pasaba con el módulo del usb:
+
+```
+Uncaught Error: The module '/home/obijuan/develop/mynotes/wiki/2018-04-23-USB-node/icelectron/app/icenode.node'
+was compiled against a different Node.js version using
+NODE_MODULE_VERSION 64. This version of Node.js requires
+NODE_MODULE_VERSION 70. Please try re-compiling or re-installing
+the module (for instance, using `npm rebuild` or `npm install`)
+```
+
+
+
 Todo:
-* Añadir un botón e imprimir algo en la consola al apretarlo
+
 * Incluir la biblioteca ftdi.node. Hacer require desde electron y hacer que funcione bien
 * Lllamar a una función (program_board) para descargar el bitstream en la placa al apretar el botón
 * Implementar una funcion de callback que se llame cuando hay un update en la descarga. Imprimir en consola
