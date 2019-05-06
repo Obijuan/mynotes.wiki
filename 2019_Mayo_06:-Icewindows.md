@@ -74,3 +74,8 @@ x86_64-w64-mingw32-gcc -o listdevs.exe listdevs.c -I . -L /home/obijuan/.windows
 
 (he copiado previamente el libusb.h al directorio de las fuentes)
 
+Y el testlibusb se compila igual:
+
+$ x86_64-w64-mingw32-gcc -o testlibusb.exe testlibusb.c -I . -L /home/obijuan/.windows_x86_64/lib/ -static -lusb-1.0
+
+¡Ya tengo ejecutables de la libusb para hacer una primera prueba!!!!!!!
