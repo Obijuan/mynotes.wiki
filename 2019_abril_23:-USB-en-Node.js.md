@@ -1047,10 +1047,10 @@ SIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIII
 
 JODER SIIII!!!! Ya está funcionando!!! El contexto lo he situado al comienzo de index.js y ya va bien!!! Debe ser que al tenerlo dentro de una función el recolector de basura se lo cepillaba, o algo así...
 
+Tengo ya una versión con una primera barra de progreso, y dos botones de test, para cargar 2 bitstreams diferentes. Esto es una pasada :-)
+
 Todo:
 
-* Implementar una funcion de callback que se llame cuando hay un update en la descarga. Imprimir en consola
-* Añadir la barra de progreso
 * Primero que funcione con la A2. Luego implementarlo para la A1. Hay que distinguir las placas con su cadena y generar diferentes bitstream
 * Refactorizar la GUI para que quede más minimalista
 
