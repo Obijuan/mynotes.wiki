@@ -24,6 +24,7 @@ El Roadmap es el siguiente:
 * libusb 1.0: https://libusb.info/
 * libusb: Github: https://github.com/libusb/libusb
 * Este ejemplo tiene buena pinta: https://github.com/libusb/libusb/blob/master/examples/testlibusb.c
+* Crosscompilación de la libusb: https://github.com/FPGAwars/libusb-cross-builder/wiki
 
 
  
