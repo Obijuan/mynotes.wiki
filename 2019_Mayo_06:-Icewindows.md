@@ -21,4 +21,7 @@ El Roadmap es el siguiente:
 
 ### Recopilación de información
 
+* libusb 1.0: https://libusb.info/
+* libusb: Github: https://github.com/libusb/libusb
+
  
