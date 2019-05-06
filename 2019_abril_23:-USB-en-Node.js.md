@@ -1025,8 +1025,18 @@ npm install --save sleep
 
 Pero como era de esperar, al hacer el require me da el error del NODE_MODULE. Hay que hacer un electron-rebuild:
 
+```
+obijuan@Dagobah:~/develop/mynotes/wiki/2018-04-23-USB-node/icelectron$ ./node_modules/.bin/electron-rebuild
+```
  
+Y me sale el error de antes, del v8:Handle... Comento la linea que está en ./node_modules/sleep/module_init.cc.... y ¡Ahora ya sí compila!
 
+```
+obijuan@Dagobah:~/develop/mynotes/wiki/2018-04-23-USB-node/icelectron$ ./node_modules/.bin/electron-rebuild
+✔ Rebuild Complete
+```
+
+Ahora ya se ejcuta el sleep... pero mierda! se me cuelga después del sleep.... joder....
 
 Todo:
 
