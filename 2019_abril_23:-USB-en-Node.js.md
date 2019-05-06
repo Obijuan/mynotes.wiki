@@ -959,6 +959,13 @@ $(npm bin)/electron-rebuild --version 5.0.0 --module-dir .
 
 Sin embargo sale un error porque me pide el package.json... Tengo que aprender a crear el package.json para los módulos. Ahora lo estaba compilando a pelo con node-gyp
 
+Desde node se puede saber la versión con el siguiente comando:
+
+```
+console.log(process.version)
+```
+
+Lo voy a probar desde icelectron, a ver qué sale
 
 
 Todo:
