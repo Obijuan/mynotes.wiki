@@ -66,3 +66,11 @@ La cross-compilación es windows es fácil. Basta con ejecutar este script:
 
 obijuan@Dagobah:~/develop/FPGAwars/libusb-cross-builder$ bash build-windows_x86_64.sh
 
+El ejemplo listdevs.exe lo he compilado entrado en el directorio de examples y ejecutado este comando:
+
+```
+x86_64-w64-mingw32-gcc -o listdevs.exe listdevs.c -I . -L /home/obijuan/.windows_x86_64/lib/ -static -lusb-1.0
+```
+
+(he copiado previamente el libusb.h al directorio de las fuentes)
+
