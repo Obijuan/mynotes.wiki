@@ -26,5 +26,43 @@ El Roadmap es el siguiente:
 * Este ejemplo tiene buena pinta: https://github.com/libusb/libusb/blob/master/examples/testlibusb.c
 * Crosscompilación de la libusb: https://github.com/FPGAwars/libusb-cross-builder/wiki
 
+### Compilación en Linux
 
- 
+Siguiendo lo que se usa en el scritp: https://github.com/FPGAwars/libusb-cross-builder/blob/master/build-linux_i686.sh  he compilado para linux la libusb. Luego he compilado (make) los ejemplos del directorio examples
+
+```
+obijuan@Dagobah:~/develop/FPGAwars/libusb-cross-builder/libusb/examples$ ./listdevs 
+8087:8001 (bus 1, device 2) path: 1
+1d6b:0002 (bus 1, device 1)
+1d6b:0003 (bus 3, device 1)
+1e4e:0110 (bus 2, device 5) path: 8
+8087:07dc (bus 2, device 3) path: 5
+0c45:6341 (bus 2, device 4) path: 2.4
+046d:c52f (bus 2, device 8) path: 2.1
+05e3:0610 (bus 2, device 2) path: 2
+0403:6010 (bus 2, device 11) path: 1
+1d6b:0002 (bus 2, device 1)
+```
+Esta utilidad me gusta más, porque abre el propio dispositivo. ¡Es la que hay que probar en Windows!
+
+```
+obijuan@Dagobah:~/develop/FPGAwars/libusb-cross-builder/libusb/examples$ ./testlibusb
+Dev (bus 1, device 2): 8087 - 8001
+Dev (bus 1, device 1): 1D6B - 0002
+Dev (bus 3, device 1): 1D6B - 0003
+Dev (bus 2, device 5): 1E4E - 0110
+Dev (bus 2, device 3): 8087 - 07DC
+Dev (bus 2, device 4): 0C45 - 6341
+Dev (bus 2, device 8): 046D - C52F
+Dev (bus 2, device 2): 05E3 - 0610
+Dev (bus 2, device 11): Mareldem - Alhambra II v1.0 - P01-004
+Dev (bus 2, device 1): 1D6B - 0002
+```
+ Si se ejecuta con -v sale muchísima más información
+
+### Cross-compilación para windows
+
+La cross-compilación es windows es fácil. Basta con ejecutar este script:
+
+obijuan@Dagobah:~/develop/FPGAwars/libusb-cross-builder$ bash build-windows_x86_64.sh
+
