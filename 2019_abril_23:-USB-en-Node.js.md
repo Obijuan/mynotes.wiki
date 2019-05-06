@@ -1036,7 +1036,8 @@ obijuan@Dagobah:~/develop/mynotes/wiki/2018-04-23-USB-node/icelectron$ ./node_mo
 ✔ Rebuild Complete
 ```
 
-Ahora ya se ejcuta el sleep... pero mierda! se me cuelga después del sleep.... joder....
+Ahora ya se ejcuta el sleep... pero mierda! se me cuelga después del sleep.... joder.... 
+NO es por el sleep. Es por el libftdi.create_context()....
 
 Todo:
 
