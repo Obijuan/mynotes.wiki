@@ -1012,6 +1012,12 @@ $(npm bin)/electron-rebuild --version 5.0.0 --module-dir .
 ```
 ¡Y se ha generado el nuevo icenode.node!. Lo he copiado en el directorio de icelectron y se ha cargado la biblioteca correctamente con el require!!!!!! :-)  ¡Increible!!
 
+He invocado a la función para leer el contexto en la libftdi... y ha ido bien.
+¡¡¡IMPORTANTE!! He tenido que comentar esta línea en el main.js:
+//const libftdi = require('./icenode')
+Si no lo comento peta.  El requiere no se puede hacer dos veces (ya se hace en index.js). Tiene sentido
+
+
 
 
 
