@@ -940,6 +940,8 @@ https://electronjs.org/docs/tutorial/using-native-node-modules
 
 (Tengo que procesarlo...)
 
+Es complicado...
+
 Todo:
 
 * Incluir la biblioteca ftdi.node. Hacer require desde electron y hacer que funcione bien
