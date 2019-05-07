@@ -237,6 +237,8 @@ C:\Users\obijuan\test1>lsusb.exe
 0424:5744 (bus 1, device 2) path: 22
 ```
 
+Los ejecutables los he subido al github, para hacer pruebas: https://github.com/Obijuan/mynotes/tree/master/wiki/2019-05-06-icewindows/downloads/win-libusb-1.0.20
+
 
 ### Roadmap:
 * Generar lsub y libusb de la biblioteca antigua (para compilar la libftdi)
