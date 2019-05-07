@@ -197,6 +197,38 @@ https://github.com/libusb/libusb/releases/tag/v1.0.20
 
 La voy a compilar manualmente para generar las bibliotecas y el ejecutable que no funciona bien. Esto será necesario para compilar la libftdi antigua (y comparar con la nueva)
 
+Descomprimo el fichero de la release en el direcotrio ~/develop/mynotes/wiki/2019-05-06-icewindows/research/
+
+Desde el directorio obijuan@Dagobah:~/develop/mynotes/wiki/2019-05-06-icewindows/research/libusb-1.0.20$ ejecuto los siguientes comandos para compilar la libusb:
+
+```
+./configure --build=x86-unknown-linux-gnu --host=x86_64-w64-mingw32 --target=x86_64-w64-mingw32 --prefix=$HOME/libusb-1.0.20
+
+make
+
+make install
+
+cd examples
+
+x86_64-w64-mingw32-gcc -o listdevs.exe listdevs.c -I $HOME/libusb-1.0.20/include/libusb-1.0 -L $HOME/libusb-1.0.20/lib -static -lusb-1.0
+
+cp listdevs.exe /home/obijuan/libusb-1.0.20/lsusb.exe
+```
+El ejemplo listdevs.exe se ha renombrado a lsusb.exe
+
+Comprueba cómo en el directorio ~/libusb-1.0.20 están las bibliotecas y el ejemplo 
+
+```
+obijuan@Dagobah:~/libusb-1.0.20$ ls
+bin  include  lib  lsusb.exe
+```
+
+Con un pen-drive me lo llevo al ordenador windows, donde tengo conectada la icezum Alhambra en el USB que NO funciona y lo probamos:
+
+```
+```
+
+
 ### Roadmap:
 * Generar lsub y libusb de la biblioteca antigua (para compilar la libftdi)
 * Generar testlibusb.exe y libusb.dll de la última version de la libusb
