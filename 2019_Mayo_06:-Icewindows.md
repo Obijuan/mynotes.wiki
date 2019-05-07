@@ -292,8 +292,16 @@ Dev (bus 1, device 1): 0424 - 5744
 
 ¡SIN DUPLICADOS!
 
+(Esperando las pruebas de Eladio)
+
+### libftdi-0.20
+
+Ahora viene la parte más crítica. Primero vamos a ver si podemos compilar la versión antigua de la libftdi contra la versión antigua de libusb
+
+TODO
+
 ### Roadmap:
-* Generar testlibusb.exe y libusb.dll de la última version de la libusb
+
 * Repetir pero con una versión releseada de la libusb (no de la última de github)--> Para ganar estabilidad
 * Compilar la libftdi 0.20 (la que se usa con iceprog)--> find-all
 * Re-compilar con la nueva libreria libusb
