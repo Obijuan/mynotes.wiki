@@ -156,5 +156,26 @@ Luego lo analizamos. Pero es normal: el driver no está instalado. Al abrir zadi
 
 Lo cambiamos por el libusk y reinstalamos. Volvemos a probar con apio y sale el mismo error!!. Esto es muy importante, porque consigo reproducir el error. Voy a intentar encontrar las diferencias
 
+Llevo media hora haciendo pruebas,buscando patrones.... ¡Y he encontrado uno!!!!!!!!. En la máquina windows que tengo hay en total 7 USB. De todos ellos sólo en 1 me ha fallado, en el resto se ha instalado sin problemas. La diferencia que he encontrado es la siguiente. Si mostramos los dispositivos usb sale esto:
 
+```
+C:\Users\obijuan>apio system --lsusb
+8086:a2af (bus 1, device 1)
+1c4f:0002 (bus 1, device 5) path: 3.4
+0403:6010 (bus 1, device 41) path: 3.2
+0403:6010 (bus 1, device 41) path: 3.2
+0424:2744 (bus 1, device 3) path: 3
+0930:6545 (bus 1, device 42) path: 9
+192f:0916 (bus 1, device 4) path: 4
+0424:5744 (bus 1, device 2) path: 22
+```
+
+Observamos que SALEN 2 dispositivos 0403:6010 IGUALES!! bus 1, devide 41, path:3.2. Por eso, al probar el ftdi lo que ocurre es que nos dice que hay 2 dispositivos, cuando en realidad hay 1!!:
+
+```
+C:\Users\obijuan>apio system --lsftdi
+Number of FTDI devices found: 2ftdi_usb_get_strings failed: -4 (libusb_open() failed)
+```
+
+En el resto de USB sólo aparece 1 dispositivo, y funciona. En este que aparecen 2, no funciona. Esta duplicación de dispositivos parece que es debido a un **bug en la libusb**
 
