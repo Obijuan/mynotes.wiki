@@ -302,7 +302,16 @@ Vamos a probar con la versión 1.0.22, que es estable, a ver si hay suerte y fun
 
 https://github.com/libusb/libusb/releases/tag/v1.0.22
 
+```
+./configure --build=x86-unknown-linux-gnu --host=x86_64-w64-mingw32 --target=x86_64-w64-mingw32 --prefix=$HOME/libusb-1.0.22
+make
+make install
+$ x86_64-w64-mingw32-gcc -o lsusb-2.exe listdevs.c -I $HOME/libusb-1.0.22/include/libusb-1.0 -L $HOME/libusb-1.0.22/lib -static -lusb-1.0
+cp lsusb-2.exe /home/obijuan/libusb-1.0.22
+cp lsusb-3.exe /home/obijuan/libusb-1.0.22
+```
 
+OK. Con esta función TAMBIÉN FUNCIONA. En principio no la usaremos, pero es por si necesitásemos una release estable de libftdi
 
 ### libftdi-0.20
 
@@ -323,6 +332,9 @@ El paquete a compilar es este: https://www.intra2net.com/en/developer/libftdi/do
 Lo descargo y lo descomprimo en /2019-05-06-icewindows/research/libftdi1-1.2
 
 Lo estoy cross-compilando con el script
+
+
+Joder.... no se compila. Hablando con Jesus hemos visto que es debido a la versión del gcc. 
 
 TODO
 
