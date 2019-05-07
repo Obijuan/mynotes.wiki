@@ -120,6 +120,8 @@ Se instala el driver libusk (v3.0.7.0). Esta versión del driver, en principio, 
 
 La web de la libusk es esta: http://libusbk.sourceforge.net/UsbK3/index.html
 
+Aquí se encuentra esta última versión (del 2014): https://sourceforge.net/projects/libusbk/files/
+
 
 
 
