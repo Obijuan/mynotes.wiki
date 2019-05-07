@@ -102,4 +102,13 @@ Voy a hacer pruebas con apio. La versión instalada es la última: 0.4
 C:\Users\obijuan>apio --version
 apio, version 0.4.0
 ```
+Conecto la alhambra al usb inferior del monitor (tengo 2). El monitor hace de hub, y provee dos salidas usb. Toma la que está en la parte inferior izquierda
+
+Instalado el driver con apio:
+
+```
+C:\Users\obijuan>apio drivers --ftdi-enable
+```
+
+Se lanza el zadig:
 
