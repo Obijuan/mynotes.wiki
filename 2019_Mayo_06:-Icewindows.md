@@ -296,6 +296,14 @@ Eladio lo ha probado... y la confirmación es positiva. ¡No le salen duplicados
 
 ![](https://github.com/Obijuan/mynotes/raw/master/wiki/2019-05-06-icewindows/icewin-07.jpg)
 
+### libusb-1.0.22
+
+Vamos a probar con la versión 1.0.22, que es estable, a ver si hay suerte y funciona
+
+https://github.com/libusb/libusb/releases/tag/v1.0.22
+
+
+
 ### libftdi-0.20
 
 Ahora viene la parte más crítica. Primero vamos a ver si podemos compilar la versión antigua de la libftdi contra la versión antigua de libusb
