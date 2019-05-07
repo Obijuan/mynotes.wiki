@@ -257,7 +257,10 @@ autoconf.sh
 make
 make install
 cd examples
-x86_64-w64-mingw32-gcc -o listdevs.exe listdevs.c -I $HOME/libusb-dev/include/libusb-1.0 -L $HOME/libusb-dev/lib -static -lusb-1.0
+x86_64-w64-mingw32-gcc -o lsusb-2.exe listdevs.c -I $HOME/libusb-dev/include/libusb-1.0 -L $HOME/libusb-dev/lib -static -lusb-1.0
+x86_64-w64-mingw32-gcc -o lsusb-3.exe testlibusb.c -I $HOME/libusb-dev/include/libusb-1.0 -L $HOME/libusb-dev/lib -static -lusb-1.0
+cp lsusb-2.exe /home/obijuan/libusb-dev
+cp lsusb-3.exe /home/obijuan/libusb-dev
 ```
 Hay que tener cuidado, porque la biblioteca tiene el mismo nombre (-lusb-1.0), pero es la nueva.
 
