@@ -241,7 +241,6 @@ Los ejecutables los he subido al github, para hacer pruebas: https://github.com/
 
 
 ### Roadmap:
-* Generar lsub y libusb de la biblioteca antigua (para compilar la libftdi)
 * Generar testlibusb.exe y libusb.dll de la última version de la libusb
 * Repetir pero con una versión releseada de la libusb (no de la última de github)--> Para ganar estabilidad
 * Compilar la libftdi 0.20 (la que se usa con iceprog)--> find-all
