@@ -304,6 +304,9 @@ https://www.intra2net.com/en/developer/libftdi/download/libftdi-0.20.tar.gz
 
 Vamos a compilarla:
 
+OK... no consigo compilarlar... pero estoy viendo que la que usábamos nosotros era la 1.2, que es la que está en el script de tool-systems, que es lo que usa apio, por lo tanto es la que hay que generar. Voy a analizar ese script
+
+### libftdi-1.2
 
 
 TODO
