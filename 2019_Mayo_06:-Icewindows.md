@@ -239,6 +239,9 @@ C:\Users\obijuan\test1>lsusb.exe
 
 Los ejecutables los he subido al github, para hacer pruebas: https://github.com/Obijuan/mynotes/tree/master/wiki/2019-05-06-icewindows/downloads/win-libusb-1.0.20
 
+### libusb-dev-windows
+
+Ahora hago lo mismo pero con la última versión de la libusb. Como referencia, es la versión cuyo último commit fue el 10-Abril-2019. Lo clono en la carpeta libusb-dev (para indicar que es la más nueva) 
 
 ### Roadmap:
 * Generar testlibusb.exe y libusb.dll de la última version de la libusb
