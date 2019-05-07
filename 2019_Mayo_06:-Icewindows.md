@@ -239,6 +239,12 @@ C:\Users\obijuan\test1>lsusb.exe
 
 Los ejecutables los he subido al github, para hacer pruebas: https://github.com/Obijuan/mynotes/tree/master/wiki/2019-05-06-icewindows/downloads/win-libusb-1.0.20
 
+Le he mandado ese programa Eladio, para que lo pruebe en un USB que NO le iba. Este es el resultado:
+
+![](https://github.com/Obijuan/mynotes/raw/master/wiki/2019-05-06-icewindows/icewin-06.png)
+
+¡Hay dos dispositivos duplicados también!!!!!  ¡¡¡Y además NO están en orden!!!!! Cada vez veo más claro que ESE es el problema
+
 ### libusb-dev-windows
 
 Ahora hago lo mismo pero con la última versión de la libusb. Como referencia, es la versión cuyo último commit fue el 10-Abril-2019. Lo clono en la carpeta libusb-dev (para indicar que es la más nueva) 
