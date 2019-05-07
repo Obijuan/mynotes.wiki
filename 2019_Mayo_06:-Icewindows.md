@@ -112,3 +112,14 @@ C:\Users\obijuan>apio drivers --ftdi-enable
 
 Se lanza el zadig:
 
+![](https://github.com/Obijuan/mynotes/raw/master/wiki/2019-05-06-icewindows/icewin-03.png)
+
+La **versión de zadig** usada es: 2.2.689
+
+Se instala el driver libusk (v3.0.7.0). Esta versión del driver, en principio, es la última
+
+La web de la libusk es esta: http://libusbk.sourceforge.net/UsbK3/index.html
+
+
+
+
