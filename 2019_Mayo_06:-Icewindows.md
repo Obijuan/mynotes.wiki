@@ -140,4 +140,6 @@ Number of FTDI devices found: 0
 
 Funciona perfecto. Una cosa que ya había comprobado, es que si se consigue leer la descripción, entonces la carga funcionará sin problemas. Esto es importante, porque para los "hola mundo" de prueba sólo hace falta usar lo mínimo, para detectar si funciona o no
 
+Ahora **cambiamos al USB** del monitor que está encima: superior-izquierdo
+
 
