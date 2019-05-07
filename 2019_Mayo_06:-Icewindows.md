@@ -344,13 +344,12 @@ Me ha mandado el ejecutable, y lo he probado... ¡FUNCIONA!
 
 Primero prueba con apio, que peta. Luego con el nuevo lsftdi... y ¡funciona!!!
 
-TODO
+![](https://github.com/Obijuan/mynotes/raw/master/wiki/2019-05-06-icewindows/icewin-07.png)
 
-### Roadmap:
+Y también ha conseguido compilar el iceprog... y .... FUNCIONA!!!!!!!
 
-* Repetir pero con una versión releseada de la libusb (no de la última de github)--> Para ganar estabilidad
-* Compilar la libftdi 0.20 (la que se usa con iceprog)--> find-all
-* Re-compilar con la nueva libreria libusb
+![](https://github.com/Obijuan/mynotes/raw/master/wiki/2019-05-06-icewindows/icewin-08.png)
 
+El nuevo iceprog devuelve la identificación. También he probado a decargar un bitstream y todo ok!!! Joder... qué subidón!!!!
 
 
