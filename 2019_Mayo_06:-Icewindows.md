@@ -336,6 +336,14 @@ Lo estoy cross-compilando con el script
 
 Joder.... no se compila. Hablando con Jesus hemos visto que es debido a la versión del gcc. 
 
+OK!!! JEsus ha conseguido compilarlo en ubuntu 16.04!!! (en 18.04 el gcc da problemas)
+
+Me ha mandado el ejecutable, y lo he probado... ¡FUNCIONA!
+
+![](https://github.com/Obijuan/mynotes/raw/master/wiki/2019-05-06-icewindows/icewin-07.png)
+
+Primero prueba con apio, que peta. Luego con el nuevo lsftdi... y ¡funciona!!!
+
 TODO
 
 ### Roadmap:
