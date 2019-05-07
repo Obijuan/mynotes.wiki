@@ -292,7 +292,9 @@ Dev (bus 1, device 1): 0424 - 5744
 
 ¡SIN DUPLICADOS!
 
-(Esperando las pruebas de Eladio)
+Eladio lo ha probado... y la confirmación es positiva. ¡No le salen duplicados!
+
+![](https://github.com/Obijuan/mynotes/raw/master/wiki/2019-05-06-icewindows/icewin-07.jpg)
 
 ### libftdi-0.20
 
