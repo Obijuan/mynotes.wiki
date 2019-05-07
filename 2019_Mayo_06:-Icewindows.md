@@ -308,6 +308,7 @@ OK... no consigo compilarlar... pero estoy viendo que la que usábamos nosotros 
 
 ### libftdi-1.2
 
+El paquete a compilar es este: https://www.intra2net.com/en/developer/libftdi/download/libftdi1-1.2.tar.bz2
 
 TODO
 
