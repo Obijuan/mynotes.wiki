@@ -189,7 +189,7 @@ Esto lo tengo que confirmar, pero parece que voy bien orientado. El siguiente pa
 
 Voy a empezar a hacerlo todo manualmente, para generar ficheros para windows para hacer pruebas
 
-### libusb-1.0.20
+### libusb-1.0.20-windows
 
 La libusb que estamos usando ahora, y que ES DEFECTUOSA es la que se encuentra aquí:
 
@@ -223,9 +223,18 @@ obijuan@Dagobah:~/libusb-1.0.20$ ls
 bin  include  lib  lsusb.exe
 ```
 
-Con un pen-drive me lo llevo al ordenador windows, donde tengo conectada la icezum Alhambra en el USB que NO funciona y lo probamos:
+Con un pen-drive me lo llevo al ordenador windows, donde tengo conectada la icezum Alhambra en el USB que NO funciona y lo probamos. Efectivamente sale el dipositivo DUPLICADO. Era lo esperado
 
 ```
+C:\Users\obijuan\test1>lsusb.exe
+8086:a2af (bus 1, device 1)
+1c4f:0002 (bus 1, device 5) path: 3.4
+0403:6010 (bus 1, device 41) path: 3.2
+0403:6010 (bus 1, device 41) path: 3.2
+0424:2744 (bus 1, device 3) path: 3
+0930:6545 (bus 1, device 46) path: 9
+192f:0916 (bus 1, device 4) path: 4
+0424:5744 (bus 1, device 2) path: 22
 ```
 
 
