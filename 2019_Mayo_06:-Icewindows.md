@@ -177,5 +177,14 @@ C:\Users\obijuan>apio system --lsftdi
 Number of FTDI devices found: 2ftdi_usb_get_strings failed: -4 (libusb_open() failed)
 ```
 
-En el resto de USB sólo aparece 1 dispositivo, y funciona. En este que aparecen 2, no funciona. Esta duplicación de dispositivos parece que es debido a un **bug en la libusb**
+En el resto de USB sólo aparece 1 dispositivo, y funciona. En este que **aparecen 2**, NO funciona. Esta duplicación de dispositivos parece que es debido a un **bug en la libusb**
+
+¡¡SIIIIII!!! He compilado el listdevs, un programa de prueba de la libusb para listar los usbs, y ahora NO aparece duplicado. Con la versión de apio sí:
+
+![](https://github.com/Obijuan/mynotes/raw/master/wiki/2019-05-06-icewindows/icewin-05.png)
+
+Además, esta nueva versión de listdevs accede al dispositivo para leer su cadena, así que parece que una vez que se resuelva la duplicación, el acceso al ftdi debería ir bien
+
+Esto lo tengo que confirmar, pero parece que voy bien orientado. El siguiente paso es compilar las herramientas lsusb, lsftdi para windows, pero con la nueva versión de la USB. Es probable que la libftdi no sea compatible con esta nueva version y haya que actualizar todo... pero vamos a probar
+
 
