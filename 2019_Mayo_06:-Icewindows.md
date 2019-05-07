@@ -253,8 +253,16 @@ Los comandos para compilar son:
 
 ```
 autoconf.sh
-
+./configure --build=x86-unknown-linux-gnu --host=x86_64-w64-mingw32 --target=x86_64-w64-mingw32 --prefix=$HOME/libusb-dev
+make
+make install
+cd examples
+x86_64-w64-mingw32-gcc -o listdevs.exe listdevs.c -I $HOME/libusb-dev/include/libusb-1.0 -L $HOME/libusb-dev/lib -static -lusb-1.0
 ```
+Hay que tener cuidado, porque la biblioteca tiene el mismo nombre (-lusb-1.0), pero es la nueva.
+
+
+
 
 ### Roadmap:
 * Generar testlibusb.exe y libusb.dll de la última version de la libusb
