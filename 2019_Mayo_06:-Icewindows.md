@@ -189,8 +189,13 @@ Esto lo tengo que confirmar, pero parece que voy bien orientado. El siguiente pa
 
 Voy a empezar a hacerlo todo manualmente, para generar ficheros para windows para hacer pruebas
 
-### libusb
+### libusb-1.0.20
 
+La libusb que estamos usando ahora, y que ES DEFECTUOSA es la que se encuentra aquí:
+
+https://github.com/libusb/libusb/releases/tag/v1.0.20
+
+La voy a compilar manualmente para generar las bibliotecas y el ejecutable que no funciona bien. Esto será necesario para compilar la libftdi antigua (y comparar con la nueva)
 
 ### Roadmap:
 * Generar lsub y libusb de la biblioteca antigua (para compilar la libftdi)
