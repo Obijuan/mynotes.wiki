@@ -95,3 +95,11 @@ Sin embargo tengo actualizaciones pendientes, así que las voy a poner, para est
 ![](https://github.com/Obijuan/mynotes/raw/master/wiki/2019-05-06-icewindows/icewin-02.png)
 
 Listo! La nueva versión es la 17134.706
+
+Voy a hacer pruebas con apio. La versión instalada es la última: 0.4
+
+```
+C:\Users\obijuan>apio --version
+apio, version 0.4.0
+```
+
