@@ -187,4 +187,10 @@ Además, esta nueva versión de listdevs accede al dispositivo para leer su cade
 
 Esto lo tengo que confirmar, pero parece que voy bien orientado. El siguiente paso es compilar las herramientas lsusb, lsftdi para windows, pero con la nueva versión de la USB. Es probable que la libftdi no sea compatible con esta nueva version y haya que actualizar todo... pero vamos a probar
 
+Voy a empezar a hacerlo todo manualmente, para generar ficheros para windows para hacer pruebas
+
+### libusb
+
+
+
 
