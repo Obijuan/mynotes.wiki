@@ -243,6 +243,13 @@ Los ejecutables los he subido al github, para hacer pruebas: https://github.com/
 
 Ahora hago lo mismo pero con la última versión de la libusb. Como referencia, es la versión cuyo último commit fue el 10-Abril-2019. Lo clono en la carpeta libusb-dev (para indicar que es la más nueva) 
 
+Los comandos para compilar son:
+
+```
+autoconf.sh
+
+```
+
 ### Roadmap:
 * Generar testlibusb.exe y libusb.dll de la última version de la libusb
 * Repetir pero con una versión releseada de la libusb (no de la última de github)--> Para ganar estabilidad
