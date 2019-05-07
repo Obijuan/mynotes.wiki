@@ -312,7 +312,7 @@ El paquete a compilar es este: https://www.intra2net.com/en/developer/libftdi/do
 
 Lo descargo y lo descomprimo en /2019-05-06-icewindows/research/libftdi1-1.2
 
-
+Lo estoy cross-compilando con el script
 
 TODO
 
