@@ -142,4 +142,10 @@ Funciona perfecto. Una cosa que ya había comprobado, es que si se consigue leer
 
 Ahora **cambiamos al USB** del monitor que está encima: superior-izquierdo
 
+Si probamos, nos sale error:
+
+
+![](https://github.com/Obijuan/mynotes/raw/master/wiki/2019-05-06-icewindows/icewin-04.png)
+
+
 
