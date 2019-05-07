@@ -310,6 +310,10 @@ OK... no consigo compilarlar... pero estoy viendo que la que usábamos nosotros 
 
 El paquete a compilar es este: https://www.intra2net.com/en/developer/libftdi/download/libftdi1-1.2.tar.bz2
 
+Lo descargo y lo descomprimo en /2019-05-06-icewindows/research/libftdi1-1.2
+
+
+
 TODO
 
 ### Roadmap:
