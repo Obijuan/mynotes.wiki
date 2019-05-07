@@ -264,8 +264,33 @@ cp lsusb-3.exe /home/obijuan/libusb-dev
 ```
 Hay que tener cuidado, porque la biblioteca tiene el mismo nombre (-lusb-1.0), pero es la nueva.
 
+Los probamos en windows, y efectivamente el problema no está:
 
+```
+C:\Users\obijuan\github\mynotes\wiki\2019-05-06-icewindows\downloads\win-libusb-dev>lsusb-2.exe
+8086:a2af (bus 1, device 0)
+1c4f:0002 (bus 1, device 4) path: 3.4
+0403:6010 (bus 1, device 40) path: 3.2
+0424:2744 (bus 1, device 2) path: 3
+0930:6545 (bus 1, device 46) path: 9
+192f:0916 (bus 1, device 3) path: 4
+0424:5744 (bus 1, device 1) path: 22
+```
 
+y con el lsusb-3
+
+```
+C:\Users\obijuan\github\mynotes\wiki\2019-05-06-icewindows\downloads\win-libusb-dev>lsusb-3.exe
+Dev (bus 1, device 0): 8086 - A2AF
+Dev (bus 1, device 4): SIGMACHIP - USB Keyboard
+Dev (bus 1, device 40): Mareldem - IceZUM Alhambra v1.1 - B02-059
+Dev (bus 1, device 2): 0424 - 2744
+Dev (bus 1, device 46): 0930 - 6545
+Dev (bus 1, device 3): 192F - USB Optical Mouse
+Dev (bus 1, device 1): 0424 - 5744
+```
+
+¡SIN DUPLICADOS!
 
 ### Roadmap:
 * Generar testlibusb.exe y libusb.dll de la última version de la libusb
