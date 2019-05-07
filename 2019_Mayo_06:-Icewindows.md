@@ -142,10 +142,19 @@ Funciona perfecto. Una cosa que ya había comprobado, es que si se consigue leer
 
 Ahora **cambiamos al USB** del monitor que está encima: superior-izquierdo
 
-Si probamos, nos sale error:
+Si probamos, nos sale el error:
 
+```
+C:\Users\obijuan>apio system --lsftdi
+Number of FTDI devices found: 2ftdi_usb_get_strings failed: -4 (libusb_open() failed)
+Checking device: 0
+```
+
+Luego lo analizamos. Pero es normal: el driver no está instalado. Al abrir zadig nos aparece esto: el driver instalado es el FTDIBUS v2.12.28.0
 
 ![](https://github.com/Obijuan/mynotes/raw/master/wiki/2019-05-06-icewindows/icewin-04.png)
+
+Lo cambiamos por el libusk y reinstalamos. Volvemos a probar con apio y sale el mismo error!!. Esto es muy importante, porque consigo reproducir el error. Voy a intentar encontrar las diferencias
 
 
 
