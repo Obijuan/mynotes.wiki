@@ -92,3 +92,6 @@ Estoy en la **máquina windows**. Lo primero es obtener información. Nos vamos 
 
 Sin embargo tengo actualizaciones pendientes, así que las voy a poner, para estar en lo último para las pruebas
 
+![](https://github.com/Obijuan/mynotes/raw/master/wiki/2019-05-06-icewindows/icewin-02.png)
+
+Listo! La nueva versión es la 17134.706
