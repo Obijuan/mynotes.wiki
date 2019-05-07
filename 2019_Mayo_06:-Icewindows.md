@@ -88,4 +88,4 @@ Estoy en la **máquina windows**. Lo primero es obtener información. Nos vamos 
 * Version 1803
 * Version sistema operativo: 17134.407
 
-
+![](https://github.com/Obijuan/mynotes/raw/master/wiki/2019-05-06-icewindows/icewin-01.png)
