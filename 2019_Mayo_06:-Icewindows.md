@@ -79,3 +79,13 @@ Y el testlibusb se compila igual:
 $ x86_64-w64-mingw32-gcc -o testlibusb.exe testlibusb.c -I . -L /home/obijuan/.windows_x86_64/lib/ -static -lusb-1.0
 
 ¡Ya tengo ejecutables de la libusb para hacer una primera prueba!!!!!!!
+
+## Lunes, 7-Mayo-2019
+
+Estoy en la **máquina windows**. Lo primero es obtener información. Nos vamos Configuración (engranaje)/sistema/acerca de:
+
+* Windows 10 home
+* Version 1803
+* Version sistema operativo: 17134.407
+
+
