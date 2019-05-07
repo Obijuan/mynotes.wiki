@@ -298,6 +298,14 @@ Dev (bus 1, device 1): 0424 - 5744
 
 Ahora viene la parte más crítica. Primero vamos a ver si podemos compilar la versión antigua de la libftdi contra la versión antigua de libusb
 
+La versión que usa iceprog es la 0.20:
+
+https://www.intra2net.com/en/developer/libftdi/download/libftdi-0.20.tar.gz
+
+Vamos a compilarla:
+
+
+
 TODO
 
 ### Roadmap:
