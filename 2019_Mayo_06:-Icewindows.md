@@ -360,3 +360,17 @@ Eladio ha hecho esta prueba con el lsftdi. ¡Funciona!!
 
 ![](https://github.com/Obijuan/mynotes/raw/master/wiki/2019-05-06-icewindows/icewin-09.jpg)
 
+Al margen de las prueabas, no he podido compilar la versión libftdi1.2 con la libusb1.0.20 usando la herramienta de tools-systems. En ubuntu 16.04 funciona bien, el gcc que hay es el: 
+
+```
+$ x86_64-w64-mingw32-gcc --version
+x86_64-w64-mingw32-gcc (GCC) 5.3.1 20160211
+```
+Mientras que en Ubuntu 18.04 tenemos:
+
+```
+$ x86_64-w64-mingw32-gcc --version
+x86_64-w64-mingw32-gcc (GCC) 7.3-win32 20180312
+```
+Es mucho más moderno... Así que la otra solución es usar la última versión del ftdi. Creo que la última es la 1.4. Seguro que compila bien... tiene el inconveniente de que hay que migrar iceprog... pero yo creo que merece la pena
+
