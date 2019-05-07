@@ -192,5 +192,12 @@ Voy a empezar a hacerlo todo manualmente, para generar ficheros para windows par
 ### libusb
 
 
+### Roadmap:
+* Generar lsub y libusb de la biblioteca antigua (para compilar la libftdi)
+* Generar testlibusb.exe y libusb.dll de la última version de la libusb
+* Repetir pero con una versión releseada de la libusb (no de la última de github)--> Para ganar estabilidad
+* Compilar la libftdi 0.20 (la que se usa con iceprog)--> find-all
+* Re-compilar con la nueva libreria libusb
+
 
 
