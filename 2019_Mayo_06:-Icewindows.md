@@ -122,6 +122,22 @@ La web de la libusk es esta: http://libusbk.sourceforge.net/UsbK3/index.html
 
 Aquí se encuentra esta última versión (del 2014): https://sourceforge.net/projects/libusbk/files/
 
+Con esta información, probamos el acceso con APIO:
 
+```
+C:\Users\obijuan>apio system --lsftdi
+Number of FTDI devices found: 1
+Checking device: 0
+Manufacturer: Mareldem, Description: IceZUM Alhambra v1.1 - B02-059
+```
+
+Si desconectamos la placa, lo que obtenemos es esto:
+
+```
+C:\Users\obijuan>apio system --lsftdi
+Number of FTDI devices found: 0
+```
+
+Funciona perfecto. Una cosa que ya había comprobado, es que si se consigue leer la descripción, entonces la carga funcionará sin problemas. Esto es importante, porque para los "hola mundo" de prueba sólo hace falta usar lo mínimo, para detectar si funciona o no
 
 
