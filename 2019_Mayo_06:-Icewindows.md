@@ -356,3 +356,7 @@ El nuevo iceprog devuelve la identificación. También he probado a decargar un 
 
 Es el momento de hacer muchas prueas, y sin prisas. Ya he enviado un correo a la lista para que envíen sus prueabas y pantallazo... necesitamos que lo pruebe la mayor cantidad posible de gente
 
+Eladio ha hecho esta prueba con el lsftdi. ¡Funciona!!
+
+![](https://github.com/Obijuan/mynotes/raw/master/wiki/2019-05-06-icewindows/icewin-09.jpg)
+
