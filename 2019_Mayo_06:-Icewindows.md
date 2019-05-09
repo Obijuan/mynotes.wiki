@@ -437,7 +437,19 @@ Charli ha enviado un pull-req de las system-tools, con la libftdi1-4 y la libusb
 
 https://github.com/FPGAwars/tools-system/pull/1
 
-Voy a probarlo
+Voy a probarlo. Primero genero los binarios para linux-64:
+
+```
+bash build.sh linux_x86_64
+```
+
+OK! Se han genenrado bien (En el directorio _packages/build_linux_x86_64/tools-system/bin/). Ningún problema desde mi ubuntu 18.04
+
+Probado el lsusb y lsftdi en Linux. ¡Funcionan bien! :-)  Para la eeprom estoy esperando a que Eladio me envíe el fichero de configuración exacto
+
+Ahora voy a generar los ficheros para windows:
+
+--
 
 ## Créditos y agradecimientos
 
