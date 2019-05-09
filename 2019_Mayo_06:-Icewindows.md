@@ -374,3 +374,13 @@ x86_64-w64-mingw32-gcc (GCC) 7.3-win32 20180312
 ```
 Es mucho más moderno... Así que la otra solución es usar la última versión del ftdi. Creo que la última es la 1.4. Seguro que compila bien... tiene el inconveniente de que hay que migrar iceprog... pero yo creo que merece la pena
 
+## Jueves, 9-Mayo-2019
+
+Para realizar más pruebas, lancé este hilo en el grupo de FPGAwars:
+
+(TODO)
+
+## Créditos y agradecimientos
+
+* Jesús, Eladio, Carlos (charli)  
+* Gente de la lista de fpgawars: xx
