@@ -420,6 +420,9 @@ Con lsusb-2 se soluciona
 ### Prueba 2
 
 ¡Lanzada la prueba 2 a la lista de FPGAwars!
+¡Lanzada la prueba 3 también!  
+
+* **Charli**
 
 (TODO)
 
