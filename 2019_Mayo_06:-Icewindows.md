@@ -378,9 +378,23 @@ Es mucho más moderno... Así que la otra solución es usar la última versión 
 
 Para realizar más pruebas, lancé este [hilo en el grupo de FPGAwars](https://groups.google.com/forum/#!msg/fpga-wars-explorando-el-lado-libre/iQX92M-nKf8/0pJXhkABAgAJ)
 
+### Resultado prueba 1
+
+El objetivo es comprobar la aparición de duplicados en los USBs donde da el fallo al cargar y verificar que con la nueva versión de la libusb se soluciona. Se envían las utilidades lsusb.exe y lsusb-2.exe para que lo prueben
+
+* **Pruebas de Carlos (charli)**
+
+![](https://github.com/Obijuan/mynotes/raw/master/wiki/2019-05-06-icewindows/test-01.png)
+
+ Ordenador portatil Lenovo Legion core i7, con 3 usbs 3.0, en Windows 10. En dos usbs funciona bien. En uno aparecen los duplicados, y con lsusb-2.exe ya no
+
+* xx
+
 (TODO)
 
 ## Créditos y agradecimientos
 
-* Jesús, Eladio, Carlos (charli)  
+* **Jesús Arroyo**: Generación de lsusb, lsftdi y iceprog con libftdi-1.2 y libusb-1.0.23-rc para realizar las pruebas. ¡Gracias!
+* Eladio Delagado: Pruebas en máquinas windows. ¡Gracias!
+* Carlos (charli): Pruebas en windows 10 y actualización de la toolchain a libtfi-1.4 y libusb-1.0.22. ¡Gracias! :-)
 * Gente de la lista de fpgawars: xx
