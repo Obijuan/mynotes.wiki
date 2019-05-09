@@ -388,7 +388,19 @@ El objetivo es comprobar la aparición de duplicados en los USBs donde da el fal
 
  Ordenador portatil Lenovo Legion core i7, con 3 usbs 3.0, en Windows 10. En dos usbs funciona bien. En uno aparecen los duplicados, y con lsusb-2.exe ya no
 
-* xx
+* **Demócrito**
+
+  * windows 10, 64 bits.
+  * Portátil de marca Asus.
+  * Sólo tiene dos puertos USB, uno es 2.0 y el otro 3.0
+
+![](https://github.com/Obijuan/mynotes/raw/master/wiki/2019-05-06-icewindows/test-2.png)
+
+![](https://github.com/Obijuan/mynotes/raw/master/wiki/2019-05-06-icewindows/test-03.png)
+
+Pruebas ok! Aparecen duplicados y con lsusb-2.exe ya no
+
+* **dd**
 
 (TODO)
 
@@ -397,4 +409,5 @@ El objetivo es comprobar la aparición de duplicados en los USBs donde da el fal
 * **Jesús Arroyo**: Generación de lsusb, lsftdi y iceprog con libftdi-1.2 y libusb-1.0.23-rc para realizar las pruebas. ¡Gracias!
 * Eladio Delagado: Pruebas en máquinas windows. ¡Gracias!
 * Carlos (charli): Pruebas en windows 10 y actualización de la toolchain a libtfi-1.4 y libusb-1.0.22. ¡Gracias! :-)
-* Gente de la lista de fpgawars: xx
+* Demócrito: Pruebas en Windows 10. ¡Gracias!
+
