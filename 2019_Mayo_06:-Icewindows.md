@@ -449,7 +449,20 @@ Probado el lsusb y lsftdi en Linux. ¡Funcionan bien! :-)  Para la eeprom estoy 
 
 Ahora voy a generar los ficheros para windows:
 
---
+```
+bash build.sh windows_amd64
+....
+
+Testing examples/lsusb.exe file
+------------------------------
+examples/lsusb.exe: cannot open `examples/lsusb.exe' (No such file or directory)
+------------------------------
+- 1. File exists [FAILED]
+```
+
+El fichero lsusb.exe no se genera. En el log no veo errores de compilación, simplemente que parece que no se ha compilado el ejemplo. Lo voy a poner en los comentarios del pull-req a ver que ha pasado
+
+
 
 ## Créditos y agradecimientos
 
