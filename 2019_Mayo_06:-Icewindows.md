@@ -434,6 +434,8 @@ Todo ok! :-)
 ![](https://github.com/Obijuan/mynotes/raw/master/wiki/2019-05-06-icewindows/test-07.jpg)  
 ![](https://github.com/Obijuan/mynotes/raw/master/wiki/2019-05-06-icewindows/test-08.jpg)  
 
+Todo ok! :-)
+
 (TODO)
 
 ### System-tools
