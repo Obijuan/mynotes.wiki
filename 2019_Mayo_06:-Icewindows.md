@@ -360,6 +360,11 @@ Eladio ha hecho esta prueba con el lsftdi. ¡Funciona!!
 
 ![](https://github.com/Obijuan/mynotes/raw/master/wiki/2019-05-06-icewindows/icewin-09.jpg)
 
+y también iceprog! :-)
+
+![](https://github.com/Obijuan/mynotes/raw/master/wiki/2019-05-06-icewindows/icewin-10.jpg)
+
+
 Al margen de las prueabas, no he podido compilar la versión libftdi1.2 con la libusb1.0.20 usando la herramienta de tools-systems. En ubuntu 16.04 funciona bien, el gcc que hay es el: 
 
 ```
