@@ -400,7 +400,16 @@ El objetivo es comprobar la aparición de duplicados en los USBs donde da el fal
 
 Pruebas ok! Aparecen duplicados y con lsusb-2.exe ya no
 
-* **dd**
+* **Ximo Catala**
+
+  * Ordenador windows 7 64 bit de sobremesa. Puertos USB2.0 y 3.0. En todos funciona
+  * Windows 10 portátil:
+    *  1 puertos USB 2.0 y 1 puerto USB 3.0, funcionan OK
+    * 1 puerto USB 3.0: aparecen duplicados 
+
+![](https://github.com/Obijuan/mynotes/raw/master/wiki/2019-05-06-icewindows/test-04.jpg)
+
+Con lsusb-2 se soluciona
 
 (TODO)
 
@@ -410,4 +419,4 @@ Pruebas ok! Aparecen duplicados y con lsusb-2.exe ya no
 * **Eladio Delagado**: Pruebas en máquinas windows. ¡Gracias!
 * **Carlos (charli)**: Pruebas en windows 10 y actualización de la toolchain a libtfi-1.4 y libusb-1.0.22. ¡Gracias! :-)
 * **Demócrito**: Pruebas en Windows 10. ¡Gracias!
-
+* **Ximo Catala**: Pruebas en Windows 7 y Windows 10. ¡Gracias!
