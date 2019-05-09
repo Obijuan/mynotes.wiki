@@ -411,6 +411,10 @@ Pruebas ok! Aparecen duplicados y con lsusb-2.exe ya no
 
 Con lsusb-2 se soluciona
 
+### Prueba 2
+
+¡Lanzada la prueba 2 a la lista de FPGAwars!
+
 (TODO)
 
 ## Créditos y agradecimientos
