@@ -424,6 +424,9 @@ Con lsusb-2 se soluciona
 
 * **Charli**
 
+![](https://github.com/Obijuan/mynotes/raw/master/wiki/2019-05-06-icewindows/test-05.png)  
+![](https://github.com/Obijuan/mynotes/raw/master/wiki/2019-05-06-icewindows/test-06.png)
+
 (TODO)
 
 ## Créditos y agradecimientos
