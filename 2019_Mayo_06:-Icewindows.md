@@ -431,6 +431,14 @@ Todo ok! :-)
 
 (TODO)
 
+### System-tools
+
+Charli ha enviado un pull-req de las system-tools, con la libftdi1-4 y la libusb-1.0.22:
+
+https://github.com/FPGAwars/tools-system/pull/1
+
+Voy a probarlo
+
 ## Créditos y agradecimientos
 
 * **Jesús Arroyo**: Generación de lsusb, lsftdi y iceprog con libftdi-1.2 y libusb-1.0.23-rc para realizar las pruebas. ¡Gracias!
