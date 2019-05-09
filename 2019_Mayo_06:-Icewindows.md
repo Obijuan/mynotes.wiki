@@ -427,6 +427,8 @@ Con lsusb-2 se soluciona
 ![](https://github.com/Obijuan/mynotes/raw/master/wiki/2019-05-06-icewindows/test-05.png)  
 ![](https://github.com/Obijuan/mynotes/raw/master/wiki/2019-05-06-icewindows/test-06.png)
 
+Todo ok! :-)
+
 (TODO)
 
 ## Créditos y agradecimientos
