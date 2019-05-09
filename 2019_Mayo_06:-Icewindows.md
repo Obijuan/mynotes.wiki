@@ -474,7 +474,21 @@ El log está generado así:
 ```
 bash build.sh windows_amd64 &> log-win.txt
 ```
+### Toolchain-icestorm
 
+Charli tiene ya listas las toolchain-icestorm, con la nueva ftdi y libusb:
+
+https://github.com/cavearr/toolchain-icestorm
+
+Clono su fork y lo pruebo:
+
+```
+bash build.sh linux_x86_64
+```
+
+Para linux ha compilado perfecto
+
+(TODO: Prueba windows)
 
 ## Créditos y agradecimientos
 
