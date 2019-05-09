@@ -376,7 +376,7 @@ Es mucho más moderno... Así que la otra solución es usar la última versión 
 
 ## Jueves, 9-Mayo-2019
 
-Para realizar más pruebas, lancé este hilo en el grupo de FPGAwars:
+Para realizar más pruebas, lancé este [hilo en el grupo de FPGAwars](https://groups.google.com/forum/#!msg/fpga-wars-explorando-el-lado-libre/iQX92M-nKf8/0pJXhkABAgAJ)
 
 (TODO)
 
