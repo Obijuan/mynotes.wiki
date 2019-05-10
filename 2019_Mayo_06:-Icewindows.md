@@ -782,6 +782,75 @@ $ hd -v eeprom_A1.bin
 
 Este fichero lo guardamos en **eeprom_A1-orig.bin** para no perderlo
 
+Ahora viene la prueba de fuego, vamos a borrar el fichero de la eeprom:
+
+```
+$ ./ftdi-eeprom  --erase-eeprom Alhambra1.conf 
+
+FTDI eeprom generator v0.17
+(c) Intra2net AG and the libftdi developers <opensource@intra2net.com>
+FTDI read eeprom: 0
+EEPROM size: 256
+FTDI erase eeprom: 0
+Used eeprom space: 238 bytes
+Writing to file: eeprom_A1.bin
+FTDI close: 0
+```
+
+Si comparamos los dos fichero, vemos que hay 55 diferencias:
+
+```
+$ cmp -l eeprom_A1.bin eeprom_A1-orig.bin | wc -l
+55
+```
+
+Ahora vamos a flashear con la nueva eeprom (esta sí que es la prueba de fuego)
+
+```
+$ ./ftdi-eeprom --flash-eeprom Alhambra1.conf 
+
+FTDI eeprom generator v0.17
+(c) Intra2net AG and the libftdi developers <opensource@intra2net.com>
+FTDI read eeprom: 0
+EEPROM size: 256
+Used eeprom space: 238 bytes
+FTDI write eeprom: 0
+Writing to file: eeprom_A1.bin
+FTDI close: 0
+```
+Con apio comprobamos que efectivamente el dispositivo se ha modificado:
+
+```
+$ apio system --lsftdi
+Number of FTDI devices found: 1
+Checking device: 0
+Manufacturer: Acme Inc., Description: USB Serial Converter
+```
+
+Los dos dispositivos /dev/ttyUSB0 y /dev/ttyUSB1 aparecen
+
+Ahora cargamos un bitstream:
+
+```
+$ apio raw "iceprog A1-test.bin"
+init..
+cdone: high
+reset..
+cdone: low
+flash ID: 0x20 0xBA 0x16 0x10 0x00 0x00 0x23 0x54 0x82 0x46 0x13 0x00 0x47 0x00 0x08 0x19 0x01 0x16 0xA5 0xC9
+file size: 32220
+erase 64kB sector at 0x000000..
+programming..
+reading..
+VERIFY OK
+cdone: high
+Bye.
+```
+
+¡Funciona! Posiblemente porque al borrar, en realidad, se lee lo que ya hay y se borra la eeprom de usuario, pero el resto de configuración sigue igual. Habría que probar con un chip que viene directamente de fábrica
+
+En cualquier caso, lo que sería muy interesa es conseguir obtener el fichero original a partir del de configuración
+
 (TODO)
 
 
