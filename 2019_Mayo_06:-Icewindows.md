@@ -646,8 +646,14 @@ $ hd -v eeprom.new
 00000080
 ```
 
+El contenido de la eeprom lo llevamos a **eeprom_zum.bin**. Comprobamos qué aparece cuando ejecutamos lsftdi, para compararlo con los cambios futuros
 
-
+```
+$ ./lsftdi 
+Number of FTDI devices found: 1
+Checking device: 0
+Manufacturer: FTDI, Description: FT232R USB UART
+```
 
 
 (TODO)
