@@ -499,7 +499,13 @@ Hay más pruebas que ha enviado la gente a la lista de FPGAwars
 
 ![](https://github.com/Obijuan/mynotes/raw/master/wiki/2019-05-06-icewindows/test-11.png)  
 
+### tools-systems
 
+La compilación en linux va muy bien. La compilación cruzada para windows todavia no funciona
+
+Voy a probar la eeprom
+
+(TODO)
 
 
 ## Créditos y agradecimientos
