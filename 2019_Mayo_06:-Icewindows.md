@@ -601,6 +601,10 @@ hd -v eeprom.new
 00000100
 ```
 
+Voy a hacer pruebas de grabación de la eeprom, pero con una placa difereten te a la Alhambra, por si me la cargo  
+
+
+
 (TODO)
 
 
