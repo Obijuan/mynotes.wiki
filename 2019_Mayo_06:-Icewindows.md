@@ -851,6 +851,12 @@ Bye.
 
 En cualquier caso, lo que sería muy interesa es conseguir obtener el fichero original a partir del de configuración
 
+Desde Icestudio no se puede grabar, porque dice que "IceZum Alhambra NO conectada". Claro, al haber cambiado la cadena no la detecta. La volvemos a su estado original grabando la imagen original
+
+```
+
+```
+
 (TODO)
 
 
