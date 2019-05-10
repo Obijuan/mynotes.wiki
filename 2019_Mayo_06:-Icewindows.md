@@ -720,6 +720,26 @@ Lo curioso es que se puede descargar desde arduino. En el caso del FT232R los va
 
 ### EEprom en la Icezum Alhambra
 
+Primero cargamos un bitstream de prueba, desde icestudio, que haga parpadear el LED0, y sacamos la salida de la consola:
+
+```
+iceprog -d i:0x0403:0x6010:0 hardware.bin
+init..
+cdone: high
+reset..
+cdone: low
+flash ID: 0x20 0xBA 0x16 0x10 0x00 0x00 0x23 0x54 0x82 0x46 0x13 0x00 0x47 0x00 0x08 0x19 0x01 0x16 0xA5 0xC9
+file size: 32220
+erase 64kB sector at 0x000000..
+programming..
+reading..
+VERIFY OK
+cdone: high
+Bye.
+```
+
+Ahora hacemos un backup de la eeprom:
+
 
 
 
