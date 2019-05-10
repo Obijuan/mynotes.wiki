@@ -609,6 +609,44 @@ En el directorio ~/develop/charliva/tools-system/_builds/build_linux_x86_64/libf
 gcc main.c -I . -L . -lpthread -lconfuse -lusb-1.0 -lftdi1 -o ftdi-eeprom
 ```
 
+Conecto una Zum:
+
+```
+obijuan@Dagobah:~/develop/charliva/tools-system/_builds/build_linux_x86_64/libftdi1-1.4/ftdi_eeprom$ ./lsusb
+8087:07dc (bus 2, device 3) path: 5
+046d:c52f (bus 2, device 5) path: 2
+8087:8001 (bus 1, device 2) path: 1
+1e4e:0110 (bus 2, device 4) path: 8
+1d6b:0002 (bus 1, device 1)
+0403:6001 (bus 2, device 7) path: 1
+1d6b:0002 (bus 2, device 1)
+1d6b:0003 (bus 3, device 1)
+```
+
+Leemos la eeprom:
+
+```
+obijuan@Dagobah:~/develop/charliva/tools-system/_builds/build_linux_x86_64/libftdi1-1.4/ftdi_eeprom$ ./ftdi-eeprom --read-eeprom ftdi.conf
+
+FTDI eeprom generator v0.17
+(c) Intra2net AG and the libftdi developers <opensource@intra2net.com>
+FTDI read eeprom: 0
+EEPROM size: 128
+FTDI close: 0
+
+$ hd -v eeprom.new 
+00000000  00 40 03 04 01 60 00 00  a0 2d 08 00 00 00 98 0a  |.@...`...-......|
+00000010  a2 20 c2 12 23 10 05 00  0a 03 46 00 54 00 44 00  |. ..#.....F.T.D.|
+00000020  49 00 20 03 46 00 54 00  32 00 33 00 32 00 52 00  |I. .F.T.2.3.2.R.|
+00000030  20 00 55 00 53 00 42 00  20 00 55 00 41 00 52 00  | .U.S.B. .U.A.R.|
+00000040  54 00 12 03 41 00 34 00  30 00 32 00 50 00 49 00  |T...A.4.0.2.P.I.|
+00000050  30 00 34 00 1b 2f b1 40  00 00 00 00 00 00 00 00  |0.4../.@........|
+00000060  00 00 00 00 00 00 00 00  00 00 00 00 00 00 00 00  |................|
+00000070  00 00 00 00 00 00 00 00  00 00 00 00 00 00 c1 00  |................|
+00000080
+```
+
+
 
 
 
