@@ -603,6 +603,13 @@ hd -v eeprom.new
 
 Voy a hacer pruebas de grabación de la eeprom, pero con una placa difereten te a la Alhambra, por si me la cargo  
 
+En el directorio ~/develop/charliva/tools-system/_builds/build_linux_x86_64/libftdi1-1.4/ftdi_eeprom he dejado todos los .h y los .a para compilar la utilidad de la eeprom. Se compila con este comando:
+
+```
+gcc main.c -I . -L . -lpthread -lconfuse -lusb-1.0 -lftdi1 -o ftdi-eeprom
+```
+
+
 
 
 (TODO)
