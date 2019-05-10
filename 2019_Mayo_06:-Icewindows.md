@@ -488,9 +488,18 @@ Para linux ha compilado perfecto
 
 ## Viernes, 10-Mayo-2019
 
-Hay más pruebas que ha enviado la gente a la lista de FPGAwars:
+Hay más pruebas que ha enviado la gente a la lista de FPGAwars
 
-(TODO)
+* **anunez**. El dispositivo duplicado es el 1bcf:0005, no es una placa de la fpga, pero es una muestra de que efectivamente el bug está en la libusb, y afecta a todos los dispositivos usb, no sólo a los FTDI
+
+![](https://github.com/Obijuan/mynotes/raw/master/wiki/2019-05-06-icewindows/test-09.png)  
+![](https://github.com/Obijuan/mynotes/raw/master/wiki/2019-05-06-icewindows/test-10.png)  
+
+* **Demócrito**:
+
+![](https://github.com/Obijuan/mynotes/raw/master/wiki/2019-05-06-icewindows/test-11.png)  
+
+
 
 
 ## Créditos y agradecimientos
@@ -500,3 +509,4 @@ Hay más pruebas que ha enviado la gente a la lista de FPGAwars:
 * **Carlos (charli)**: Pruebas en windows 10 y actualización de la toolchain a libtfi-1.4 y libusb-1.0.22. ¡Gracias! :-)
 * **Demócrito**: Pruebas en Windows 10. ¡Gracias!
 * **Ximo Catala**: Pruebas en Windows 7 y Windows 10. ¡Gracias!
+* **Anunez**: Pruebas en windows 10. ¡Gracias!
