@@ -718,6 +718,8 @@ Manufacturer: Acme Inc., Description: USB Serial Converter
 
 Lo curioso es que se puede descargar desde arduino. En el caso del FT232R los valores por defecto hacen que el chip funcione bien. No es el caso de FT2232 de la FPGA
 
+### EEprom en la Icezum Alhambra
+
 
 
 
