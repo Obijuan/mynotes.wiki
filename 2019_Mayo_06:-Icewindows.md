@@ -503,7 +503,93 @@ Hay más pruebas que ha enviado la gente a la lista de FPGAwars
 
 La compilación en linux va muy bien. La compilación cruzada para windows todavia no funciona
 
-Voy a probar la eeprom
+Voy a probar la eeprom. Para leerla se necesita un fichero de configuración. He tomado el que viene de ejemplo y simplemente he cambiado el product id a 0x6010:
+
+```
+vendor_id=0x0403	# Vendor ID
+product_id=0x6010 	# Product ID
+max_power=0		# Max. power consumption: value * 2 mA. Use 0 if self_powered = true.
+
+###########
+# Strings #
+########### 
+manufacturer="ACME Inc"			# Manufacturer
+product="USB Serial Converter"		# Product
+serial="08-15"				# Serial
+
+###########
+# Options #
+###########
+self_powered=true	# Turn this off for bus powered
+remote_wakeup=false	# Turn this on for remote wakeup feature
+use_serial=true		# Use the serial number string
+
+# Normally out don't have to change one of these flags
+in_is_isochronous=false		# In Endpoint is Isochronous
+out_is_isochronous=false	# Out Endpoint is Isochronous
+suspend_pull_downs=false	# Enable suspend pull downs for lower power
+change_usb_version=false	# Change USB Version
+usb_version=0x0200		# Only used when change_usb_version is enabled
+
+# Only used on FT-R chips (when omitted, use chip defaults)
+# Possible values correspond to enum ftdi_cbus_func.
+cbus0=TXLED
+cbus1=RXLED
+cbus2=TXDEN
+cbus3=PWREN
+cbus4=SLEEP
+
+# Only used on FT232H chips (when omitted, use chip defaults)
+# Possible values correspond to enum ftdi_cbush_func.
+cbush0=TRISTATE
+cbush1=TRISTATE
+cbush2=TRISTATE
+cbush3=TRISTATE
+cbush4=TRISTATE
+cbush5=TRISTATE
+cbush6=TRISTATE
+cbush7=TRISTATE
+cbush8=TRISTATE
+cbush9=TRISTATE
+
+# Only used on FT230X chips (when omitted, use chip defaults)
+# Possible values correspond to enum ftdi_cbusx_func.
+cbusx0=TXDEN
+cbusx1=RXLED
+cbusx2=TXLED
+cbusx3=SLEEP
+
+########
+# Misc #
+########
+
+filename="eeprom.new"	# Filename, leave empty to skip file writing
+```
+
+Este fichero se guarda en ftdi.conf. Para leer la eeprom hacemos:
+
+```
+./ftdi_eeprom --read-eeprom ftdi.conf
+
+FTDI eeprom generator v0.17
+(c) Intra2net AG and the libftdi developers <opensource@intra2net.com>
+FTDI read eeprom: 0
+EEPROM size: 256
+FTDI close: 0
+```
+
+Esto genera el fichero eeprom.new (este nombre está especificado en el fichero de configuración). Para verlo hacemos:
+
+```
+00000000  01 08 03 04 10 60 00 07  80 fa 00 00 11 11 9a 12  |.....`..........|
+00000010  ac 36 00 00 00 00 00 00  56 00 00 00 00 00 00 00  |.6......V.......|
+00000020  00 00 00 00 00 00 00 00  00 00 00 00 00 00 00 00  |................|
+*
+00000090  00 00 00 00 00 00 00 00  00 00 12 03 4d 00 61 00  |............M.a.|
+000000a0  72 00 65 00 6c 00 64 00  65 00 6d 00 36 03 41 00  |r.e.l.d.e.m.6.A.|
+000000b0  6c 00 68 00 61 00 6d 00  62 00 72 00 61 00 20 00  |l.h.a.m.b.r.a. .|
+000000c0  49 00 49 00 20 00 76 00  31 00 2e 00 30 00 20 00  |I.I. .v.1...0. .|
+```
 
 (TODO)
 
