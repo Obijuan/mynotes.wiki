@@ -436,8 +436,6 @@ Todo ok! :-)
 
 Todo ok! :-)
 
-(TODO)
-
 ### System-tools
 
 Charli ha enviado un pull-req de las system-tools, con la libftdi1-4 y la libusb-1.0.22:
@@ -488,7 +486,12 @@ bash build.sh linux_x86_64
 
 Para linux ha compilado perfecto
 
-(TODO: Prueba windows)
+## Viernes, 10-Mayo-2019
+
+Hay más pruebas que ha enviado la gente a la lista de FPGAwars:
+
+(TODO)
+
 
 ## Créditos y agradecimientos
 
