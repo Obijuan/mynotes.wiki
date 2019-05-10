@@ -851,11 +851,40 @@ Bye.
 
 En cualquier caso, lo que sería muy interesa es conseguir obtener el fichero original a partir del de configuración
 
-Desde Icestudio no se puede grabar, porque dice que "IceZum Alhambra NO conectada". Claro, al haber cambiado la cadena no la detecta. La volvemos a su estado original grabando la imagen original
+Desde Icestudio no se puede grabar, porque dice que "IceZum Alhambra NO conectada". Claro, al haber cambiado la cadena no la detecta. La volvemos a su estado original grabando la imagen original. Para ello hay que usar el parámetro flash_raw=true en el fichero de configuración:
 
 ```
+vendor_id=0x0403	# Vendor ID
+product_id=0x6010 	# Product ID
+flash_raw=true
+filename="eeprom_A1-orig.bin"
+```
+
+Y ahora grabamos:
 
 ```
+$ ./ftdi-eeprom --flash-eeprom Alhambra1.conf 
+
+FTDI eeprom generator v0.17
+(c) Intra2net AG and the libftdi developers <opensource@intra2net.com>
+FTDI read eeprom: 0
+EEPROM size: 256
+Used eeprom space: 238 bytes
+Flashing raw eeprom from file eeprom_A1-orig.bin (256 bytes)
+FTDI write eeprom: 0
+FTDI close: 0
+```
+
+Y repueramos el estado original:
+
+```
+$ apio system --lsftdi
+Number of FTDI devices found: 1
+Checking device: 0
+Manufacturer: Mareldem, Description: IceZUM Alhambra v1.1 - B02-059
+```
+
+Ahora desde icestudio ya graba bien :-)
 
 (TODO)
 
