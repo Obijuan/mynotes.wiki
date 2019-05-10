@@ -655,6 +655,72 @@ Checking device: 0
 Manufacturer: FTDI, Description: FT232R USB UART
 ```
 
+He probado a cargar un programa en la zum para verificar que funciona, antes de hacer cambios en el ftdi (el modelo de placa es Arduino BT)
+
+Ahora vamos a borrar la eeprom. Uso un archivo de configuración mínimo:
+
+```
+vendor_id=0x0403	# Vendor ID
+product_id=0x6001 	# Product ID
+filename="eeprom.bin"	# Filename, leave empty to skip file writing
+```
+Ahora borramos:
+
+```
+$ ./ftdi-eeprom --erase-eeprom conf1.conf
+
+FTDI eeprom generator v0.17
+(c) Intra2net AG and the libftdi developers <opensource@intra2net.com>
+FTDI read eeprom: 0
+EEPROM size: 128
+FTDI erase eeprom: 0
+Used eeprom space: 100 bytes
+Writing to file: eeprom.bin
+FTDI close: 0
+```
+
+Este comando no borra la flash real, sino que actualiza el fichero eeprom.bin:
+
+```
+00000000  00 40 03 04 01 60 00 06  e0 00 00 00 00 00 98 14  |.@...`..........|
+00000010  ac 2a d6 0c 23 10 05 00  14 03 41 00 63 00 6d 00  |.*..#.....A.c.m.|
+00000020  65 00 20 00 49 00 6e 00  63 00 2e 00 2a 03 55 00  |e. .I.n.c...*.U.|
+00000030  53 00 42 00 20 00 53 00  65 00 72 00 69 00 61 00  |S.B. .S.e.r.i.a.|
+00000040  6c 00 20 00 43 00 6f 00  6e 00 76 00 65 00 72 00  |l. .C.o.n.v.e.r.|
+00000050  74 00 65 00 72 00 0c 03  30 00 38 00 2d 00 31 00  |t.e.r...0.8.-.1.|
+00000060  35 00 02 03 00 00 00 00  00 00 00 00 00 00 00 00  |5...............|
+00000070  00 00 00 00 00 00 00 00  00 00 00 00 00 00 fd 39  |...............9|
+00000080
+```
+
+Y ahora lo flasheamos en la placa:
+
+```
+./ftdi-eeprom --flash-eeprom conf1.conf
+
+FTDI eeprom generator v0.17
+(c) Intra2net AG and the libftdi developers <opensource@intra2net.com>
+FTDI read eeprom: 0
+EEPROM size: 128
+Used eeprom space: 100 bytes
+FTDI write eeprom: 0
+Writing to file: eeprom.bin
+FTDI close: 0
+```
+Ahora, al listar el dispositivo nos aparece con el nuevo nombre:
+
+```
+$ ./lsftdi 
+Number of FTDI devices found: 1
+Checking device: 0
+Manufacturer: Acme Inc., Description: USB Serial Converter
+```
+
+Lo curioso es que se puede descargar desde arduino. En el caso del FT232R los valores por defecto hacen que el chip funcione bien. No es el caso de FT2232 de la FPGA
+
+
+
+
 
 (TODO)
 
