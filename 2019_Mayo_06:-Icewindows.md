@@ -943,6 +943,21 @@ En la carpeta de icewin, en este repo, he dejado la versión modificada del ftdi
 
 Seguimos con las systems tools. El objetivo es hacer una ñapa para conseguir compilar las bibliotecas para windows
 
+Borramos y comenzamos de nuevo...
+
+```
+$ bash clean.sh windows_amd64
+$ bash build.sh windows_amd64
+```
+
+Sale el error.... Voy a mirar en el directorio de buils a ver qué ha generado...
+
+Perfecto, ahí está el ejecutable: ~/develop/charliva/tools-system/_builds/build_windows_amd64/libusb-1.0.22/examples$
+
+No tiene extensión .exe y el error se produce porque no lo encuentra con extensión
+
+
+
 (TODO)
 
 
