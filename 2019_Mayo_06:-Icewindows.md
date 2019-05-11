@@ -937,6 +937,8 @@ Y también en el de la Alhambra 2:
 
 https://github.com/FPGAwars/Alhambra-II-FPGA/tree/master/ftdi-eeprom
 
+En la carpeta de icewin, en este repo, he dejado la versión modificada del ftdi-eeprom para obtener los valores del fichero de configuración, por si en el futuro se quieren hacer más pruebas. De momento el tema de la eeprom se queda cerrado
+
 ### System-tools
 
 Seguimos con las systems tools. El objetivo es hacer una ñapa para conseguir compilar las bibliotecas para windows
