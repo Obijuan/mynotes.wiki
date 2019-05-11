@@ -970,6 +970,17 @@ por
 cp examples/lsusb$EXE $PACKAGE_DIR/$NAME/bin/lsusb$EXE
 ```
 
+Bueno, he tenido que tocar algunas cosas más, pero el lsusb.exe ya lo genera bien. Ahora da el error con el lsftdi.exe:
+
+```
+Testing examples/lsftdi.exe file
+------------------------------
+examples/lsftdi.exe: cannot open `examples/lsftdi.exe' (No such file or directory)
+------------------------------
+- 1. File exists [FAILED]
+```
+
+
 (TODO)
 
 
