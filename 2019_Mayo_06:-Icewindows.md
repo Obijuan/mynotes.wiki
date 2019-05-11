@@ -956,7 +956,19 @@ Perfecto, ahí está el ejecutable: ~/develop/charliva/tools-system/_builds/buil
 
 No tiene extensión .exe y el error se produce porque no lo encuentra con extensión
 
+La ñapa la he hecho en el compile_lsusb.sh, al final:
 
+Cambio:
+
+```
+cp examples/lsusb$EXE $PACKAGE_DIR/$NAME/bin/lsusb$EXE
+```
+
+por
+
+```
+cp examples/lsusb$EXE $PACKAGE_DIR/$NAME/bin/lsusb$EXE
+```
 
 (TODO)
 
