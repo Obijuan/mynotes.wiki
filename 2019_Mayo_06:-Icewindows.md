@@ -925,6 +925,22 @@ chc_rs485=false
 chd_rs485=false
 ```
 
+## Sábado 11-Mayo-2019
+
+### FTDI-eeprom
+
+Ya lo tengo documentado en el repo de la icezum Alhambra:
+
+https://github.com/FPGAwars/icezum/tree/master/ftdi-eeprom
+
+Y también en el de la Alhambra 2:
+
+https://github.com/FPGAwars/Alhambra-II-FPGA/tree/master/ftdi-eeprom
+
+### System-tools
+
+Seguimos con las systems tools. El objetivo es hacer una ñapa para conseguir compilar las bibliotecas para windows
+
 (TODO)
 
 
