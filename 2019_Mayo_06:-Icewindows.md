@@ -982,6 +982,10 @@ examples/lsftdi.exe: cannot open `examples/lsftdi.exe' (No such file or director
 
 Este problema es más complejo... El fallo no es por el lsftdi, sino que hay errores de compilación previos. Parece que la nueva libftdi con el gcc 7 de windows da guerra....
 
+Otra opción sería instalar el gcc-8 y probar:
+
+https://askubuntu.com/questions/1028601/install-gcc-8-only-on-ubuntu-18-04
+
 (TODO)
 
 
