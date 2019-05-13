@@ -1015,6 +1015,8 @@ Vamos a por windows! FUNCIONA!!!!
 
 ![](https://github.com/Obijuan/mynotes/raw/master/wiki/2019-05-06-icewindows/test-12.png)
 
+Pruebas de Carlos en MAC: ¡¡FUNCIONA!!
+
 (TODO)
 
 
