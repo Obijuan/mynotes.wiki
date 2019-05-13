@@ -994,6 +994,24 @@ Jesús ha sacado la release 1.1.1-beta de las system tools: https://github.com/F
 
 Voy a hacer la prueba para Linux:
 
+OK. lsftdi va perfecto. También ftdi_eeprom. He creado un archivo de configuración genérico para leer cualquier ftdi: icestick, Alhambras, etc...
+
+```
+$ ./ftdi_eeprom --read-eeprom ftdi.conf
+
+FTDI eeprom generator v0.17
+(c) Intra2net AG and the libftdi developers <opensource@intra2net.com>
+FTDI read eeprom: 0
+EEPROM size: 256
+FTDI close: 0
+
+$ ./lsftdi 
+Number of FTDI devices found: 1
+Checking device: 0
+Manufacturer: Mareldem, Description: Alhambra II v1.0 - P01-004
+```
+
+Vamos a por windows!
 
 
 (TODO)
