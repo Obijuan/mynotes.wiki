@@ -1017,8 +1017,9 @@ Vamos a por windows! FUNCIONA!!!!
 
 Pruebas de Carlos en MAC: ¡¡FUNCIONA!!
 
-(TODO)
+![](https://github.com/Obijuan/mynotes/raw/master/wiki/2019-05-06-icewindows/test-13.png)
 
+Faltan las pruebas de la gente de la lista, pero por mi parte ya se podría sacar una versión estable de system-tools para usarla desde apio
 
 ## Créditos y agradecimientos
 
