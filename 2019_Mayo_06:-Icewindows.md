@@ -986,6 +986,16 @@ Otra opción sería instalar el gcc-8 y probar:
 
 https://askubuntu.com/questions/1028601/install-gcc-8-only-on-ubuntu-18-04
 
+## Lunes 13-Mayo-2019
+
+### System tools
+
+Jesús ha sacado la release 1.1.1-beta de las system tools: https://github.com/FPGAwars/tools-system/releases/tag/v1.1.1-beta
+
+Voy a hacer la prueba para Linux:
+
+
+
 (TODO)
 
 
