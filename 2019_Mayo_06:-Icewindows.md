@@ -1011,8 +1011,9 @@ Checking device: 0
 Manufacturer: Mareldem, Description: Alhambra II v1.0 - P01-004
 ```
 
-Vamos a por windows!
+Vamos a por windows! FUNCIONA!!!!
 
+![](https://github.com/Obijuan/mynotes/raw/master/wiki/2019-05-06-icewindows/test-12.png)
 
 (TODO)
 
