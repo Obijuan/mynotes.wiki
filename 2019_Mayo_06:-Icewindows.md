@@ -1061,3 +1061,4 @@ No es el error que daba antes. El dispositivo lo ha abierto correctamente, sin e
 * **Demócrito**: Pruebas en Windows 10. ¡Gracias!
 * **Ximo Catala**: Pruebas en Windows 7 y Windows 10. ¡Gracias!
 * **Anunez**: Pruebas en windows 10. ¡Gracias!
+* **Leo**: Pruebas en winwos 10. ¡Gracias!
