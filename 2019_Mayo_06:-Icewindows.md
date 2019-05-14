@@ -1037,6 +1037,10 @@ Pruebas de la gente. Ximo, demócrito y Jose Pico: todo ok. Herramienta validada
 
 ![](https://github.com/Obijuan/mynotes/raw/master/wiki/2019-05-06-icewindows/test-16.png)
 
+* Eladio: 
+
+![](https://github.com/Obijuan/mynotes/raw/master/wiki/2019-05-06-icewindows/test-18.jpg)
+
 * Leo: Le sale un error
 
 ![](https://github.com/Obijuan/mynotes/raw/master/wiki/2019-05-06-icewindows/test-17.png)
