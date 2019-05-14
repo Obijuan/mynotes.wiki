@@ -1021,6 +1021,38 @@ Pruebas de Carlos en MAC: ¡¡FUNCIONA!!
 
 Faltan las pruebas de la gente de la lista, pero por mi parte ya se podría sacar una versión estable de system-tools para usarla desde apio
 
+## Martes 14-Mayo-2019
+
+Pruebas de la gente. Ximo, demócrito y Jose Pico: todo ok. Herramienta validada
+
+* Ximo
+
+![](https://github.com/Obijuan/mynotes/raw/master/wiki/2019-05-06-icewindows/test-14.jpg)
+
+* Demócrito
+
+![](https://github.com/Obijuan/mynotes/raw/master/wiki/2019-05-06-icewindows/test-15.png)
+
+* Jose Pico
+
+![](https://github.com/Obijuan/mynotes/raw/master/wiki/2019-05-06-icewindows/test-16.png)
+
+* Leo: Le sale un error
+
+![](https://github.com/Obijuan/mynotes/raw/master/wiki/2019-05-06-icewindows/test-17.png)
+
+ftdi_usb_get_strings failed: -7 (libusb_get_string_descriptor_ascii() failed)
+
+El error -7 de la función libusb_get_string_descriptor_ascii() se puede ver aquí:
+
+https://www.intra2net.com/en/developer/libftdi/documentation/group__libftdi.html#ga17e8eae09e58bd3bfeeab8decfce7fd9
+
+```
+-7	get product manufacturer failed 
+```
+
+No es el error que daba antes. El dispositivo lo ha abierto correctamente, sin embargo no ha sido capaz de obtener su cadena de identficación. Este bug no está relacionado con los duplicados. Además dice que el número de dispositivos encontrados es 1. Es otro bug diferente. Hay que investigarlo y saber maś del contexto
+
 ## Créditos y agradecimientos
 
 * **Jesús Arroyo**: Generación de lsusb, lsftdi y iceprog con libftdi-1.2 y libusb-1.0.23-rc para realizar las pruebas. ¡Gracias!
