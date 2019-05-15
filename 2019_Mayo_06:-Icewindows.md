@@ -1223,10 +1223,14 @@ OK!
 obijuan@Dagobah:~/develop/charliva/toolchain-icestorm$ bash build.sh linux_aarch64
 ...
 ```
+OK!
 
 ```
-windows_x86
+obijuan@Dagobah:~/develop/charliva/toolchain-icestorm$ bash build.sh windows_x86
+...
 ```
+
+
 
 ## Créditos y agradecimientos
 
