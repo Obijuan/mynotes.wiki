@@ -1106,6 +1106,12 @@ https://github.com/cavearr/toolchain-icestorm
 
 ¡Vamos a probarlos!
 
+#### Linux-64
+
+```
+obijuan@Dagobah:~/develop/charliva/toolchain-icestorm$ bash build.sh linux_x86_64
+...
+```
 
 
 
