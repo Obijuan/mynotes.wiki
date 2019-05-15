@@ -1203,7 +1203,13 @@ Cross-compilando para windows:
 obijuan@Dagobah:~/develop/charliva/toolchain-icestorm$ bash build.sh windows_amd64
 ...
 ```
+OK! Todos los paquetes se han generado correctamente. No los puedo probar hoy porque no tengo máquina windows aquí
 
+#### Resto de plataformas
+
+```
+obijuan@Dagobah:~/develop/charliva/toolchain-icestorm$ bash build.sh linux_i686
+```
 
 
 ## Créditos y agradecimientos
