@@ -1090,6 +1090,14 @@ Tengo pendiente probarlo en Windows (hoy no estoy en la uni y no tengo aquí el 
 He actualizado las instrucciones de la Alhambra-II, usando el ftdi_eeprom de apio:
 
 https://github.com/FPGAwars/Alhambra-II-FPGA/tree/master/ftdi-eeprom
+https://github.com/FPGAwars/icezum/tree/master/ftdi-eeprom
+
+Correo enviado a la lista solicitando más pruebas. Estas son las mías en Linux:
+
+![](https://github.com/Obijuan/mynotes/raw/master/wiki/2019-05-06-icewindows/test-19.png)
+
+![](https://github.com/Obijuan/mynotes/raw/master/wiki/2019-05-06-icewindows/test-20.png)
+
 
 ## Créditos y agradecimientos
 
