@@ -1217,8 +1217,16 @@ OK!
 obijuan@Dagobah:~/develop/charliva/toolchain-icestorm$ bash build.sh linux_armv7l
 ...
 ```
+OK!
 
+```
+obijuan@Dagobah:~/develop/charliva/toolchain-icestorm$ bash build.sh linux_aarch64
+...
+```
 
+```
+windows_x86
+```
 
 ## Créditos y agradecimientos
 
