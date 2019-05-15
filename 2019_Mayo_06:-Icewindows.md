@@ -1112,8 +1112,64 @@ https://github.com/cavearr/toolchain-icestorm
 obijuan@Dagobah:~/develop/charliva/toolchain-icestorm$ bash build.sh linux_x86_64
 ...
 ```
+OK! Ha compilado todo bien. Algunas pruebas:
 
+* Leer el identificador del chip de la A1:
+```
+obijuan@Dagobah:~/develop/charliva/toolchain-icestorm/_packages/build_linux_x86_64/toolchain-icestorm/bin$ ./iceprog -t
+init..
+cdone: high
+reset..
+cdone: low
+flash ID: 0x20 0xBA 0x16 0x10 0x00 0x00 0x23 0x54 0x82 0x46 0x13 0x00 0x47 0x00 0x08 0x19 0x01 0x16 0xA5 0xC9
+cdone: high
+Bye.
+```
 
+* Leer el id del chip de la A2:
+
+```
+obijuan@Dagobah:~/develop/charliva/toolchain-icestorm/_packages/build_linux_x86_64/toolchain-icestorm/bin$ ./iceprog -t
+init..
+cdone: high
+reset..
+cdone: low
+flash ID: 0xEF 0x40 0x16 0x00
+cdone: high
+Bye.
+```
+
+* Carga de un bitstream:
+
+```
+$ ./iceprog A2-user-test.bin 
+init..
+cdone: high
+reset..
+cdone: low
+flash ID: 0xEF 0x40 0x16 0x00
+file size: 135100
+erase 64kB sector at 0x000000..
+erase 64kB sector at 0x010000..
+erase 64kB sector at 0x020000..
+programming..
+reading..
+VERIFY OK
+cdone: high
+Bye.
+```
+
+* Versión de Yosys:
+
+```
+Yosys 0.8 (Apio build) (git sha1 39aed10, gcc 7.4.0-1ubuntu1~18.04 -fPIC -Os)
+```
+
+La que había antes era:
+
+```
+Yosys 0.8 (Apio build) (git sha1 40e220b, gcc 4.8.4-2ubuntu1~14.04.3 -fPIC -Os)
+```
 
 ## Créditos y agradecimientos
 
