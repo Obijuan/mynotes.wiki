@@ -1098,6 +1098,16 @@ Correo enviado a la lista solicitando más pruebas. Estas son las mías en Linux
 
 ![](https://github.com/Obijuan/mynotes/raw/master/wiki/2019-05-06-icewindows/test-20.png)
 
+### Toolchain-icestorm
+
+Carlos acaba de preparar una versión nueva de los scripts de compilación:
+
+https://github.com/cavearr/toolchain-icestorm
+
+¡Vamos a probarlos!
+
+
+
 
 ## Créditos y agradecimientos
 
