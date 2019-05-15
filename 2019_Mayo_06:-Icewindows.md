@@ -1057,6 +1057,37 @@ https://www.intra2net.com/en/developer/libftdi/documentation/group__libftdi.html
 
 No es el error que daba antes. El dispositivo lo ha abierto correctamente, sin embargo no ha sido capaz de obtener su cadena de identficación. Este bug no está relacionado con los duplicados. Además dice que el número de dispositivos encontrados es 1. Es otro bug diferente. Hay que investigarlo y saber maś del contexto
 
+## Martes 15-Mayo-2019
+
+Jesús acaba de liberar la versión de las system tools 1.1.1 de apio! Vamos a probarlo:
+
+* Actualización:
+
+```
+$ apio install system
+Installing system package:
+Download tools-system-linux_x86_64-1.1.1.tar.gz
+Downloading  [####################################]  100%
+Unpacking  [####################################]  100%
+Package 'system' has been successfully installed!
+
+$ apio system --lsftdi
+Number of FTDI devices found: 1
+Checking device: 0
+Manufacturer: Mareldem, Description: Alhambra II v1.0 - P01-005
+
+$ apio raw "ftdi_eeprom --read-eeprom Alhambra2.conf"
+
+FTDI eeprom generator v0.17
+(c) Intra2net AG and the libftdi developers <opensource@intra2net.com>
+FTDI read eeprom: 0
+EEPROM size: 256
+FTDI close: 0
+```
+
+Tengo pendiente probarlo en Windows (hoy no estoy en la uni y no tengo aquí el ordenador)
+
+
 ## Créditos y agradecimientos
 
 * **Jesús Arroyo**: Generación de lsusb, lsftdi y iceprog con libftdi-1.2 y libusb-1.0.23-rc para realizar las pruebas. ¡Gracias!
