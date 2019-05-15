@@ -1087,6 +1087,9 @@ FTDI close: 0
 
 Tengo pendiente probarlo en Windows (hoy no estoy en la uni y no tengo aquí el ordenador)
 
+He actualizado las instrucciones de la Alhambra-II, usando el ftdi_eeprom de apio:
+
+https://github.com/FPGAwars/Alhambra-II-FPGA/tree/master/ftdi-eeprom
 
 ## Créditos y agradecimientos
 
