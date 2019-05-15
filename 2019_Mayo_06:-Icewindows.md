@@ -1197,6 +1197,13 @@ He sintetizado y cargado un par de diseños y todo ok
 
 #### Windows-64
 
+Cross-compilando para windows:
+
+```
+obijuan@Dagobah:~/develop/charliva/toolchain-icestorm$ bash build.sh windows_amd64
+...
+```
+
 
 
 ## Créditos y agradecimientos
