@@ -1188,6 +1188,17 @@ $ apio raw yosys
 Yosys 0.8 (Apio build) (git sha1 39aed10, gcc 7.4.0-1ubuntu1~18.04 -fPIC -Os)
 ```
 
+Mejora para las pruebas lo he copiado directamente en la carpeta de icestudio:
+
+```
+/home/obijuan/.icestudio/apio/packages/toolchain-icestorm
+```
+He sintetizado y cargado un par de diseños y todo ok
+
+#### Windows-64
+
+
+
 ## Créditos y agradecimientos
 
 * **Jesús Arroyo**: Generación de lsusb, lsftdi y iceprog con libftdi-1.2 y libusb-1.0.23-rc para realizar las pruebas. ¡Gracias!
