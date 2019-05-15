@@ -1171,6 +1171,23 @@ La que había antes era:
 Yosys 0.8 (Apio build) (git sha1 40e220b, gcc 4.8.4-2ubuntu1~14.04.3 -fPIC -Os)
 ```
 
+* Arachne:
+
+```
+obijuan@Dagobah:~/develop/charliva/toolchain-icestorm/_packages/build_linux_x86_64/toolchain-icestorm/bin$ ./arachne-pnr -v
+arachne-pnr 0.1+ (git sha1 39aed10, g++ 7.4.0-1ubuntu1~18.04 -O2)
+```
+
+obijuan@Dagobah:~/develop/charliva/toolchain-icestorm/_packages/build_linux_x86_64/toolchain-icestorm/bin$ apio raw "arachne-pnr -v"
+arachne-pnr 0.1+ (git sha1 40e220b, g++ 4.8.4-2ubuntu1~14.04.3 -O2)
+
+Para probar a sintetizar con la nueva versión, he copiado todos los ejecutables en .apio/packages/toolchain-icestorm. Al ejecutar apio toma esas nuevas versiones:
+
+```
+$ apio raw yosys
+Yosys 0.8 (Apio build) (git sha1 39aed10, gcc 7.4.0-1ubuntu1~18.04 -fPIC -Os)
+```
+
 ## Créditos y agradecimientos
 
 * **Jesús Arroyo**: Generación de lsusb, lsftdi y iceprog con libftdi-1.2 y libusb-1.0.23-rc para realizar las pruebas. ¡Gracias!
