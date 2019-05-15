@@ -1209,7 +1209,15 @@ OK! Todos los paquetes se han generado correctamente. No los puedo probar hoy po
 
 ```
 obijuan@Dagobah:~/develop/charliva/toolchain-icestorm$ bash build.sh linux_i686
+...
 ```
+OK!
+
+```
+obijuan@Dagobah:~/develop/charliva/toolchain-icestorm$ bash build.sh linux_armv7l
+...
+```
+
 
 
 ## Créditos y agradecimientos
