@@ -1229,8 +1229,17 @@ OK!
 obijuan@Dagobah:~/develop/charliva/toolchain-icestorm$ bash build.sh windows_x86
 ...
 ```
+OK!
 
+## Martes 16-Mayo-2019
 
+### System-tools
+
+* **Demócrito**:
+
+![](https://github.com/Obijuan/mynotes/raw/master/wiki/2019-05-06-icewindows/test-21.png)
+
+Tiene las system-tools de apio funcionando al 100% en su windows!.  ¡¡¡uuuuueeeeee!!
 
 ## Créditos y agradecimientos
 
