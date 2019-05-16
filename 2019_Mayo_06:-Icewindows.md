@@ -1241,6 +1241,15 @@ OK!
 
 Tiene las system-tools de apio funcionando al 100% en su windows!.  ¡¡¡uuuuueeeeee!!
 
+* Jose Picó:
+
+Las pruebas importantes le función. La eeprom no porque no le reconoce apio raw
+
+![](https://github.com/Obijuan/mynotes/raw/master/wiki/2019-05-06-icewindows/test-22.png)  
+![](https://github.com/Obijuan/mynotes/raw/master/wiki/2019-05-06-icewindows/test-23.png)
+ 
+No aporta información sobre la versión de apio, pero el problema casi seguro es que no se ha actualizado a la última versión
+
 ## Créditos y agradecimientos
 
 * **Jesús Arroyo**: Generación de lsusb, lsftdi y iceprog con libftdi-1.2 y libusb-1.0.23-rc para realizar las pruebas. ¡Gracias!
