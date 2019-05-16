@@ -1256,6 +1256,10 @@ Hoy he podido hacer pruebas en el ordenador Windows de la Uni:
 
 Todo OK! :-)
 
+### Toolchain-icestorm
+
+Acabo de probar el iceprog en windows, en el usb que no funcionab, y ha cargado. Lo único es que, joder, va mucho más lento que en windows.... en fin... Al menos funciona
+
 ## Créditos y agradecimientos
 
 * **Jesús Arroyo**: Generación de lsusb, lsftdi y iceprog con libftdi-1.2 y libusb-1.0.23-rc para realizar las pruebas. ¡Gracias!
