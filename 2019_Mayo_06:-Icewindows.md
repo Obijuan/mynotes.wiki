@@ -1250,6 +1250,12 @@ Las pruebas importantes le función. La eeprom no porque no le reconoce apio raw
  
 No aporta información sobre la versión de apio, pero el problema casi seguro es que no se ha actualizado a la última versión
 
+Hoy he podido hacer pruebas en el ordenador Windows de la Uni:
+
+![](https://github.com/Obijuan/mynotes/raw/master/wiki/2019-05-06-icewindows/test-24.png)
+
+Todo OK! :-)
+
 ## Créditos y agradecimientos
 
 * **Jesús Arroyo**: Generación de lsusb, lsftdi y iceprog con libftdi-1.2 y libusb-1.0.23-rc para realizar las pruebas. ¡Gracias!
