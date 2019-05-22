@@ -1260,6 +1260,14 @@ Todo OK! :-)
 
 Acabo de probar el iceprog en windows, en el usb que no funcionab, y ha cargado. Lo único es que, joder, va mucho más lento que en windows.... en fin... Al menos funciona
 
+## Martes 22-Mayo-2019
+
+Ayer ya se sacó la versión final de las toolchain-icestorm. Para que funcione en Icestudio simplemente hay que actualizar la toolchain. Eladio lo ha probado desde Windows, y le ha funcionado perfectamente!!!
+
+En la lista han reportado que funciona bien Demócrito y Jose Picó.  A Eladio también le ha funcionado perfectamente
+
+
+
 ## Créditos y agradecimientos
 
 * **Jesús Arroyo**: Generación de lsusb, lsftdi y iceprog con libftdi-1.2 y libusb-1.0.23-rc para realizar las pruebas. ¡Gracias!
