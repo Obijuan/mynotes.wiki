@@ -1266,7 +1266,7 @@ Ayer ya se sacó la versión final de las toolchain-icestorm. Para que funcione 
 
 En la lista han reportado que funciona bien Demócrito y Jose Picó.  A Eladio también le ha funcionado perfectamente
 
-
+¡Bien! Lo he probado en el windows de la uni y todo OK!!!!  :-)
 
 ## Créditos y agradecimientos
 
