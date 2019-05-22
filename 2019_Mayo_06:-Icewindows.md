@@ -1268,6 +1268,8 @@ En la lista han reportado que funciona bien Demócrito y Jose Picó.  A Eladio t
 
 ¡Bien! Lo he probado en el windows de la uni y todo OK!!!!  :-)
 
+Esto log, lo damos por terminado, salvo que aparezcan problemas. Ya por fin, tenemos icestudio funcionando al 100% en las máquinas windows. Esto es un gran avance!!
+
 ## Créditos y agradecimientos
 
 * **Jesús Arroyo**: Generación de lsusb, lsftdi y iceprog con libftdi-1.2 y libusb-1.0.23-rc para realizar las pruebas. ¡Gracias!
