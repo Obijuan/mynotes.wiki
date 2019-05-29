@@ -111,6 +111,7 @@ Nuevo Roadmap:
 Vamos a trabajar con la placa [CAP1188 de Adafruit](https://learn.adafruit.com/adafruit-cap1188-breakout/overview) que es un lector de 8 pulsadores capacitivos por SPI (también por I2C)
 
 * [CAP1188 en Bricogeek](https://tienda.bricogeek.com/sensores-capacitivos/647-sensor-capacitivo-cap1188-i2c-spi.html)
+* [Datasheet CAP1188](https://cdn-shop.adafruit.com/datasheets/CAP1188.pdf)
 
 - [X] Soldar los pines del CAP1188
 - [ ] Ponerlo en marcha con Arduino
