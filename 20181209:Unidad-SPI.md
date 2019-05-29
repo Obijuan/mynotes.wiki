@@ -127,6 +127,18 @@ Vamos a trabajar con la placa [CAP1188 de Adafruit](https://learn.adafruit.com/a
 - [ ] Ejemplo. Que envíe de la alhambra al arduino
 - [ ] Ejemplo final que emule el CAP1188
 
+Ya está puesto en marcha con arduino, siguiendo las instrucciones de Adafruit. En la consola lo que aparece es:
+
+```
+CAP1188 test!
+Product ID: 0x50
+Manuf. ID: 0x5D
+Revision: 0x83
+CAP1188 found!
+```
+El product ID es super importante... es lo que me servirá en el futuro para hacer pruebas de comprobación de que el máster SPI en la FPGA está funcionando y que está legendo cosas coherentes (también cuando se pruebe con el I2C)
+
+
 
 # Créditos
 
