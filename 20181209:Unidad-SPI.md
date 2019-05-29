@@ -102,6 +102,27 @@ Y este es el **ejemplo de uso**:
 
 ![](https://github.com/Obijuan/mynotes/raw/master/wiki/2018-12-09-SPI/slave-2-02.png)
 
+# Log
+
+## Miércoles, 29-Mayo-2019
+
+Nuevo Roadmap:
+
+Vamos a trabajar con la placa CAP1188 de Adafruit que es un lector de 8 pulsadores capacitivos por SPI (también por I2C)
+
+- [ ] Soldar los pines del CAP1188
+- [ ] Ponerlo en marcha con Arduino
+- [ ] Realizar mediciones por el SPI mientras funciona
+- [ ] Hacer un ejemplo hola mundo (Arduino) desde cero para controlar el protocolo
+- [ ] Hacer el bloque receptor y comprobar si recibe bien los comandos
+- [ ] Meter el bloque transmisor para enviar el estado de los pulsadores de la Alhambra
+- [ ] Emular el protocolo completo, pero en la FPGA y con pulsadores externos/internos
+- [ ] Lograr que funcione con la biblioteca de Adafruit
+- [ ] Ejemplo. Con ese protocolo hacer ejemplo que reciba dato y saque por los LEDs
+- [ ] Ejemplo. Que envíe de la alhambra al arduino
+- [ ] Ejemplo final que emule el CAP1188
+
+
 # Créditos
 
 * Dibujo SVG de la cadena, Por [www.freepik.com](https://www.freepik.com/). Icon licensed by [Creative Commonts BY 3.0](http://creativecommons.org/licenses/by/3.0/) 
