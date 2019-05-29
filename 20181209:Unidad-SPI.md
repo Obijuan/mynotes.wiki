@@ -108,9 +108,9 @@ Y este es el **ejemplo de uso**:
 
 Nuevo Roadmap:
 
-Vamos a trabajar con la placa CAP1188 de Adafruit que es un lector de 8 pulsadores capacitivos por SPI (también por I2C)
+Vamos a trabajar con la placa [CAP1188 de Adafruit](https://learn.adafruit.com/adafruit-cap1188-breakout/overview) que es un lector de 8 pulsadores capacitivos por SPI (también por I2C)
 
-- [ ] Soldar los pines del CAP1188
+- [X] Soldar los pines del CAP1188
 - [ ] Ponerlo en marcha con Arduino
 - [ ] Realizar mediciones por el SPI mientras funciona
 - [ ] Hacer un ejemplo hola mundo (Arduino) desde cero para controlar el protocolo
