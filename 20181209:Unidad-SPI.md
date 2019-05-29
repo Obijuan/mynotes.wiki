@@ -113,6 +113,7 @@ Vamos a trabajar con la placa [CAP1188 de Adafruit](https://learn.adafruit.com/a
 * [CAP1188 en Bricogeek](https://tienda.bricogeek.com/sensores-capacitivos/647-sensor-capacitivo-cap1188-i2c-spi.html)
 * [Datasheet CAP1188](https://cdn-shop.adafruit.com/datasheets/CAP1188.pdf)
 * [Adafruit cap1188 github repo](https://github.com/adafruit/Adafruit_CAP1188_Library)
+* [Cableado SPI Arduino](https://www.arduino.cc/en/Reference/SPI)
 
 - [X] Soldar los pines del CAP1188
 - [ ] Ponerlo en marcha con Arduino
