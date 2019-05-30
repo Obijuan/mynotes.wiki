@@ -117,8 +117,8 @@ Vamos a trabajar con la placa [CAP1188 de Adafruit](https://learn.adafruit.com/a
 
 - [X] Soldar los pines del CAP1188
 - [X] Ponerlo en marcha con Arduino
-- [ ] Realizar mediciones por el SPI mientras funciona
-- [ ] Hacer un ejemplo hola mundo (Arduino) desde cero para controlar el protocolo
+- [X] Realizar mediciones por el SPI mientras funciona
+- [X] Hacer un ejemplo hola mundo (Arduino) desde cero para controlar el protocolo
 - [ ] Hacer el bloque receptor y comprobar si recibe bien los comandos
 - [ ] Meter el bloque transmisor para enviar el estado de los pulsadores de la Alhambra
 - [ ] Emular el protocolo completo, pero en la FPGA y con pulsadores externos/internos
