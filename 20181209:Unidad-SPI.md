@@ -142,7 +142,7 @@ El product ID es super importante... es lo que me servirá en el futuro para hac
 
 Ya tengo un programa hola mundo que lee del Product ID del CAP1188 desde Arduino:
 
-```
+```c++
 #include <Wire.h>
 #include <SPI.h>
 #include <Adafruit_CAP1188.h>
