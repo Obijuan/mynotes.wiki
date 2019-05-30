@@ -216,6 +216,7 @@ He realizado las mediciones con el analizador lógico:
 
 ![](https://github.com/Obijuan/mynotes/raw/master/wiki/2018-12-09-SPI/cap1188-01.png)
 
+Voy a seguir haciendo las pruebas aquí, pero los ejemplos los voy a colocar ya en la carpeta del Cuadernot técnico 5
 
 
 # Créditos
