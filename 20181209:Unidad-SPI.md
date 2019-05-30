@@ -138,6 +138,84 @@ CAP1188 found!
 ```
 El product ID es super importante... es lo que me servirá en el futuro para hacer pruebas de comprobación de que el máster SPI en la FPGA está funcionando y que está legendo cosas coherentes (también cuando se pruebe con el I2C)
 
+## Jueves 30-Mayo-2019
+
+Ya tengo un programa hola mundo que lee del Product ID del CAP1188 desde Arduino:
+
+```
+#include <Wire.h>
+#include <SPI.h>
+#include <Adafruit_CAP1188.h>
+
+// Reset Pin is used for I2C or SPI
+#define CAP1188_RESET  9
+
+// CS pin is used for software or hardware SPI
+#define CAP1188_CS  10
+
+// These are defined for software SPI, for hardware SPI, check your 
+// board's SPI pins in the Arduino documentation
+#define CAP1188_MOSI  11
+#define CAP1188_MISO  12
+#define CAP1188_CLK  13
+
+
+// Or... Hardware SPI, CS pin & reset pin 
+Adafruit_CAP1188 cap = Adafruit_CAP1188(CAP1188_CS, CAP1188_RESET);
+
+uint8_t get_product_id() 
+{
+  //-- Read Product. id
+  digitalWrite(CAP1188_CS, LOW);
+  SPI.transfer(0x7D); //-- Set Address
+  SPI.transfer(0xFD); //-- Product ID
+  digitalWrite(CAP1188_CS, HIGH);
+  digitalWrite(CAP1188_CS, LOW);
+  SPI.transfer(0x7F); //-- READ
+  uint8_t reply = SPI.transfer(0x00); //--- xx
+
+
+  //-- Desactivar SS
+  digitalWrite(CAP1188_CS, HIGH);
+  return reply;
+}
+
+
+void setup() {
+  Serial.begin(9600);
+  Serial.println("CAP1188 test!");
+
+  //-- Inicializar SPI
+  SPI.begin();
+  SPI.beginTransaction (SPISettings (2000000, MSBFIRST, SPI_MODE0));
+
+  //-- Reset chip
+  pinMode(CAP1188_RESET, OUTPUT);
+  digitalWrite(CAP1188_RESET, LOW);
+  delay(100);
+  digitalWrite(CAP1188_RESET, HIGH);
+  delay(100);
+  digitalWrite(CAP1188_RESET, LOW);
+  delay(100);
+
+  uint8_t prodid = get_product_id();
+  Serial.print("Product ID: 0x");
+  Serial.println(prodid, HEX);
+}
+
+void loop() {
+   uint8_t prodid = get_product_id();
+  //Serial.print("Product ID: 0x");
+  //Serial.println(prodid, HEX);
+  delay(500);
+}
+
+```
+
+He realizado las mediciones con el analizador lógico:
+
+![](https://github.com/Obijuan/mynotes/raw/master/wiki/2018-12-09-SPI/cap1188-01.png)
+
 
 
 # Créditos
