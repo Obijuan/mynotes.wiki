@@ -116,7 +116,7 @@ Vamos a trabajar con la placa [CAP1188 de Adafruit](https://learn.adafruit.com/a
 * [Cableado SPI Arduino](https://www.arduino.cc/en/Reference/SPI)
 
 - [X] Soldar los pines del CAP1188
-- [ ] Ponerlo en marcha con Arduino
+- [X] Ponerlo en marcha con Arduino
 - [ ] Realizar mediciones por el SPI mientras funciona
 - [ ] Hacer un ejemplo hola mundo (Arduino) desde cero para controlar el protocolo
 - [ ] Hacer el bloque receptor y comprobar si recibe bien los comandos
