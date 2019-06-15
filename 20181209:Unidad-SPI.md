@@ -218,6 +218,9 @@ He realizado las mediciones con el analizador lógico:
 
 Voy a seguir haciendo las pruebas aquí, pero los ejemplos los voy a colocar ya en la carpeta del Cuadernot técnico 5
 
+## Sábado 15-Jun-2019
+
+El esclavo ya está terminado y documentado en el CT5. Voy a empezar a hacer pruebas con el máster
 
 # Créditos
 
