@@ -226,6 +226,8 @@ Lo primero que necesitamos es generar una señal de reloj de 2Mhz, para las prue
 
 Para generar una señal de 2Mhz significa un periodo de 6 ticks (porque el reloj del sistema es de 12Mhz: 6 * 2 = 12). Lo que significa que la señal tiene que estar 3 ciclos a nivel bajo y 3 ciclos a nivel alto. Será lo primero que hagamos. Y lo medimos con el analizador
 
+![](https://github.com/Obijuan/mynotes/raw/master/wiki/2018-12-09-SPI/sclk-01.png)
+
 # Créditos
 
 * Dibujo SVG de la cadena, Por [www.freepik.com](https://www.freepik.com/). Icon licensed by [Creative Commonts BY 3.0](http://creativecommons.org/licenses/by/3.0/) 
