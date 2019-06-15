@@ -244,6 +244,8 @@ Ahora quitamos el arduino y ponemos una Alhambra-II para que haga de máster. Em
 
 Ya tengo un máster mínimo, que realiza transacciones con el spi esclavo. Las pruebas funciones, pero.... puntualmente he detectado error en la transmisión. En lo que le llega al esclavo a veces hay algo mal. La recepción parece ir muy bien. Tendré que observarlo con más detenimiento. De momento sigo avanzando
 
+Tengo el componente serialize-2 que secuencializa dos valores de 8 bits que le llegan en paralelo. Primero saca uno y luego otro. Lo componemos con el spi-máster y tenemos un circuito que envía comandos con sintáxis: <cmd><val>
+
 
 
 # Créditos
