@@ -238,6 +238,10 @@ Y al medirlo con el analizador comprobamos que efectivamente su frecuencia es de
 
 He creado un primer componente Heart-2Mhz que está en Varios/SPI/SPI-máster de la colección Jedi. Cada vez que se le envía el tic de start, genera 8 pulsos de reloj (Tanco tics como pulsos cuadrados). Lo he medido con el analizador y funciona perfectamente. Tanto la frecuencia como las señales de busy y done. También pasa correctamente la prueba de la realimentación
 
+Ya tengo hechos los dos bloues spi esclavos de test. Están en Varios/SPI/Spi-slave/spi-slave-test1 y spi-slave-test2. Ambos se han comprobado con arduino. Funcionan perfectamente
+
+Ahora quitamos el arduino y ponemos una Alhambra-II para que haga de máster. Empezamos con las pruebas con el spi-slave-test1, para tener un en el que esté comprobado que el nivel físico funciona
+
 # Créditos
 
 * Dibujo SVG de la cadena, Por [www.freepik.com](https://www.freepik.com/). Icon licensed by [Creative Commonts BY 3.0](http://creativecommons.org/licenses/by/3.0/) 
