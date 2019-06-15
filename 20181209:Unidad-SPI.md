@@ -242,6 +242,10 @@ Ya tengo hechos los dos bloues spi esclavos de test. Están en Varios/SPI/Spi-sl
 
 Ahora quitamos el arduino y ponemos una Alhambra-II para que haga de máster. Empezamos con las pruebas con el spi-slave-test1, para tener un en el que esté comprobado que el nivel físico funciona
 
+Ya tengo un máster mínimo, que realiza transacciones con el spi esclavo. Las pruebas funciones, pero.... puntualmente he detectado error en la transmisión. En lo que le llega al esclavo a veces hay algo mal. La recepción parece ir muy bien. Tendré que observarlo con más detenimiento. De momento sigo avanzando
+
+
+
 # Créditos
 
 * Dibujo SVG de la cadena, Por [www.freepik.com](https://www.freepik.com/). Icon licensed by [Creative Commonts BY 3.0](http://creativecommons.org/licenses/by/3.0/) 
