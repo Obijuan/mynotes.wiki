@@ -222,6 +222,10 @@ Voy a seguir haciendo las pruebas aquí, pero los ejemplos los voy a colocar ya 
 
 El esclavo ya está terminado y documentado en el CT5. Voy a empezar a hacer pruebas con el máster
 
+Lo primero que necesitamos es generar una señal de reloj de 2Mhz, para las pruebas. Más adelante lo generalizaremos para hacerlo que sea paramétrico. La polaridad del reloj es en realidad una señal negada o no, según CPOL. Hay información muy buena en [este enlace](http://dlnware.com/theory/SPI-Transfer-Modes)
+
+Para generar una señal de 2Mhz significa un periodo de 6 ticks (porque el reloj del sistema es de 12Mhz: 6 * 2 = 12). Lo que significa que la señal tiene que estar 3 ciclos a nivel bajo y 3 ciclos a nivel alto. Será lo primero que hagamos. Y lo medimos con el analizador
+
 # Créditos
 
 * Dibujo SVG de la cadena, Por [www.freepik.com](https://www.freepik.com/). Icon licensed by [Creative Commonts BY 3.0](http://creativecommons.org/licenses/by/3.0/) 
