@@ -246,6 +246,7 @@ Ya tengo un máster mínimo, que realiza transacciones con el spi esclavo. Las p
 
 Tengo el componente serialize-2 que secuencializa dos valores de 8 bits que le llegan en paralelo. Primero saca uno y luego otro. Lo componemos con el spi-máster y tenemos un circuito que envía comandos con sintáxis: <cmd><val>
 
+Comprobado y funciona! Le enviamos el comando SAP y una direccion. En el esclavo está grabado un circuito que saca la dirección por los leds, para comprobar que está funcionando...
 
 
 # Créditos
