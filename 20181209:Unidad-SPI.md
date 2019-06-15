@@ -236,6 +236,8 @@ Y al medirlo con el analizador comprobamos que efectivamente su frecuencia es de
 
 ¡Ya tenemos reloj para hacer las pruebas del SPI!
 
+He creado un primer componente Heart-2Mhz que está en Varios/SPI/SPI-máster de la colección Jedi. Cada vez que se le envía el tic de start, genera 8 pulsos de reloj (Tanco tics como pulsos cuadrados). Lo he medido con el analizador y funciona perfectamente. Tanto la frecuencia como las señales de busy y done. También pasa correctamente la prueba de la realimentación
+
 # Créditos
 
 * Dibujo SVG de la cadena, Por [www.freepik.com](https://www.freepik.com/). Icon licensed by [Creative Commonts BY 3.0](http://creativecommons.org/licenses/by/3.0/) 
