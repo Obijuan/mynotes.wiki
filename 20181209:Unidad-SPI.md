@@ -249,6 +249,19 @@ Tengo el componente serialize-2 que secuencializa dos valores de 8 bits que le l
 Comprobado y funciona! Le enviamos el comando SAP y una direccion. En el esclavo está grabado un circuito que saca la dirección por los leds, para comprobar que está funcionando...
 
 
+## Lunes, 17-Jun-Jun-2019
+
+Al juntar el máster FPGA con el esclavo FPGA (test1), he detectado que a veces se reciben cosas incorrectas en los LEDs. No tengo claro a qué es debido. Puede ser problema del máster, o tal vez del slave. El roadmap para arreglarlo es el siguiente:
+
+- [ ]  Usar arduino como master. Meter slave-test1 en la FPGA esclava. Hacer un bucle principal que envie todo el rato el mismo valor. Comprobar si el efecto está o no. Probar con el ss siempre a 0
+- [ ]  Medir con el analizador en el esclavo, pero los pines mosi y sclk una vez sincronizados
+- [ ]  Conectar el master FPGA y repetir el experimentoo. El efecto en principio debería estar
+- [ ] Medir con el analizdor en el esclavo, igual que antes
+- [ ] Comprobar qué hay de diferente en las mediciones de un caso y otro
+- [ ] Modificar el maestro para que el cronograma sea lo más parecido posible al anterior
+- [ ] ¿¿Se ha solucioando??
+
+
 # Créditos
 
 * Dibujo SVG de la cadena, Por [www.freepik.com](https://www.freepik.com/). Icon licensed by [Creative Commonts BY 3.0](http://creativecommons.org/licenses/by/3.0/) 
