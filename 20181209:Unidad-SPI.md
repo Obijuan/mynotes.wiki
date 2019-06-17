@@ -260,12 +260,17 @@ Al juntar el máster FPGA con el esclavo FPGA (test1), he detectado que a veces 
 - [ ] Comprobar qué hay de diferente en las mediciones de un caso y otro
 - [ ] Modificar el maestro para que el cronograma sea lo más parecido posible al anterior
 - [ ] ¿¿Se ha solucioando??
+ 
+Antes de afrontar ese roadmap (aquí no tengo el analizador), he estado haciendo pruebas de lectura del identificador de la flash... ¡Ya lo tengo! :-)
+
+Hay que usar el programa serial-spi-test-flash-memory-01.ice. Desde un terminal que permita enviar en hex, como el script comunicator, se envía primero el comando **0xab** para despertar a la flash. Luego se envía el **0x9f** 0x00 0x00 0x00 0x00 para leer 4 bytes del ID. En el terminal lo vemos correctamente!!!! :-)
+
+
 
 
 # Créditos
 
 * Dibujo SVG de la cadena, Por [www.freepik.com](https://www.freepik.com/). Icon licensed by [Creative Commonts BY 3.0](http://creativecommons.org/licenses/by/3.0/) 
-
-
+* Memoria flash. Basado en el trabajo de Juanma Rico (https://groups.google.com/forum/#!topic/fpga-wars-explorando-el-lado-libre/El39dfgeR08)
 
 
