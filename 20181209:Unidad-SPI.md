@@ -265,8 +265,11 @@ Antes de afrontar ese roadmap (aquí no tengo el analizador), he estado haciendo
 
 Hay que usar el programa serial-spi-test-flash-memory-01.ice. Desde un terminal que permita enviar en hex, como el script comunicator, se envía primero el comando **0xab** para despertar a la flash. Luego se envía el **0x9f** 0x00 0x00 0x00 0x00 para leer 4 bytes del ID. En el terminal lo vemos correctamente!!!! :-)
 
+## Jueves, 20-Junio-2019
 
-
+* Probar el nuevo corazón de 2Mhz, que saca los tics de subida y bajada
+* Medirlo con el analizador, para verifcar que todas las señales están bien, y dejarlo documentado
+* Modicar el spi máster para que los datos del MOSI se desplacen en el flanco de bajada
 
 # Créditos
 
