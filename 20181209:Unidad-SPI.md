@@ -330,6 +330,19 @@ ACK CMD SPI interface Error! END
 
 Ahora voy a conectar la cámara a ver si detecta algo. Yo de momento sólo estoy interesado en la comunicación spi de bajo nivel
 
+He cableado la cámara, y ahora obtendo:
+
+```
+ACK CMD ArduCAM Start! END
+ACK CMD SPI interface OK. END
+ACK CMD Can't find OV2640 module! END
+```
+En cualquier caso, algo sí ha leido bien... me voy a centrar en eso...
+
+Tiene un registro de test. El software escribe primero un valor en él: 0x55 y luego lo leer para ver si es lo mismo. Es una tecnica de comprobación del cableado interesante.
+
+
+
 # Créditos
 
 * Dibujo SVG de la cadena, Por [www.freepik.com](https://www.freepik.com/). Icon licensed by [Creative Commonts BY 3.0](http://creativecommons.org/licenses/by/3.0/) 
