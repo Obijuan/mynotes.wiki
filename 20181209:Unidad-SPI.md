@@ -316,6 +316,19 @@ Esta es la cámara que he comprado: [Arducam 2MP](https://www.robotshop.com/es/e
 * Sensor de imagen de 2MP OV2640
 * Todos los ejemplos están el [este repo en github](https://github.com/arducam)
 
+Sin conectar la cámara, he configurado las bibliotecas de arducam. En el fichero memorysaver.h he descomentado estas líneas:
+
+#define OV2640_MINI_2MP
+
+#define OV2640_CAM
+
+Todas las demás están comentadas. He cargado el ejemplo examples/arducam/mini/Arducam_mini_lowpoerMode
+
+He configurado el scriptcomunicator a la velocidad custom de 921600 baudios. En la pestaña ascii aparece esto:
+
+ACK CMD SPI interface Error! END
+
+Ahora voy a conectar la cámara a ver si detecta algo. Yo de momento sólo estoy interesado en la comunicación spi de bajo nivel
 
 # Créditos
 
