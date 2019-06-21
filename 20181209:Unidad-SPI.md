@@ -351,7 +351,7 @@ Todos los periféricos que tengo son modo0. Es el que voy a documentar de moment
 
 Si es modo cero, ya podría probar este mismo registro de TEST con el master en la FPGA....
 
-
+OK. Con el serial-spi-test4 consigo escribir un valor en el registro de test, y volver a leer desde la FPGA!!!!!!
 
 # Créditos
 
