@@ -272,7 +272,7 @@ Hay que usar el programa serial-spi-test-flash-memory-01.ice. Desde un terminal 
 - [x] Medirlo con el analizador, para verifcar que todas las señales están bien, y dejarlo documentado
 - [x] Modicar el spi máster para que los datos del MOSI se desplacen en el flanco de bajada
 
-## Jueves, 21-Junio-2019
+## Viernes, 21-Junio-2019
 
 Vamos a realizar mediciones del spi máster. Aunque este spi máster funciona bien con la memoria flash y el display 7seg spi, no va bien con el esclavo en la fpga y es proque estoy violando alguna especificacion. Hay que encontrarlo
 
@@ -307,7 +307,12 @@ Comprobado que la memoria flash se lee correctamente!
 
 El spi modo 0 lo damos por controlado! (el nivel físico!). Queda por aprender a manejar el modo 1, que es igual pero las capturas se hacen en el flanco de bajada. Lo que lo hace un poco más complicado es que en el flanco de subida es cuando se envía la información. En el primer flanco de todos debe estar disponible el dato (cargado en el registro), pero en los siguientes se debe desplazar....
 
-Se me acaba de ocurrir una forma sencilla de solucionarlo...
+Se me acaba de ocurrir una forma sencilla de solucionarlo... El modo 1 es importante porque lo usa la cámara SPI. Así que vamos intentar poner en marcha primero la cámara, o por lo menos ser capaces de leer algo de ella, y luego lo implementamos en la FPGA
+
+### Cámara SPI
+
+
+
 
 # Créditos
 
