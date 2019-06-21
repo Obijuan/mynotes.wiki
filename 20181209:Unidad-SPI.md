@@ -270,7 +270,7 @@ Hay que usar el programa serial-spi-test-flash-memory-01.ice. Desde un terminal 
 - [x] Realizar una medicion del spi maestro actual. Compararlo con los cronogramas de [SPI transfer modes](http://dlnware.com/theory/SPI-Transfer-Modes)
 - [x] Probar el nuevo corazón de 2Mhz, que saca los tics de subida y bajada
 - [x] Medirlo con el analizador, para verifcar que todas las señales están bien, y dejarlo documentado
-* Modicar el spi máster para que los datos del MOSI se desplacen en el flanco de bajada
+- [x] Modicar el spi máster para que los datos del MOSI se desplacen en el flanco de bajada
 
 ## Jueves, 21-Junio-2019
 
@@ -300,7 +300,7 @@ Ya he modificado el spi-master con el nuevo reloj, y sacando los datos en el fla
 
 ![](https://github.com/Obijuan/mynotes/raw/master/wiki/2018-12-09-SPI/master-test-05.png)
 
-
+Tengo que probar que sigue funcionando bien con la flash y el display de 7 segmentos. En el cronograma se ve que el esclavo viola especificaciones. Eso lo solucionaré, pero de momento voy a por el maestro
 
 
 # Créditos
