@@ -311,7 +311,10 @@ Se me acaba de ocurrir una forma sencilla de solucionarlo... El modo 1 es import
 
 ### Cámara SPI
 
+Esta es la cámara que he comprado: [Arducam 2MP](https://www.robotshop.com/es/es/modulo-protector-mini-camara-arducam-con-2-mp-para-arduino.html)
 
+* Sensor de imagen de 2MP OV2640
+* Todos los ejemplos están el [este repo en github](https://github.com/arducam)
 
 
 # Créditos
