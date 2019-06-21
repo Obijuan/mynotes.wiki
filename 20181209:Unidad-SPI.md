@@ -284,7 +284,13 @@ Seegún las especificaciones, en el modo 0, los datos deben ser estables cuando 
 
 Para cambiarlo lo primero que necesitamos es el nuevo circuito de reloj, que genere tics tanto en los flancos de subido como en los de bajada, y medirlo
 
+Este es el circuito para probar. Al apretar el pulsador se emiten los 8 pulsos de la señal de reloj
 
+![](https://github.com/Obijuan/mynotes/raw/master/wiki/2018-12-09-SPI/master-test-02.png)
+
+Y esta es la medición, donde se comprueba que funciona perfectamente:
+
+![](https://github.com/Obijuan/mynotes/raw/master/wiki/2018-12-09-SPI/master-test-03.png)
 
 # Créditos
 
