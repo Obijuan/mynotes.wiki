@@ -267,6 +267,7 @@ Hay que usar el programa serial-spi-test-flash-memory-01.ice. Desde un terminal 
 
 ## Jueves, 20-Junio-2019
 
+* Realizar una medicion del spi maestro actual. Compararlo con los cronogramas de [SPI transfer modes](http://dlnware.com/theory/SPI-Transfer-Modes)
 * Probar el nuevo corazón de 2Mhz, que saca los tics de subida y bajada
 * Medirlo con el analizador, para verifcar que todas las señales están bien, y dejarlo documentado
 * Modicar el spi máster para que los datos del MOSI se desplacen en el flanco de bajada
