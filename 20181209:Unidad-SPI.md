@@ -303,6 +303,7 @@ Ya he modificado el spi-master con el nuevo reloj, y sacando los datos en el fla
 Tengo que probar que sigue funcionando bien con la flash y el display de 7 segmentos. En el cronograma se ve que el esclavo viola especificaciones. Eso lo solucionaré, pero de momento voy a por el maestro
 
 Comprobado que con el display de 7 segmentos va bien: OK!  
+Comprobado que la memoria flash se lee correctamente!
 
 
 # Créditos
