@@ -278,6 +278,11 @@ Vamos a realizar mediciones del spi máster. Aunque este spi máster funciona bi
 
 En la FPGA esclava cargamos el circuito **spi-slave-test-1.ice** y en la otra el **serial-spi-test1.ice**. Conectamos el analizador
 
+![](https://github.com/Obijuan/mynotes/raw/master/wiki/2018-12-09-SPI/master-test-01.png)
+
+Seegún las especificaciones, en el modo 0, los datos deben ser estables cuando el reloj está a 1 y pueden cambiar cuando está a 0. Esto vemos que no se cumple. La señal MOSI cambia cuando sclk es 1. Y en el esclavo también ocurre, aunque por muy poco. El esclavo de momento no lo tocamos, pero el maestro claramente hay que cambiarlo
+
+
 
 
 # Créditos
