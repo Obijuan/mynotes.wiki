@@ -296,6 +296,11 @@ Se ven los 8 pulsos del reloj, los tics correspondientes a los flancos de subida
 
 ![](https://github.com/Obijuan/mynotes/raw/master/wiki/2018-12-09-SPI/master-test-04.png)
 
+Ya he modificado el spi-master con el nuevo reloj, y sacando los datos en el flanco de baja. ¡¡Ahora se comunica perfecto con el spi-esclavo en la FPGA!!!!
+
+![](https://github.com/Obijuan/mynotes/raw/master/wiki/2018-12-09-SPI/master-test-05.png)
+
+
 
 
 # Créditos
