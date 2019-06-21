@@ -272,6 +272,14 @@ Hay que usar el programa serial-spi-test-flash-memory-01.ice. Desde un terminal 
 * Medirlo con el analizador, para verifcar que todas las señales están bien, y dejarlo documentado
 * Modicar el spi máster para que los datos del MOSI se desplacen en el flanco de bajada
 
+## Jueves, 21-Junio-2019
+
+Vamos a realizar mediciones del spi máster. Aunque este spi máster funciona bien con la memoria flash y el display 7seg spi, no va bien con el esclavo en la fpga y es proque estoy violando alguna especificacion. Hay que encontrarlo
+
+En la FPGA esclava cargamos el circuito **spi-slave-test-1.ice** y en la otra el **serial-spi-test1.ice**. Conectamos el analizador
+
+
+
 # Créditos
 
 * Dibujo SVG de la cadena, Por [www.freepik.com](https://www.freepik.com/). Icon licensed by [Creative Commonts BY 3.0](http://creativecommons.org/licenses/by/3.0/) 
