@@ -343,6 +343,8 @@ Tiene un registro de test. El software escribe primero un valor en él: 0x55 y l
 
 Ya tengo el software mínimo que hace transacciones en el SPI de la camara. Toca realizar mediciones
 
+He hecho las mediciones y el spi está trabajando en el modo 0. La polaridad es la misma que en todos los ejemplos usados hasta ahora. En el código de arduino usan ese mismo modo también (no veo que cambien la polaridad en ningún momento...)
+
 
 # Créditos
 
