@@ -292,6 +292,12 @@ Y esta es la medición, donde se comprueba que funciona perfectamente:
 
 ![](https://github.com/Obijuan/mynotes/raw/master/wiki/2018-12-09-SPI/master-test-03.png)
 
+Se ven los 8 pulsos del reloj, los tics correspondientes a los flancos de subida y bajada, la señal de done y la de busy. La frecuencia es exactamente de 2Mhz:
+
+![](https://github.com/Obijuan/mynotes/raw/master/wiki/2018-12-09-SPI/master-test-04.png)
+
+
+
 # Créditos
 
 * Dibujo SVG de la cadena, Por [www.freepik.com](https://www.freepik.com/). Icon licensed by [Creative Commonts BY 3.0](http://creativecommons.org/licenses/by/3.0/) 
