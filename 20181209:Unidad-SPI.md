@@ -282,6 +282,7 @@ En la FPGA esclava cargamos el circuito **spi-slave-test-1.ice** y en la otra el
 
 Seegún las especificaciones, en el modo 0, los datos deben ser estables cuando el reloj está a 1 y pueden cambiar cuando está a 0. Esto vemos que no se cumple. La señal MOSI cambia cuando sclk es 1. Y en el esclavo también ocurre, aunque por muy poco. El esclavo de momento no lo tocamos, pero el maestro claramente hay que cambiarlo
 
+Para cambiarlo lo primero que necesitamos es el nuevo circuito de reloj, que genere tics tanto en los flancos de subido como en los de bajada
 
 
 
