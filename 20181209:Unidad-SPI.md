@@ -341,6 +341,7 @@ En cualquier caso, algo sí ha leido bien... me voy a centrar en eso...
 
 Tiene un registro de test. El software escribe primero un valor en él: 0x55 y luego lo leer para ver si es lo mismo. Es una tecnica de comprobación del cableado interesante.
 
+Ya tengo el software mínimo que hace transacciones en el SPI de la camara. Toca realizar mediciones
 
 
 # Créditos
