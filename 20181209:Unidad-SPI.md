@@ -353,6 +353,8 @@ Si es modo cero, ya podría probar este mismo registro de TEST con el master en 
 
 OK. Con el serial-spi-test4 consigo escribir un valor en el registro de test, y volver a leer desde la FPGA!!!!!!
 
+El cuadérno técnico ya se puede empezar por tanto... sólo voy a usar el modo 0 y una velocidad de 2MHZ. En futuros cuadernos técnicos haremos cosas diferentes (los otros modos), pero de momento solo usaremos el modo 0
+
 # Créditos
 
 * Dibujo SVG de la cadena, Por [www.freepik.com](https://www.freepik.com/). Icon licensed by [Creative Commonts BY 3.0](http://creativecommons.org/licenses/by/3.0/) 
