@@ -345,7 +345,13 @@ Ya tengo el software mínimo que hace transacciones en el SPI de la camara. Toca
 
 He hecho las mediciones y el spi está trabajando en el modo 0. La polaridad es la misma que en todos los ejemplos usados hasta ahora. En el código de arduino usan ese mismo modo también (no veo que cambien la fase en ningún momento...). Igual es algo que se puede configurar en la propia cámara...
 
-La frecuencia de la señal de reloj es de 4Mhz. 
+La frecuencia de la señal de reloj es de 4Mhz. He cambiado a 2Mhz y también funciona claro. He probado desde arduino con el modo1, y ya no lee bien, por lo que es modo0. En el datasheet pone otra cosa, pero debe ser de otro modelo o vete tú a saber....
+
+Todos los periféricos que tengo son modo0. Es el que voy a documentar de momento
+
+Si es modo cero, ya podría probar este mismo registro de TEST con el master en la FPGA....
+
+
 
 # Créditos
 
