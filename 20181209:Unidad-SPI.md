@@ -305,6 +305,9 @@ Tengo que probar que sigue funcionando bien con la flash y el display de 7 segme
 Comprobado que con el display de 7 segmentos va bien: OK!  
 Comprobado que la memoria flash se lee correctamente!
 
+El spi modo 0 lo damos por controlado! (el nivel físico!). Queda por aprender a manejar el modo 1, que es igual pero las capturas se hacen en el flanco de bajada. Lo que lo hace un poco más complicado es que en el flanco de subida es cuando se envía la información. En el primer flanco de todos debe estar disponible el dato (cargado en el registro), pero en los siguientes se debe desplazar....
+
+Se me acaba de ocurrir una forma sencilla de solucionarlo...
 
 # Créditos
 
