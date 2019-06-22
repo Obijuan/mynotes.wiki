@@ -361,6 +361,12 @@ Lo siguiente que voy a hacer es arreglar el spi esclavo para que funcione bien, 
 
 El esclavo está hecho para trabajar a 2 Mhz. Eso significa que hay 3 pulsos de reloj del sistema hasta que llega el siguiente flanco. Para lograr que se envíen los datos en flanco de bajada, hay que tomar como referencia el flanco de subida y dejar pasar 3 ciclos. 2 de esos ciclos son de sincronizacion
 
+Ya está modificado y ahora ya sí cumple especificaciones. El único inconveniente es que está diseñado para 2Mhz. Por eso he esta versión del esclavo se llama spi-slave-mode0-2mhz
+
+Probado con los ejemplos 1-4 del spi de la colección Jedi. Usando arduino de Maestro: OK!
+
+
+
 # Créditos
 
 * Dibujo SVG de la cadena, Por [www.freepik.com](https://www.freepik.com/). Icon licensed by [Creative Commonts BY 3.0](http://creativecommons.org/licenses/by/3.0/) 
