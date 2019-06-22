@@ -357,6 +357,10 @@ El cuadérno técnico ya se puede empezar por tanto... sólo voy a usar el modo 
 
 Lo siguiente que voy a hacer es arreglar el spi esclavo para que funcione bien, cumpliendo especificaciones
 
+## Sábado, 22-Junio-2019
+
+El esclavo está hecho para trabajar a 2 Mhz. Eso significa que hay 3 pulsos de reloj del sistema hasta que llega el siguiente flanco. Para lograr que se envíen los datos en flanco de bajada, hay que tomar como referencia el flanco de subida y dejar pasar 3 ciclos. 2 de esos ciclos son de sincronizacion
+
 # Créditos
 
 * Dibujo SVG de la cadena, Por [www.freepik.com](https://www.freepik.com/). Icon licensed by [Creative Commonts BY 3.0](http://creativecommons.org/licenses/by/3.0/) 
