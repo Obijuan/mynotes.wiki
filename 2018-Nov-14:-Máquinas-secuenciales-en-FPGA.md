@@ -174,6 +174,9 @@ Las máquinas se **combinan** entre ellas mediante **tres operaciones**
 * **Paralelización**. Las máquinas funcionan en paralelo, a la vez
 * **Composición**: Es el equivalente a la llamada a una función en software. La máquina ejecuta la acción i y lo comunica por su salida **exec**. Se queda esperando a recibir un tic por su entrada **next** para realizar su siguiente acción (i+1). Como las máquinas básicas sólo realizan 1 acción, no tienen la operación de composición
 
+## Máquina contadora
+
+TODO
 
 # Créditos
 
