@@ -182,6 +182,8 @@ Voy a hacer una máquina contadora. He llegado a la conclusión de que una máqu
 
 Esta máquina es la base para hacer máquinas secuenciales. Nos permite acceder a memoria. Contar. Hay que caracterizarla muy muy bien. Y para ello hay que crear un prototipo inicial y jugar con él
 
+Genial! Ya tengo una máquina de contar! Funciona muy bien!!! Mooola!!!!
+
 TODO
 
 # Créditos
