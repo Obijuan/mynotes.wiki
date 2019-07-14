@@ -19,7 +19,12 @@ El vídeo se obtiene a través del protocolo VoSPI (Voice over SPI). Hay más in
 * Los paquetes VoSPI son de 164 Bytes
 * Las transferencia siempre debe ser de 164 bytes!
 * El CS se usa para separar las lecturas de los paquetes. Hay un tiempo mínimo que debe estar a nivel bajo
-* Si la recepción del paquete se deja a la mita, al menos hay que desactivarlo durante 1 segundo para que el esclavo se recupere
+* Si la recepción del paquete se deja a la mitad, al menos hay que desactivarlo durante 1 segundo para que el esclavo se recupere
+
+ROADMAP:
+
+- [ ] dd
+- [ ] dd
 
 
 
