@@ -23,8 +23,14 @@ El vídeo se obtiene a través del protocolo VoSPI (Voice over SPI). Hay más in
 
 ROADMAP:
 
-- [ ] dd
-- [ ] dd
+- [ ] Leer la cámara desde un Arduino
+- [ ] Monitorizar las señales con el saleae, para entender bien el modo 3
+- [ ] Implementar un elemento generador de 8 pulsos pero con la polaridad cambiada
+- [ ] Modificar el master para que funcione con la nueva polaridad
+
+Creo que tiene mucho sentido hacer un spi especializado en la cámara, aunque estaría bien dejar bloque actual con soporte para el modo 3 también
+
+
 
 
 
