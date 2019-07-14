@@ -18,6 +18,10 @@ El vídeo se obtiene a través del protocolo VoSPI (Voice over SPI). Hay más in
 * En el caso de la cámara de Flir, el MOSI NO se usa. El maestro NO envía nada al esclavo, sólo recibe de él
 * Los paquetes VoSPI son de 164 Bytes
 * Las transferencia siempre debe ser de 164 bytes!
+* El CS se usa para separar las lecturas de los paquetes. Hay un tiempo mínimo que debe estar a nivel bajo
+* Si la recepción del paquete se deja a la mita, al menos hay que desactivarlo durante 1 segundo para que el esclavo se recupere
+
+
 
 
 
