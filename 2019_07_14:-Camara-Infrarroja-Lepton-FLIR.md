@@ -11,5 +11,7 @@ Recopilación de información:
 * [Lepton 3.5. Flir](https://groupgets.com/manufacturers/flir/products/lepton-3-5)
 * [Datasheet](https://groupgets-files.s3.amazonaws.com/lepton/3.5/Lepton%20Engineering%20Datasheet%20Rev200.pdf)
 
-El vídeo se obtiene a través del protocolo VoSPI (Voice over SPI)
+El vídeo se obtiene a través del protocolo VoSPI (Voice over SPI). Hay más información sobre VoSPI, para las cámaras de flis, en [este PDF](https://ctl-commerce.com/client_info/CTLCOMMERCE/infoimage/FLIR/80x60%20Lepton%20VoSPI%20Developer%20Guide.pdf)
+
+
 
