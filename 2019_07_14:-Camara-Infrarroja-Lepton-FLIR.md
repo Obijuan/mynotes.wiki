@@ -1,0 +1,7 @@
+## Log
+
+### 2019-Jul-14
+
+Ya tengo una cámara SPI infrarroja de Flir: Lepton Breakout v1.4
+
+La he conseguido en Digikey: [Lepton 3, Digikey](https://www.digikey.es/en/product-highlight/f/flir/lepton-3-high-resolution-lwir-camera-module?utm_adgroup=General&mkwid=s00WeMxc9&pcrid=268479553808&pkw=&pmt=b&pdv=m&productid=&slid=&gclid=EAIaIQobChMIuvKzrP-k4wIVAkTTCh0u6gEQEAAYAiAAEgKDDfD_BwE)
