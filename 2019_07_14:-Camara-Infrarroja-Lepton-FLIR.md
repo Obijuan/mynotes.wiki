@@ -13,5 +13,8 @@ Recopilación de información:
 
 El vídeo se obtiene a través del protocolo VoSPI (Voice over SPI). Hay más información sobre VoSPI, para las cámaras de flis, en [este PDF](https://ctl-commerce.com/client_info/CTLCOMMERCE/infoimage/FLIR/80x60%20Lepton%20VoSPI%20Developer%20Guide.pdf)
 
+* La cámara es un esclavo SPI
+* Se utiliza el modo 3: CPOL=1, CPHA=1
+
 
 
