@@ -31,8 +31,9 @@ ROADMAP:
 Creo que tiene mucho sentido hacer un spi especializado en la cámara, aunque estaría bien dejar bloque actual con soporte para el modo 3 también
 
 
+TODO
 
-
+https://hackaday.io/project/159615-lepton-35-thermal-imaging-camera/log/149225-vospi
 
 
 
