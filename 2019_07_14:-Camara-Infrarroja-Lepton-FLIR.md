@@ -32,11 +32,13 @@ Creo que tiene mucho sentido hacer un spi especializado en la cámara, aunque es
 
 ### 2019-Jul-15
 
-La cámara tiene paquetes con CRC... así que vamos a empezar por aprender cómo calcular el CRC por hardware. Voy a empezar practicando con un CRC-8
+La cámara tiene paquetes con CRC... así que vamos a empezar por aprender cómo calcular el CRC por hardware. Voy a empezar practicando con un CRC-8 
 
-Mirando en https://en.wikipedia.org/wiki/Cyclic_redundancy_check veo que el polinomio para CRC-8 es:
+Mirando en https://en.wikipedia.org/wiki/Cyclic_redundancy_check veo que el polinomio para CRC-8 (DVB-S2) es:
 
 ![](https://wikimedia.org/api/rest_v1/media/math/render/svg/7c1c3912f0ad9cbfb4d13c9ada78ed6dab733c06)
+
+
 
 TODO
 
