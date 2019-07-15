@@ -30,6 +30,9 @@ ROADMAP:
 
 Creo que tiene mucho sentido hacer un spi especializado en la cámara, aunque estaría bien dejar bloque actual con soporte para el modo 3 también
 
+### 2019-Jul-15
+
+La cámara tiene paquetes con CRC... así que vamos a empezar por aprender cómo calcular el CRC por hardware. Voy a empezar practicando con un CRC-8
 
 TODO
 
