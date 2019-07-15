@@ -38,7 +38,8 @@ Mirando en https://en.wikipedia.org/wiki/Cyclic_redundancy_check veo que el poli
 
 ![](https://wikimedia.org/api/rest_v1/media/math/render/svg/7c1c3912f0ad9cbfb4d13c9ada78ed6dab733c06)
 
-
+Mejor voy a empezar por el ejemplo de CRC-16 del libro de Comunicaciones Serie (Joe Campbell). Pag. 100.
+El divisor es 0x11021. El mensaje a enviar es: 0xC366F955.  El CRC-16 que sale es de 0xB632. El circuito de ejemplo que lo implementa es el 03-CRC-16-test-1. ¡¡Funciona!!
 
 TODO
 
