@@ -34,6 +34,10 @@ Creo que tiene mucho sentido hacer un spi especializado en la cámara, aunque es
 
 La cámara tiene paquetes con CRC... así que vamos a empezar por aprender cómo calcular el CRC por hardware. Voy a empezar practicando con un CRC-8
 
+Mirando en https://en.wikipedia.org/wiki/Cyclic_redundancy_check veo que el polinomio para CRC-8 es:
+
+![](https://wikimedia.org/api/rest_v1/media/math/render/svg/7c1c3912f0ad9cbfb4d13c9ada78ed6dab733c06)
+
 TODO
 
 https://hackaday.io/project/159615-lepton-35-thermal-imaging-camera/log/149225-vospi
