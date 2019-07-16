@@ -54,6 +54,7 @@ Siii! Bien!!! Ya tengo un ejemplo de referencia que funciona tanto en la recepci
 
 En el receptor, al aplicar el mismo circuito de generación de CRC anterior, tras recibir 0xA2BA se obtiene 0x0000!!!!! :-)
 
+Voy a probar ahora el circuito que no necesita purgado. De esta forma el CRC se debería poder calcular sin necesidad de añadir 0x0000. Vamos a probarlo...
 
 TODO
 
