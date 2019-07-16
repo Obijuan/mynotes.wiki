@@ -56,6 +56,10 @@ En el receptor, al aplicar el mismo circuito de generación de CRC anterior, tra
 
 Voy a probar ahora el circuito que no necesita purgado. De esta forma el CRC se debería poder calcular sin necesidad de añadir 0x0000. Vamos a probarlo...
 
+SIIIII!!!! Ahora mucho mejor!!!!! El circuito es el 05-CRC-16-test3.ice. En el display se van viendo los resultados intermedios. Inicialmente está a 0. Al apretar el pulsador se hace el primer desplazamiento de 16 bits y se obtiene: 0x4f67. Es el CRC del mensaje 0xC366. Ahora apretamos otra vez el pulsador. Obtenemos 0xA2BA, que es el CRC del mensaje 0xC366, 0xF955.  ¡¡Mola!!!! :-)
+
+
+
 TODO
 
 https://hackaday.io/project/159615-lepton-35-thermal-imaging-camera/log/149225-vospi
