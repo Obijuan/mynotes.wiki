@@ -45,7 +45,14 @@ El divisor es 0x11021. El mensaje a enviar es: 0xC366F955.  El CRC-16 que sale e
 
 Si hacemos la purga del registro CRC (ejecutando un ciclo más de 16 pasos Añadiendo 0s), el CRC obtenido es 0xA2BA
 
+Siii! Bien!!! Ya tengo un ejemplo de referencia que funciona tanto en la recepción como en la transmisión.  Para calcular el CRC hay que hacer lo siguiente:
 
+* Mensaje:  0xC366, 0xF955 (Por orden de envío: primero 0xC366)
+* A este mensaje hay que añadirle 0x0000 al final para calcular el CRC
+* Cálculo del CRC: 0xC366, 0xF955, 0x0000  --> Esto nos da 0xA2BA
+* Mensaje que se envía:  0xC366, 0xF955, 0xA2BA
+
+En el receptor, al aplicar el mismo circuito de generación de CRC anterior, tras recibir 0xA2BA se obtiene 0x0000!!!!! :-)
 
 
 TODO
