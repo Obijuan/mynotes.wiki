@@ -64,11 +64,16 @@ El polinomio generador del **CRC-16-CCITT** es:
 
 ![](https://wikimedia.org/api/rest_v1/media/math/render/svg/bd8dba2898cd0de4ef69e454d9c8f45efdfcedb2)
 
+Se puede probar directamente con esta calculadora:
+
+https://crccalc.com/
+
+El Algoritmo es CRC-16-XMODEM. El valor introducido (HEX) es: C366F955. Hay que pulsar en Calc-CRC-16. Al hacerlo vemos en la línea de CRC-16/XMODEM el resultado de: **0xA2BA**, que es el resultado correcto!
+
 TODO:
 * Icono para el bloque CRC
 * Separador de 16 a 4x4 bits
 * Añadir entrada de reset al CRC-16-CCITT
-* Buscar en la web un simulador de CRC-16-CCITT y probar con los valores de los mensajes usados
 
 TODO
 
