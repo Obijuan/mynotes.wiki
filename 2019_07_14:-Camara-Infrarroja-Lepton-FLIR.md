@@ -67,7 +67,8 @@ El polinomio generador del **CRC-16-CCITT** es:
 TODO:
 * Icono para el bloque CRC
 * Separador de 16 a 4x4 bits
-
+* Añadir entrada de reset al CRC-16-CCITT
+* Buscar en la web un simulador de CRC-16-CCITT y probar con los valores de los mensajes usados
 
 TODO
 
