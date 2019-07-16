@@ -43,6 +43,8 @@ El divisor es 0x11021. El mensaje a enviar es: 0xC366F955.  El CRC-16 que sale e
 
 ### Martes, 2019-Jul-16
 
+Si hacemos la purga del registro CRC (ejecutando un ciclo más de 16 pasos Añadiendo 0s), el CRC obtenido es 0xA2BA
+
 
 
 
