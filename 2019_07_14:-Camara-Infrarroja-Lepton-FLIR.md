@@ -60,6 +60,10 @@ SIIIII!!!! Ahora mucho mejor!!!!! El circuito es el 05-CRC-16-test3.ice. En el d
 
 Vamos a simplificar el circuito, agrupando biestables en registros
 
+El polinomio generador del **CRC-16-CCITT** es:
+
+![](https://wikimedia.org/api/rest_v1/media/math/render/svg/bd8dba2898cd0de4ef69e454d9c8f45efdfcedb2)
+
 TODO
 
 https://hackaday.io/project/159615-lepton-35-thermal-imaging-camera/log/149225-vospi
