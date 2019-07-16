@@ -58,7 +58,7 @@ Voy a probar ahora el circuito que no necesita purgado. De esta forma el CRC se 
 
 SIIIII!!!! Ahora mucho mejor!!!!! El circuito es el 05-CRC-16-test3.ice. En el display se van viendo los resultados intermedios. Inicialmente está a 0. Al apretar el pulsador se hace el primer desplazamiento de 16 bits y se obtiene: 0x4f67. Es el CRC del mensaje 0xC366. Ahora apretamos otra vez el pulsador. Obtenemos 0xA2BA, que es el CRC del mensaje 0xC366, 0xF955.  ¡¡Mola!!!! :-)
 
-Vamos a simplificar el circuito, agrupando biestables en registros
+Vamos a simplificar el circuito, agrupando biestables en registros. Es el circuito: **06-CRC-16-test-4.ice**
 
 El polinomio generador del **CRC-16-CCITT** es:
 
