@@ -64,6 +64,11 @@ El polinomio generador del **CRC-16-CCITT** es:
 
 ![](https://wikimedia.org/api/rest_v1/media/math/render/svg/bd8dba2898cd0de4ef69e454d9c8f45efdfcedb2)
 
+TODO:
+* Icono para el bloque CRC
+* Separador de 16 a 4x4 bits
+
+
 TODO
 
 https://hackaday.io/project/159615-lepton-35-thermal-imaging-camera/log/149225-vospi
