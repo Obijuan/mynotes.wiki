@@ -184,7 +184,10 @@ Esta máquina es la base para hacer máquinas secuenciales. Nos permite acceder 
 
 Genial! Ya tengo una máquina de contar! Funciona muy bien!!! Mooola!!!!
 
-TODO
+### 2019-Agosto-26
+
+ La **máquina contadora** fundamental tiene las entradas start y next. Sin embargo, al hacer el diseño del procesador SAP-1 he visto que es necesario añadir una **entrada de STOP**, para llevar a la máquina a su estado inicial y que termine su operació actual. También la necesito para implementar una máquina de envío secuencial de cadenas de longitud variable, que terminen en el carácter 0
+
 
 # Créditos
 
