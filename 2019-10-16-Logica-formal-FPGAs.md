@@ -14,3 +14,10 @@ Me gustaría investigarlo, haciendo circuitos de ejemplo. Seguramente no sirva p
 
 ### Miércoles, 16-oct-2019
 
+En esta web:
+
+http://www.sciweavers.org/free-online-latex-equation-editor
+
+he encontrado una forma rápida de generar imágenes a partir de ecuaciones. Me puede venir bien para documentar
+
+He hecho una primera prueba de un circuito que enciende un LED con un pulsador. El pulsador es la etiqueta p y la salida hacia el led es q.  El led se puede encender por otros mecanismos, no sólo el botón. Por ello, es muy acertado decir que ![](https://github.com/Obijuan/mynotes/raw/master/wiki/2019-10-16-Logica-formal-FPGA/p-imp-q.png)
