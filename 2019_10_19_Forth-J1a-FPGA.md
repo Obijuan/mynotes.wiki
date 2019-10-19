@@ -22,5 +22,14 @@ El primer paso es entender cómo funciona la pila de datos del swapforth, y crea
 
 Ese será el primer objetivo: crear una pila en icestudio, inicialmente con espacio para 2 palabras de 8 bytes inicialmente
 
+Analizamos el fichero /home/obijuan/develop/swapforth/j1a/verilog/stack2.v, que contiene la pila
+
+* **Entradas**:
+  * we
+  * wd[15:0]
+  * delta[1:0]
+* **Salida**:
+  * rd[15:0]
+  
 
 
