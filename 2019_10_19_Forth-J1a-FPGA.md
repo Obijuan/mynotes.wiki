@@ -20,3 +20,7 @@ Lo que hace es encender todos los LEDs situados en el puerto 4. Quiero entender 
 
 El primer paso es entender cómo funciona la pila de datos del swapforth, y crear una básica, a la que se le pueda añadir un elemento. Estaría genial mostrar siempre la cima de la pila en los LEDs
 
+Ese será el primer objetivo: crear una pila en icestudio, inicialmente con espacio para 2 palabras de 8 bytes inicialmente
+
+
+
