@@ -31,5 +31,10 @@ Analizamos el fichero /home/obijuan/develop/swapforth/j1a/verilog/stack2.v, que 
 * **Salida**:
   * rd[15:0]
   
+### Sábado, 2019-oct-20
+
+Para comprender el funcionnamiento de la pila implementada, voy hacer ejemplos en Icestudio
+
+
 
 
